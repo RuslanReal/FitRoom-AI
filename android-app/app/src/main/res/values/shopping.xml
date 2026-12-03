@@ -1,0 +1,25 @@
+<resources>
+    <string name="favorite_add">В избранное: %1$s</string>
+    <string name="favorite_remove">Убрать из избранного: %1$s</string>
+    <string name="details">Подробнее</string>
+    <string name="sizes_list">Размеры: %1$s</string>
+    <string name="cart_size">Размер %1$s</string>
+    <string name="added_to_cart">Товар добавлен в корзину</string>
+    <string name="remove_item">Удалить: %1$s, %2$s</string>
+    <string name="plus_qty">Увеличить количество</string>
+    <string name="minus_qty">Уменьшить количество</string>
+    <string name="subtotal_title">Итого</string>
+    <string name="items_count">Товары (%1$d)</string>
+    <string name="shipping">Доставка</string>
+    <string name="later">На следующем шаге</string>
+    <string name="order_total">Сумма заказа</string>
+    <string name="checkout">Перейти к оформлению</string>
+    <string name="empty_cart">Корзина пуста</string>
+    <string name="empty_favorites">В избранном пока нет товаров</string>
+    <plurals name="product_count">
+        <item quantity="one">%d товар</item>
+        <item quantity="few">%d товара</item>
+        <item quantity="many">%d товаров</item>
+        <item quantity="other">%d товаров</item>
+    </plurals>
+</resources>

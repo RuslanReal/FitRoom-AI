@@ -1,0 +1,23 @@
+<resources>
+    <string name="checkout_title">Оформление заказа</string>
+    <string name="recipient">Получатель</string>
+    <string name="full_name">Имя и фамилия</string>
+    <string name="full_name_hint">Введите имя и фамилию</string>
+    <string name="phone_number">Номер телефона</string>
+    <string name="phone_hint">+7 (___) ___-__-__</string>
+    <string name="phone_error">Введите номер в формате +7 (XXX) XXX-XX-XX</string>
+    <string name="delivery_address">Адрес доставки</string>
+    <string name="address_hint">Город, улица, дом, квартира</string>
+    <string name="address_error">Введите адрес доставки</string>
+    <string name="payment_method">Способ оплаты</string>
+    <string name="bank_card">Банковская карта</string>
+    <string name="pay_on_receipt">Оплата при получении</string>
+    <string name="your_order">Ваш заказ</string>
+    <string name="delivery_separate">Доставка рассчитывается отдельно</string>
+    <string name="goods_total">Итого за товары</string>
+    <string name="confirm_order">Подтвердить заказ</string>
+    <string name="demo_order_note">Демонстрационный заказ. Данные не передаются в магазин, оплата не производится.</string>
+    <string name="demo_order_created">Демонстрационный заказ создан на устройстве. Заказ не передан в магазин. Деньги не списаны.</string>
+    <string name="order_save_failed">Не удалось сохранить заказ. Корзина сохранена, попробуйте ещё раз.</string>
+    <string name="check_required">Проверьте обязательные поля</string>
+</resources>

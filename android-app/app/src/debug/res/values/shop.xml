@@ -1,0 +1,3 @@
+<resources>
+    <string name="feature_pending">%1$s: недоступно в деморежиме. Сервер не подключён.</string>
+</resources>

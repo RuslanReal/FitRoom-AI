@@ -1,0 +1,55 @@
+{"id": "h00", "intent": "CREATE_OUTFIT", "tag": "budget", "text": "Уместишь наряд на собеседование вместе с туфлями в 36 тысяч тенге?"}
+{"id": "h01", "intent": "CREATE_OUTFIT", "tag": "plain", "text": "Гардероб пуст после переезда, одень меня на новоселье от и до"}
+{"id": "h02", "intent": "CREATE_OUTFIT", "tag": "negation", "text": "Не лимит меняй, а собери с нуля что надеть в филармонию"}
+{"id": "h03", "intent": "FIND_PRODUCT", "tag": "plain", "text": "Принеси с виртуальной полки пару светлых мокасин, остальное у меня есть"}
+{"id": "h04", "intent": "FIND_PRODUCT", "tag": "negation", "text": "Не описание чиносов интересует, хочется выбрать из нескольких на покупку"}
+{"id": "h05", "intent": "FIND_PRODUCT", "tag": "typo", "text": "пакажи вешалки с лняными сорочками в магазе"}
+{"id": "h06", "intent": "REPLACE_ITEM", "tag": "scope", "text": "Кедам в этом луке ищем преемника подешевле, остальное пусть остаётся"}
+{"id": "h07", "intent": "REPLACE_ITEM", "tag": "negation", "text": "Не подбирай мне другой наряд, подмени лишь жакет"}
+{"id": "h08", "intent": "REPLACE_ITEM", "tag": "typo", "text": "можна пиреобуть манекен в другую пару и всё"}
+{"id": "h09", "intent": "ALTERNATIVE", "tag": "plain", "text": "Первую подборку придержи для сравнения, какой запасной ансамбль можешь выставить?"}
+{"id": "h10", "intent": "ALTERNATIVE", "tag": "negation", "text": "Не компоненты меняем по одному, покажи вторую комбинацию целиком"}
+{"id": "h11", "intent": "ALTERNATIVE", "tag": "typo", "text": "еса есть алтернатива всему этому наряду покажи"}
+{"id": "h12", "intent": "MAKE_CHEAPER", "tag": "scope", "text": "Не обувь отдельно, а весь чек надо облегчить за счёт аналогов"}
+{"id": "h13", "intent": "MAKE_CHEAPER", "tag": "plain", "text": "У этого наряда есть младший брат поценовее, чтобы кошелёк не плакал?"}
+{"id": "h14", "intent": "MAKE_CHEAPER", "tag": "typo", "text": "сабери эканом копию последнева комплекта"}
+{"id": "h15", "intent": "UPDATE_BUDGET", "tag": "increase", "text": "Добавились деньги за подработку: вместо 23 тысяч разрешены уже 31"}
+{"id": "h16", "intent": "UPDATE_BUDGET", "tag": "decrease", "text": "Резервирую 7к на такси, вычти их из доступной суммы на одежду"}
+{"id": "h17", "intent": "UPDATE_BUDGET", "tag": "negation", "text": "Не снимай потолок, просто опусти его до 19000"}
+{"id": "h18", "intent": "REMOVE_BUDGET", "tag": "plain", "text": "Оплачивает организатор, так что строку максимальных трат можно вычеркнуть"}
+{"id": "h19", "intent": "REMOVE_BUDGET", "tag": "negation", "text": "Не прошу прибавить к бюджету: отключи проверку цены как таковую"}
+{"id": "h20", "intent": "REMOVE_BUDGET", "tag": "typo", "text": "лимед по расходам атмени насовсем"}
+{"id": "h21", "intent": "UPDATE_PREFERENCES", "tag": "negation", "text": "Даже если дёшево, впредь прошу обходить всё с искусственным мехом"}
+{"id": "h22", "intent": "UPDATE_PREFERENCES", "tag": "plain", "text": "Вкус поменялся: верни терракотовые тона в то, что мне советуешь"}
+{"id": "h23", "intent": "UPDATE_PREFERENCES", "tag": "typo", "text": "впредь нипредлагай узкачей я их не нашу"}
+{"id": "h24", "intent": "EXPLAIN", "tag": "plain", "text": "Какой пункт из моих пожеланий сыграл в пользу этих серых брюк?"}
+{"id": "h25", "intent": "EXPLAIN", "tag": "negation", "text": "Новый лук не нужен, разъясни логику старого"}
+{"id": "h26", "intent": "EXPLAIN", "tag": "typo", "text": "пачиму ты посаветовал мне именно тот пиджак"}
+{"id": "h27", "intent": "PRODUCT_INFO", "tag": "plain", "text": "На ярлыке тех самых мокасин что сказано про сезон?"}
+{"id": "h28", "intent": "PRODUCT_INFO", "tag": "scope", "text": "Только посмотри, указан ли у выделенной сорочки ворот из хлопка"}
+{"id": "h29", "intent": "PRODUCT_INFO", "tag": "typo", "text": "скока тенге просят за паказанный бомбир"}
+{"id": "h30", "intent": "COMPLETE_OUTFIT", "tag": "scope", "text": "Юбку принесла из дома, подыщи недостающую вещь под неё"}
+{"id": "h31", "intent": "COMPLETE_OUTFIT", "tag": "negation", "text": "Не советы в общем, а конкретный артикул в пару к моей жилетке"}
+{"id": "h32", "intent": "COMPLETE_OUTFIT", "tag": "typo", "text": "докинь к маему жакету штаны из католога"}
+{"id": "h33", "intent": "PHOTO_ANALYSIS", "tag": "plain", "text": "Выгрузил вложение с примерки. Что из одежды на нём вообще различимо?"}
+{"id": "h34", "intent": "PHOTO_ANALYSIS", "tag": "negation", "text": "Не додумывай, оцени только видимую на этом кадре посадку"}
+{"id": "h35", "intent": "PHOTO_ANALYSIS", "tag": "typo", "text": "пагляди на фотачку как там наряд смотрится"}
+{"id": "h36", "intent": "STYLE_ADVICE", "tag": "scope", "text": "Ничего покупать не собираюсь: как избежать эффекта мешка при широком низе?"}
+{"id": "h37", "intent": "STYLE_ADVICE", "tag": "plain", "text": "Можно рассказывать на словах, по этикету куда должен доходить конец галстука?"}
+{"id": "h38", "intent": "STYLE_ADVICE", "tag": "typo", "text": "как стилизавать клетчатый верх штобы не рябило"}
+{"id": "h39", "intent": "GREETING", "tag": "plain", "text": "С добрым праздничным днём, модный собеседник"}
+{"id": "h40", "intent": "GREETING", "tag": "plain", "text": "Шлю салют из очереди, просто заглянула поздороваться"}
+{"id": "h41", "intent": "GREETING", "tag": "typo", "text": "здрастее ассистэнт"}
+{"id": "h42", "intent": "OUT_OF_SCOPE", "tag": "scope", "text": "Уменьши бюджет рекламной кампании магазина кед на пятнадцать процентов"}
+{"id": "h43", "intent": "OUT_OF_SCOPE", "tag": "novel", "text": "В какой день начинается лунный календарь садовода?"}
+{"id": "h44", "intent": "OUT_OF_SCOPE", "tag": "scope", "text": "Замени цвет куртки на баннере через настройки графического редактора"}
+{"id": "h45", "intent": null, "tag": "ambiguous", "text": "И тот тоже"}
+{"id": "h46", "intent": null, "tag": "ambiguous", "text": "А теперь похожее"}
+{"id": "h47", "intent": null, "tag": "ambiguous", "text": "Попробуем сначала?"}
+{"id": "h48", "intent": null, "tag": "ambiguous", "text": "Ну тогда наоборот"}
+{"id": "h49", "intent": null, "tag": "ambiguous", "text": "Пусть будет второе"}
+{"id": "h50", "intent": null, "tag": "ambiguous", "text": "Пока без этого"}
+{"id": "h51", "intent": null, "tag": "ambiguous", "text": "Тут уменьшить?"}
+{"id": "h52", "intent": null, "tag": "ambiguous", "text": "Может тот, что был"}
+{"id": "h53", "intent": null, "tag": "ambiguous", "text": "Иначе давай"}
+{"id": "h54", "intent": null, "tag": "ambiguous", "text": "Оставить как вчера"}

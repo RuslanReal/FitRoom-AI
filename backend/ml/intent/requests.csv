@@ -1,0 +1,1681 @@
+id,text,intent,group_id,tag
+r0001,Собери комплект в офис,CREATE_OUTFIT,CREATE_OUTFIT-01,authored
+r0002,Собери комплект в оифс,CREATE_OUTFIT,CREATE_OUTFIT-01,typo
+r0003,"Слушай, собери комплект в офис",CREATE_OUTFIT,CREATE_OUTFIT-01,spoken
+r0004,Собери комплект в офис если можно,CREATE_OUTFIT,CREATE_OUTFIT-01,extended
+r0005,Мне завтра в офис что надеть целиком,CREATE_OUTFIT,CREATE_OUTFIT-01,authored
+r0006,Мне завтра в офис что ндаеть целиком,CREATE_OUTFIT,CREATE_OUTFIT-01,typo
+r0007,От меня такое: мне завтра в офис что надеть целиком,CREATE_OUTFIT,CREATE_OUTFIT-01,spoken
+r0008,"Мне завтра в офис что надеть целиком; надеюсь, понятно",CREATE_OUTFIT,CREATE_OUTFIT-01,extended
+r0009,Хочу образ на лето тысяч за тридцать,CREATE_OUTFIT,CREATE_OUTFIT-02,authored
+r0010,Хочу образ на лето тысяч за ртидцать,CREATE_OUTFIT,CREATE_OUTFIT-02,typo
+r0011,Пишу на ходу: хочу образ на лето тысяч за тридцать,CREATE_OUTFIT,CREATE_OUTFIT-02,spoken
+r0012,"Хочу образ на лето тысяч за тридцать; надеюсь, понятно",CREATE_OUTFIT,CREATE_OUTFIT-02,extended
+r0013,Одень меня к лету за 30к,CREATE_OUTFIT,CREATE_OUTFIT-02,authored
+r0014,Одень меня к лету аз 30к,CREATE_OUTFIT,CREATE_OUTFIT-02,typo
+r0015,От меня такое: одень меня к лету за 30к,CREATE_OUTFIT,CREATE_OUTFIT-02,spoken
+r0016,Одень меня к лету за 30к — это всё,CREATE_OUTFIT,CREATE_OUTFIT-02,extended
+r0017,На свадьбу гостем нужен наряд,CREATE_OUTFIT,CREATE_OUTFIT-03,authored
+r0018,На свадьбу гостем нужен анряд,CREATE_OUTFIT,CREATE_OUTFIT-03,typo
+r0019,"Слушай, на свадьбу гостем нужен наряд",CREATE_OUTFIT,CREATE_OUTFIT-03,spoken
+r0020,На свадьбу гостем нужен наряд — вот мой запрос,CREATE_OUTFIT,CREATE_OUTFIT-03,extended
+r0021,Иду на свадьбу нужен праздничный комплект,CREATE_OUTFIT,CREATE_OUTFIT-03,authored
+r0022,Иду на всадьбу нужен праздничный комплект,CREATE_OUTFIT,CREATE_OUTFIT-03,typo
+r0023,"В общем, иду на свадьбу нужен праздничный комплект",CREATE_OUTFIT,CREATE_OUTFIT-03,spoken
+r0024,Иду на свадьбу нужен праздничный комплект — это всё,CREATE_OUTFIT,CREATE_OUTFIT-03,extended
+r0025,Подбери одежду с ног до головы,CREATE_OUTFIT,CREATE_OUTFIT-04,authored
+r0026,Подбери одежду с ног од головы,CREATE_OUTFIT,CREATE_OUTFIT-04,typo
+r0027,"Ну вот, подбери одежду с ног до головы",CREATE_OUTFIT,CREATE_OUTFIT-04,spoken
+r0028,Подбери одежду с ног до головы — это всё,CREATE_OUTFIT,CREATE_OUTFIT-04,extended
+r0029,Одень с головы до пят,CREATE_OUTFIT,CREATE_OUTFIT-04,authored
+r0030,Одень с огловы до пят,CREATE_OUTFIT,CREATE_OUTFIT-04,typo
+r0031,"Слушай, одень с головы до пят",CREATE_OUTFIT,CREATE_OUTFIT-04,spoken
+r0032,"Одень с головы до пят; надеюсь, понятно",CREATE_OUTFIT,CREATE_OUTFIT-04,extended
+r0033,Составь капсулу для поездки,CREATE_OUTFIT,CREATE_OUTFIT-05,authored
+r0034,Составь капуслу для поездки,CREATE_OUTFIT,CREATE_OUTFIT-05,typo
+r0035,От меня такое: составь капсулу для поездки,CREATE_OUTFIT,CREATE_OUTFIT-05,spoken
+r0036,Составь капсулу для поездки пожалуйста,CREATE_OUTFIT,CREATE_OUTFIT-05,extended
+r0037,Набор в отпуск составишь,CREATE_OUTFIT,CREATE_OUTFIT-05,authored
+r0038,Наобр в отпуск составишь,CREATE_OUTFIT,CREATE_OUTFIT-05,typo
+r0039,"Ну вот, набор в отпуск составишь",CREATE_OUTFIT,CREATE_OUTFIT-05,spoken
+r0040,Набор в отпуск составишь — это всё,CREATE_OUTFIT,CREATE_OUTFIT-05,extended
+r0041,Помоги одеться на первое свидание,CREATE_OUTFIT,CREATE_OUTFIT-06,authored
+r0042,Помоги одеться на первое свидаине,CREATE_OUTFIT,CREATE_OUTFIT-06,typo
+r0043,Пишу на ходу: помоги одеться на первое свидание,CREATE_OUTFIT,CREATE_OUTFIT-06,spoken
+r0044,Помоги одеться на первое свидание пожалуйста,CREATE_OUTFIT,CREATE_OUTFIT-06,extended
+r0045,Какой образ взять на свидание,CREATE_OUTFIT,CREATE_OUTFIT-06,authored
+r0046,Какой орбаз взять на свидание,CREATE_OUTFIT,CREATE_OUTFIT-06,typo
+r0047,Если коротко: какой образ взять на свидание,CREATE_OUTFIT,CREATE_OUTFIT-06,spoken
+r0048,Какой образ взять на свидание — вот мой запрос,CREATE_OUTFIT,CREATE_OUTFIT-06,extended
+r0049,Собери мне спортивный лук,CREATE_OUTFIT,CREATE_OUTFIT-07,authored
+r0050,Собреи мне спортивный лук,CREATE_OUTFIT,CREATE_OUTFIT-07,typo
+r0051,"В общем, собери мне спортивный лук",CREATE_OUTFIT,CREATE_OUTFIT-07,spoken
+r0052,Собери мне спортивный лук — это всё,CREATE_OUTFIT,CREATE_OUTFIT-07,extended
+r0053,Хочу готовый лук для тренировки,CREATE_OUTFIT,CREATE_OUTFIT-07,authored
+r0054,Хочу готовый лук лдя тренировки,CREATE_OUTFIT,CREATE_OUTFIT-07,typo
+r0055,"Ну вот, хочу готовый лук для тренировки",CREATE_OUTFIT,CREATE_OUTFIT-07,spoken
+r0056,Хочу готовый лук для тренировки если можно,CREATE_OUTFIT,CREATE_OUTFIT-07,extended
+r0057,Подбери сразу верх низ и обувь,CREATE_OUTFIT,CREATE_OUTFIT-08,authored
+r0058,Подбери рсазу верх низ и обувь,CREATE_OUTFIT,CREATE_OUTFIT-08,typo
+r0059,"В общем, подбери сразу верх низ и обувь",CREATE_OUTFIT,CREATE_OUTFIT-08,spoken
+r0060,"Подбери сразу верх низ и обувь; надеюсь, понятно",CREATE_OUTFIT,CREATE_OUTFIT-08,extended
+r0061,Нужны вместе брюки верх и ботинки,CREATE_OUTFIT,CREATE_OUTFIT-08,authored
+r0062,Нужны вместе брюки верх и бтоинки,CREATE_OUTFIT,CREATE_OUTFIT-08,typo
+r0063,От меня такое: нужны вместе брюки верх и ботинки,CREATE_OUTFIT,CREATE_OUTFIT-08,spoken
+r0064,Нужны вместе брюки верх и ботинки — вот мой запрос,CREATE_OUTFIT,CREATE_OUTFIT-08,extended
+r0065,Нужен комплект не дороже 45000 ₸,CREATE_OUTFIT,CREATE_OUTFIT-09,authored
+r0066,Нужен окмплект не дороже 45000 ₸,CREATE_OUTFIT,CREATE_OUTFIT-09,typo
+r0067,Пишу на ходу: нужен комплект не дороже 45000 ₸,CREATE_OUTFIT,CREATE_OUTFIT-09,spoken
+r0068,Нужен комплект не дороже 45000 ₸ пожалуйста,CREATE_OUTFIT,CREATE_OUTFIT-09,extended
+r0069,Уложи полный образ в сорок пять тысяч,CREATE_OUTFIT,CREATE_OUTFIT-09,authored
+r0070,Улоиж полный образ в сорок пять тысяч,CREATE_OUTFIT,CREATE_OUTFIT-09,typo
+r0071,"Слушай, уложи полный образ в сорок пять тысяч",CREATE_OUTFIT,CREATE_OUTFIT-09,spoken
+r0072,Уложи полный образ в сорок пять тысяч пожалуйста,CREATE_OUTFIT,CREATE_OUTFIT-09,extended
+r0073,Стартуем с нуля нужен новый ансамбль,CREATE_OUTFIT,CREATE_OUTFIT-10,authored
+r0074,Стартуем с нуля нужен новый насамбль,CREATE_OUTFIT,CREATE_OUTFIT-10,typo
+r0075,От меня такое: стартуем с нуля нужен новый ансамбль,CREATE_OUTFIT,CREATE_OUTFIT-10,spoken
+r0076,Стартуем с нуля нужен новый ансамбль — вот мой запрос,CREATE_OUTFIT,CREATE_OUTFIT-10,extended
+r0077,С чистого листа придумай наряд,CREATE_OUTFIT,CREATE_OUTFIT-10,authored
+r0078,С чистого листа приудмай наряд,CREATE_OUTFIT,CREATE_OUTFIT-10,typo
+r0079,Пишу на ходу: с чистого листа придумай наряд,CREATE_OUTFIT,CREATE_OUTFIT-10,spoken
+r0080,С чистого листа придумай наряд пожалуйста,CREATE_OUTFIT,CREATE_OUTFIT-10,extended
+r0081,Что надеть на выпускной целиком,CREATE_OUTFIT,CREATE_OUTFIT-11,authored
+r0082,Что надеть на выпускной цеилком,CREATE_OUTFIT,CREATE_OUTFIT-11,typo
+r0083,"Слушай, что надеть на выпускной целиком",CREATE_OUTFIT,CREATE_OUTFIT-11,spoken
+r0084,Что надеть на выпускной целиком пожалуйста,CREATE_OUTFIT,CREATE_OUTFIT-11,extended
+r0085,Нужен вечерний образ для выпускного,CREATE_OUTFIT,CREATE_OUTFIT-11,authored
+r0086,Нужен веченрий образ для выпускного,CREATE_OUTFIT,CREATE_OUTFIT-11,typo
+r0087,Пишу на ходу: нужен вечерний образ для выпускного,CREATE_OUTFIT,CREATE_OUTFIT-11,spoken
+r0088,Нужен вечерний образ для выпускного вот что хотел сказать,CREATE_OUTFIT,CREATE_OUTFIT-11,extended
+r0089,На прогулку составь повседневный комплект,CREATE_OUTFIT,CREATE_OUTFIT-12,authored
+r0090,На прогулку составь повседневынй комплект,CREATE_OUTFIT,CREATE_OUTFIT-12,typo
+r0091,От меня такое: на прогулку составь повседневный комплект,CREATE_OUTFIT,CREATE_OUTFIT-12,spoken
+r0092,"На прогулку составь повседневный комплект; надеюсь, понятно",CREATE_OUTFIT,CREATE_OUTFIT-12,extended
+r0093,Собери прогулочный набор,CREATE_OUTFIT,CREATE_OUTFIT-12,authored
+r0094,Собери прогулочнйы набор,CREATE_OUTFIT,CREATE_OUTFIT-12,typo
+r0095,Если коротко: собери прогулочный набор,CREATE_OUTFIT,CREATE_OUTFIT-12,spoken
+r0096,Собери прогулочный набор если можно,CREATE_OUTFIT,CREATE_OUTFIT-12,extended
+r0097,Одень меня в минимализм,CREATE_OUTFIT,CREATE_OUTFIT-13,authored
+r0098,Оеднь меня в минимализм,CREATE_OUTFIT,CREATE_OUTFIT-13,typo
+r0099,Если коротко: одень меня в минимализм,CREATE_OUTFIT,CREATE_OUTFIT-13,spoken
+r0100,"Одень меня в минимализм; надеюсь, понятно",CREATE_OUTFIT,CREATE_OUTFIT-13,extended
+r0101,Готовый минималистичный образ под ключ,CREATE_OUTFIT,CREATE_OUTFIT-13,authored
+r0102,Готовый минималистичный образ под лкюч,CREATE_OUTFIT,CREATE_OUTFIT-13,typo
+r0103,Пишу на ходу: готовый минималистичный образ под ключ,CREATE_OUTFIT,CREATE_OUTFIT-13,spoken
+r0104,"Готовый минималистичный образ под ключ; надеюсь, понятно",CREATE_OUTFIT,CREATE_OUTFIT-13,extended
+r0105,Ищу целый образ а не одну вещь,CREATE_OUTFIT,CREATE_OUTFIT-14,authored
+r0106,Ищу целый образ а не одну веьщ,CREATE_OUTFIT,CREATE_OUTFIT-14,typo
+r0107,От меня такое: ищу целый образ а не одну вещь,CREATE_OUTFIT,CREATE_OUTFIT-14,spoken
+r0108,Ищу целый образ а не одну вещь пожалуйста,CREATE_OUTFIT,CREATE_OUTFIT-14,extended
+r0109,Хочу сразу готовое сочетание из магазина,CREATE_OUTFIT,CREATE_OUTFIT-14,authored
+r0110,Хочу сразу готовое сочетание из магазиан,CREATE_OUTFIT,CREATE_OUTFIT-14,typo
+r0111,От меня такое: хочу сразу готовое сочетание из магазина,CREATE_OUTFIT,CREATE_OUTFIT-14,spoken
+r0112,Хочу сразу готовое сочетание из магазина если можно,CREATE_OUTFIT,CREATE_OUTFIT-14,extended
+r0113,Ищу тёмные брюки,FIND_PRODUCT,FIND_PRODUCT-01,authored
+r0114,Ищу тёмыне брюки,FIND_PRODUCT,FIND_PRODUCT-01,typo
+r0115,"Ну вот, ищу тёмные брюки",FIND_PRODUCT,FIND_PRODUCT-01,spoken
+r0116,Ищу тёмные брюки — это всё,FIND_PRODUCT,FIND_PRODUCT-01,extended
+r0117,Найди прямые брюки в каталоге,FIND_PRODUCT,FIND_PRODUCT-01,authored
+r0118,Найди прямые рбюки в каталоге,FIND_PRODUCT,FIND_PRODUCT-01,typo
+r0119,Если коротко: найди прямые брюки в каталоге,FIND_PRODUCT,FIND_PRODUCT-01,spoken
+r0120,Найди прямые брюки в каталоге если можно,FIND_PRODUCT,FIND_PRODUCT-01,extended
+r0121,Есть ли в продаже высокие ботинки,FIND_PRODUCT,FIND_PRODUCT-02,authored
+r0122,Есть ли в продаже ывсокие ботинки,FIND_PRODUCT,FIND_PRODUCT-02,typo
+r0123,Пишу на ходу: есть ли в продаже высокие ботинки,FIND_PRODUCT,FIND_PRODUCT-02,spoken
+r0124,"Есть ли в продаже высокие ботинки; надеюсь, понятно",FIND_PRODUCT,FIND_PRODUCT-02,extended
+r0125,Покажи какие ботинки есть,FIND_PRODUCT,FIND_PRODUCT-02,authored
+r0126,Покажи какие ботикни есть,FIND_PRODUCT,FIND_PRODUCT-02,typo
+r0127,"Слушай, покажи какие ботинки есть",FIND_PRODUCT,FIND_PRODUCT-02,spoken
+r0128,Покажи какие ботинки есть пожалуйста,FIND_PRODUCT,FIND_PRODUCT-02,extended
+r0129,Подбери мне одну футболку,FIND_PRODUCT,FIND_PRODUCT-03,authored
+r0130,Подбери мне одну уфтболку,FIND_PRODUCT,FIND_PRODUCT-03,typo
+r0131,"Ну вот, подбери мне одну футболку",FIND_PRODUCT,FIND_PRODUCT-03,spoken
+r0132,Подбери мне одну футболку — это всё,FIND_PRODUCT,FIND_PRODUCT-03,extended
+r0133,Нужна только футболка без комплекта,FIND_PRODUCT,FIND_PRODUCT-03,authored
+r0134,Нужна только футболка без компелкта,FIND_PRODUCT,FIND_PRODUCT-03,typo
+r0135,Пишу на ходу: нужна только футболка без комплекта,FIND_PRODUCT,FIND_PRODUCT-03,spoken
+r0136,Нужна только футболка без комплекта если можно,FIND_PRODUCT,FIND_PRODUCT-03,extended
+r0137,Найди пиджак до двадцати тысяч,FIND_PRODUCT,FIND_PRODUCT-04,authored
+r0138,Найди пиджак до вдадцати тысяч,FIND_PRODUCT,FIND_PRODUCT-04,typo
+r0139,Если коротко: найди пиджак до двадцати тысяч,FIND_PRODUCT,FIND_PRODUCT-04,spoken
+r0140,Найди пиджак до двадцати тысяч — вот мой запрос,FIND_PRODUCT,FIND_PRODUCT-04,extended
+r0141,Хочу купить пиджак за 20000 тенге,FIND_PRODUCT,FIND_PRODUCT-04,authored
+r0142,Хочу куптиь пиджак за 20000 тенге,FIND_PRODUCT,FIND_PRODUCT-04,typo
+r0143,Пишу на ходу: хочу купить пиджак за 20000 тенге,FIND_PRODUCT,FIND_PRODUCT-04,spoken
+r0144,"Хочу купить пиджак за 20000 тенге; надеюсь, понятно",FIND_PRODUCT,FIND_PRODUCT-04,extended
+r0145,Покажи полку с худи,FIND_PRODUCT,FIND_PRODUCT-05,authored
+r0146,Покажи поклу с худи,FIND_PRODUCT,FIND_PRODUCT-05,typo
+r0147,Если коротко: покажи полку с худи,FIND_PRODUCT,FIND_PRODUCT-05,spoken
+r0148,Покажи полку с худи если можно,FIND_PRODUCT,FIND_PRODUCT-05,extended
+r0149,Есть у вас толстовки,FIND_PRODUCT,FIND_PRODUCT-05,authored
+r0150,Есть у вас отлстовки,FIND_PRODUCT,FIND_PRODUCT-05,typo
+r0151,Если коротко: есть у вас толстовки,FIND_PRODUCT,FIND_PRODUCT-05,spoken
+r0152,"Есть у вас толстовки; надеюсь, понятно",FIND_PRODUCT,FIND_PRODUCT-05,extended
+r0153,Мне бы джинсы на каждый день,FIND_PRODUCT,FIND_PRODUCT-06,authored
+r0154,Мне бы ждинсы на каждый день,FIND_PRODUCT,FIND_PRODUCT-06,typo
+r0155,Пишу на ходу: мне бы джинсы на каждый день,FIND_PRODUCT,FIND_PRODUCT-06,spoken
+r0156,Мне бы джинсы на каждый день пожалуйста,FIND_PRODUCT,FIND_PRODUCT-06,extended
+r0157,Ищу повседневные джинсы,FIND_PRODUCT,FIND_PRODUCT-06,authored
+r0158,Ищу посведневные джинсы,FIND_PRODUCT,FIND_PRODUCT-06,typo
+r0159,Пишу на ходу: ищу повседневные джинсы,FIND_PRODUCT,FIND_PRODUCT-06,spoken
+r0160,Ищу повседневные джинсы пожалуйста,FIND_PRODUCT,FIND_PRODUCT-06,extended
+r0161,Отфильтруй кеды моего размера,FIND_PRODUCT,FIND_PRODUCT-07,authored
+r0162,Отфильтруй кеыд моего размера,FIND_PRODUCT,FIND_PRODUCT-07,typo
+r0163,"В общем, отфильтруй кеды моего размера",FIND_PRODUCT,FIND_PRODUCT-07,spoken
+r0164,Отфильтруй кеды моего размера если можно,FIND_PRODUCT,FIND_PRODUCT-07,extended
+r0165,Выведи кеды из наличия,FIND_PRODUCT,FIND_PRODUCT-07,authored
+r0166,Выведи кеды из анличия,FIND_PRODUCT,FIND_PRODUCT-07,typo
+r0167,Если коротко: выведи кеды из наличия,FIND_PRODUCT,FIND_PRODUCT-07,spoken
+r0168,Выведи кеды из наличия — это всё,FIND_PRODUCT,FIND_PRODUCT-07,extended
+r0169,Нужна рубашка на выпускной,FIND_PRODUCT,FIND_PRODUCT-08,authored
+r0170,Нужна рубашка на ывпускной,FIND_PRODUCT,FIND_PRODUCT-08,typo
+r0171,"Ну вот, нужна рубашка на выпускной",FIND_PRODUCT,FIND_PRODUCT-08,spoken
+r0172,Нужна рубашка на выпускной вот что хотел сказать,FIND_PRODUCT,FIND_PRODUCT-08,extended
+r0173,Выбери одну нарядную рубашку,FIND_PRODUCT,FIND_PRODUCT-08,authored
+r0174,Выбери одну анрядную рубашку,FIND_PRODUCT,FIND_PRODUCT-08,typo
+r0175,От меня такое: выбери одну нарядную рубашку,FIND_PRODUCT,FIND_PRODUCT-08,spoken
+r0176,"Выбери одну нарядную рубашку; надеюсь, понятно",FIND_PRODUCT,FIND_PRODUCT-08,extended
+r0177,Что есть из верхней одежды,FIND_PRODUCT,FIND_PRODUCT-09,authored
+r0178,Что есть из верхней одеджы,FIND_PRODUCT,FIND_PRODUCT-09,typo
+r0179,Пишу на ходу: что есть из верхней одежды,FIND_PRODUCT,FIND_PRODUCT-09,spoken
+r0180,Что есть из верхней одежды если можно,FIND_PRODUCT,FIND_PRODUCT-09,extended
+r0181,Поищи куртку в магазине,FIND_PRODUCT,FIND_PRODUCT-09,authored
+r0182,Поищи куртку в мгаазине,FIND_PRODUCT,FIND_PRODUCT-09,typo
+r0183,"Ну вот, поищи куртку в магазине",FIND_PRODUCT,FIND_PRODUCT-09,spoken
+r0184,Поищи куртку в магазине пожалуйста,FIND_PRODUCT,FIND_PRODUCT-09,extended
+r0185,Вот бы найти шерстяное пальто,FIND_PRODUCT,FIND_PRODUCT-10,authored
+r0186,Вот бы натйи шерстяное пальто,FIND_PRODUCT,FIND_PRODUCT-10,typo
+r0187,От меня такое: вот бы найти шерстяное пальто,FIND_PRODUCT,FIND_PRODUCT-10,spoken
+r0188,Вот бы найти шерстяное пальто пожалуйста,FIND_PRODUCT,FIND_PRODUCT-10,extended
+r0189,Хочу посмотреть пальто,FIND_PRODUCT,FIND_PRODUCT-10,authored
+r0190,Хочу посмтореть пальто,FIND_PRODUCT,FIND_PRODUCT-10,typo
+r0191,"Слушай, хочу посмотреть пальто",FIND_PRODUCT,FIND_PRODUCT-10,spoken
+r0192,Хочу посмотреть пальто — вот мой запрос,FIND_PRODUCT,FIND_PRODUCT-10,extended
+r0193,Предложи сумку не из кожи,FIND_PRODUCT,FIND_PRODUCT-11,authored
+r0194,Пердложи сумку не из кожи,FIND_PRODUCT,FIND_PRODUCT-11,typo
+r0195,"Слушай, предложи сумку не из кожи",FIND_PRODUCT,FIND_PRODUCT-11,spoken
+r0196,Предложи сумку не из кожи если можно,FIND_PRODUCT,FIND_PRODUCT-11,extended
+r0197,Подбери текстильную сумку,FIND_PRODUCT,FIND_PRODUCT-11,authored
+r0198,Побдери текстильную сумку,FIND_PRODUCT,FIND_PRODUCT-11,typo
+r0199,"Слушай, подбери текстильную сумку",FIND_PRODUCT,FIND_PRODUCT-11,spoken
+r0200,"Подбери текстильную сумку; надеюсь, понятно",FIND_PRODUCT,FIND_PRODUCT-11,extended
+r0201,Мне нужны белые носки,FIND_PRODUCT,FIND_PRODUCT-12,authored
+r0202,Мне нжуны белые носки,FIND_PRODUCT,FIND_PRODUCT-12,typo
+r0203,"Слушай, мне нужны белые носки",FIND_PRODUCT,FIND_PRODUCT-12,spoken
+r0204,Мне нужны белые носки если можно,FIND_PRODUCT,FIND_PRODUCT-12,extended
+r0205,Ищу белые носки в ассортименте,FIND_PRODUCT,FIND_PRODUCT-12,authored
+r0206,Ищу беыле носки в ассортименте,FIND_PRODUCT,FIND_PRODUCT-12,typo
+r0207,От меня такое: ищу белые носки в ассортименте,FIND_PRODUCT,FIND_PRODUCT-12,spoken
+r0208,"Ищу белые носки в ассортименте; надеюсь, понятно",FIND_PRODUCT,FIND_PRODUCT-12,extended
+r0209,Есть что-нибудь из ремней,FIND_PRODUCT,FIND_PRODUCT-13,authored
+r0210,Есть что-нибудь зи ремней,FIND_PRODUCT,FIND_PRODUCT-13,typo
+r0211,"Слушай, есть что-нибудь из ремней",FIND_PRODUCT,FIND_PRODUCT-13,spoken
+r0212,Есть что-нибудь из ремней — вот мой запрос,FIND_PRODUCT,FIND_PRODUCT-13,extended
+r0213,Покажи ремни до пяти тысяч,FIND_PRODUCT,FIND_PRODUCT-13,authored
+r0214,Пкоажи ремни до пяти тысяч,FIND_PRODUCT,FIND_PRODUCT-13,typo
+r0215,От меня такое: покажи ремни до пяти тысяч,FIND_PRODUCT,FIND_PRODUCT-13,spoken
+r0216,Покажи ремни до пяти тысяч — вот мой запрос,FIND_PRODUCT,FIND_PRODUCT-13,extended
+r0217,Хочу каталог свитеров,FIND_PRODUCT,FIND_PRODUCT-14,authored
+r0218,Хочу ктаалог свитеров,FIND_PRODUCT,FIND_PRODUCT-14,typo
+r0219,"В общем, хочу каталог свитеров",FIND_PRODUCT,FIND_PRODUCT-14,spoken
+r0220,Хочу каталог свитеров — это всё,FIND_PRODUCT,FIND_PRODUCT-14,extended
+r0221,Найди модели свитеров на осень,FIND_PRODUCT,FIND_PRODUCT-14,authored
+r0222,Найди модели свитеорв на осень,FIND_PRODUCT,FIND_PRODUCT-14,typo
+r0223,От меня такое: найди модели свитеров на осень,FIND_PRODUCT,FIND_PRODUCT-14,spoken
+r0224,Найди модели свитеров на осень пожалуйста,FIND_PRODUCT,FIND_PRODUCT-14,extended
+r0225,Поменяй обувь а брюки оставь,REPLACE_ITEM,REPLACE_ITEM-01,authored
+r0226,Пмоеняй обувь а брюки оставь,REPLACE_ITEM,REPLACE_ITEM-01,typo
+r0227,"Слушай, поменяй обувь а брюки оставь",REPLACE_ITEM,REPLACE_ITEM-01,spoken
+r0228,Поменяй обувь а брюки оставь пожалуйста,REPLACE_ITEM,REPLACE_ITEM-01,extended
+r0229,Вместо этих кед нужны другие,REPLACE_ITEM,REPLACE_ITEM-01,authored
+r0230,Вместо этих кед нжуны другие,REPLACE_ITEM,REPLACE_ITEM-01,typo
+r0231,"В общем, вместо этих кед нужны другие",REPLACE_ITEM,REPLACE_ITEM-01,spoken
+r0232,Вместо этих кед нужны другие пожалуйста,REPLACE_ITEM,REPLACE_ITEM-01,extended
+r0233,Оставь комплект но замени верх,REPLACE_ITEM,REPLACE_ITEM-02,authored
+r0234,Оставь комплект он замени верх,REPLACE_ITEM,REPLACE_ITEM-02,typo
+r0235,От меня такое: оставь комплект но замени верх,REPLACE_ITEM,REPLACE_ITEM-02,spoken
+r0236,Оставь комплект но замени верх если можно,REPLACE_ITEM,REPLACE_ITEM-02,extended
+r0237,Только верх поменяй,REPLACE_ITEM,REPLACE_ITEM-02,authored
+r0238,Тольок верх поменяй,REPLACE_ITEM,REPLACE_ITEM-02,typo
+r0239,Если коротко: только верх поменяй,REPLACE_ITEM,REPLACE_ITEM-02,spoken
+r0240,Только верх поменяй — это всё,REPLACE_ITEM,REPLACE_ITEM-02,extended
+r0241,Не трогай рубашку замени джинсы,REPLACE_ITEM,REPLACE_ITEM-03,authored
+r0242,Не трогай рубашку замени джнисы,REPLACE_ITEM,REPLACE_ITEM-03,typo
+r0243,"Слушай, не трогай рубашку замени джинсы",REPLACE_ITEM,REPLACE_ITEM-03,spoken
+r0244,"Не трогай рубашку замени джинсы; надеюсь, понятно",REPLACE_ITEM,REPLACE_ITEM-03,extended
+r0245,Поменяй одни джинсы,REPLACE_ITEM,REPLACE_ITEM-03,authored
+r0246,Поменяй одни дижнсы,REPLACE_ITEM,REPLACE_ITEM-03,typo
+r0247,"Ну вот, поменяй одни джинсы",REPLACE_ITEM,REPLACE_ITEM-03,spoken
+r0248,Поменяй одни джинсы — это всё,REPLACE_ITEM,REPLACE_ITEM-03,extended
+r0249,Лоферы вместо ботинок поставь,REPLACE_ITEM,REPLACE_ITEM-04,authored
+r0250,Лоферы вместо ботинок постаьв,REPLACE_ITEM,REPLACE_ITEM-04,typo
+r0251,От меня такое: лоферы вместо ботинок поставь,REPLACE_ITEM,REPLACE_ITEM-04,spoken
+r0252,Лоферы вместо ботинок поставь пожалуйста,REPLACE_ITEM,REPLACE_ITEM-04,extended
+r0253,В этот образ вместо ботинок лоферы,REPLACE_ITEM,REPLACE_ITEM-04,authored
+r0254,В этто образ вместо ботинок лоферы,REPLACE_ITEM,REPLACE_ITEM-04,typo
+r0255,"В общем, в этот образ вместо ботинок лоферы",REPLACE_ITEM,REPLACE_ITEM-04,spoken
+r0256,В этот образ вместо ботинок лоферы — это всё,REPLACE_ITEM,REPLACE_ITEM-04,extended
+r0257,Замени куртку на пальто,REPLACE_ITEM,REPLACE_ITEM-05,authored
+r0258,Замени куртку на апльто,REPLACE_ITEM,REPLACE_ITEM-05,typo
+r0259,Пишу на ходу: замени куртку на пальто,REPLACE_ITEM,REPLACE_ITEM-05,spoken
+r0260,Замени куртку на пальто если можно,REPLACE_ITEM,REPLACE_ITEM-05,extended
+r0261,Куртку убери пальто возьми,REPLACE_ITEM,REPLACE_ITEM-05,authored
+r0262,Куртку убери пальто овзьми,REPLACE_ITEM,REPLACE_ITEM-05,typo
+r0263,"В общем, куртку убери пальто возьми",REPLACE_ITEM,REPLACE_ITEM-05,spoken
+r0264,Куртку убери пальто возьми пожалуйста,REPLACE_ITEM,REPLACE_ITEM-05,extended
+r0265,Эту сумку обменяй на рюкзак,REPLACE_ITEM,REPLACE_ITEM-06,authored
+r0266,Эту сумук обменяй на рюкзак,REPLACE_ITEM,REPLACE_ITEM-06,typo
+r0267,"Слушай, эту сумку обменяй на рюкзак",REPLACE_ITEM,REPLACE_ITEM-06,spoken
+r0268,Эту сумку обменяй на рюкзак — это всё,REPLACE_ITEM,REPLACE_ITEM-06,extended
+r0269,Вместо сумки в наборе нужен рюкзак,REPLACE_ITEM,REPLACE_ITEM-06,authored
+r0270,Вместо сумки в наборе унжен рюкзак,REPLACE_ITEM,REPLACE_ITEM-06,typo
+r0271,"В общем, вместо сумки в наборе нужен рюкзак",REPLACE_ITEM,REPLACE_ITEM-06,spoken
+r0272,Вместо сумки в наборе нужен рюкзак — это всё,REPLACE_ITEM,REPLACE_ITEM-06,extended
+r0273,Рубашку поменяем на белую,REPLACE_ITEM,REPLACE_ITEM-07,authored
+r0274,Рубашку поемняем на белую,REPLACE_ITEM,REPLACE_ITEM-07,typo
+r0275,От меня такое: рубашку поменяем на белую,REPLACE_ITEM,REPLACE_ITEM-07,spoken
+r0276,"Рубашку поменяем на белую; надеюсь, понятно",REPLACE_ITEM,REPLACE_ITEM-07,extended
+r0277,Другую рубашку сюда,REPLACE_ITEM,REPLACE_ITEM-07,authored
+r0278,Друугю рубашку сюда,REPLACE_ITEM,REPLACE_ITEM-07,typo
+r0279,"В общем, другую рубашку сюда",REPLACE_ITEM,REPLACE_ITEM-07,spoken
+r0280,Другую рубашку сюда пожалуйста,REPLACE_ITEM,REPLACE_ITEM-07,extended
+r0281,Обнови только нижнюю часть,REPLACE_ITEM,REPLACE_ITEM-08,authored
+r0282,Обнови только инжнюю часть,REPLACE_ITEM,REPLACE_ITEM-08,typo
+r0283,"Слушай, обнови только нижнюю часть",REPLACE_ITEM,REPLACE_ITEM-08,spoken
+r0284,Обнови только нижнюю часть пожалуйста,REPLACE_ITEM,REPLACE_ITEM-08,extended
+r0285,Низ заменить остальное зафиксируй,REPLACE_ITEM,REPLACE_ITEM-08,authored
+r0286,Низ замнеить остальное зафиксируй,REPLACE_ITEM,REPLACE_ITEM-08,typo
+r0287,"В общем, низ заменить остальное зафиксируй",REPLACE_ITEM,REPLACE_ITEM-08,spoken
+r0288,Низ заменить остальное зафиксируй — это всё,REPLACE_ITEM,REPLACE_ITEM-08,extended
+r0289,Не меняя обуви подставь другие брюки,REPLACE_ITEM,REPLACE_ITEM-09,authored
+r0290,Не меняя обуви посдтавь другие брюки,REPLACE_ITEM,REPLACE_ITEM-09,typo
+r0291,"Ну вот, не меняя обуви подставь другие брюки",REPLACE_ITEM,REPLACE_ITEM-09,spoken
+r0292,Не меняя обуви подставь другие брюки пожалуйста,REPLACE_ITEM,REPLACE_ITEM-09,extended
+r0293,Смени брюки не весь лук,REPLACE_ITEM,REPLACE_ITEM-09,authored
+r0294,Смени брюки ен весь лук,REPLACE_ITEM,REPLACE_ITEM-09,typo
+r0295,"Слушай, смени брюки не весь лук",REPLACE_ITEM,REPLACE_ITEM-09,spoken
+r0296,Смени брюки не весь лук если можно,REPLACE_ITEM,REPLACE_ITEM-09,extended
+r0297,Выбери другую пару кед сюда,REPLACE_ITEM,REPLACE_ITEM-10,authored
+r0298,Выбери другую паур кед сюда,REPLACE_ITEM,REPLACE_ITEM-10,typo
+r0299,От меня такое: выбери другую пару кед сюда,REPLACE_ITEM,REPLACE_ITEM-10,spoken
+r0300,"Выбери другую пару кед сюда; надеюсь, понятно",REPLACE_ITEM,REPLACE_ITEM-10,extended
+r0301,Эти кеды замени второй парой,REPLACE_ITEM,REPLACE_ITEM-10,authored
+r0302,Эти кеды змаени второй парой,REPLACE_ITEM,REPLACE_ITEM-10,typo
+r0303,Если коротко: эти кеды замени второй парой,REPLACE_ITEM,REPLACE_ITEM-10,spoken
+r0304,Эти кеды замени второй парой пожалуйста,REPLACE_ITEM,REPLACE_ITEM-10,extended
+r0305,Переодень только свитер,REPLACE_ITEM,REPLACE_ITEM-11,authored
+r0306,Переодень тлоько свитер,REPLACE_ITEM,REPLACE_ITEM-11,typo
+r0307,"В общем, переодень только свитер",REPLACE_ITEM,REPLACE_ITEM-11,spoken
+r0308,Переодень только свитер вот что хотел сказать,REPLACE_ITEM,REPLACE_ITEM-11,extended
+r0309,Свитер на свитшот поменяй,REPLACE_ITEM,REPLACE_ITEM-11,authored
+r0310,Свитер на свитшто поменяй,REPLACE_ITEM,REPLACE_ITEM-11,typo
+r0311,Если коротко: свитер на свитшот поменяй,REPLACE_ITEM,REPLACE_ITEM-11,spoken
+r0312,Свитер на свитшот поменяй — вот мой запрос,REPLACE_ITEM,REPLACE_ITEM-11,extended
+r0313,Один аксессуар хочу заменить,REPLACE_ITEM,REPLACE_ITEM-12,authored
+r0314,Один аскессуар хочу заменить,REPLACE_ITEM,REPLACE_ITEM-12,typo
+r0315,"Ну вот, один аксессуар хочу заменить",REPLACE_ITEM,REPLACE_ITEM-12,spoken
+r0316,Один аксессуар хочу заменить вот что хотел сказать,REPLACE_ITEM,REPLACE_ITEM-12,extended
+r0317,Замена нужна лишь ремню,REPLACE_ITEM,REPLACE_ITEM-12,authored
+r0318,Замена унжна лишь ремню,REPLACE_ITEM,REPLACE_ITEM-12,typo
+r0319,"Слушай, замена нужна лишь ремню",REPLACE_ITEM,REPLACE_ITEM-12,spoken
+r0320,Замена нужна лишь ремню если можно,REPLACE_ITEM,REPLACE_ITEM-12,extended
+r0321,Оставь всё кроме футболки подбери ей замену,REPLACE_ITEM,REPLACE_ITEM-13,authored
+r0322,Оставь всё корме футболки подбери ей замену,REPLACE_ITEM,REPLACE_ITEM-13,typo
+r0323,Пишу на ходу: оставь всё кроме футболки подбери ей замену,REPLACE_ITEM,REPLACE_ITEM-13,spoken
+r0324,Оставь всё кроме футболки подбери ей замену — это всё,REPLACE_ITEM,REPLACE_ITEM-13,extended
+r0325,На месте футболки пусть будет поло,REPLACE_ITEM,REPLACE_ITEM-13,authored
+r0326,На месте футболки пусть бдует поло,REPLACE_ITEM,REPLACE_ITEM-13,typo
+r0327,Пишу на ходу: на месте футболки пусть будет поло,REPLACE_ITEM,REPLACE_ITEM-13,spoken
+r0328,На месте футболки пусть будет поло если можно,REPLACE_ITEM,REPLACE_ITEM-13,extended
+r0329,Сохрани остальное а головной убор смени,REPLACE_ITEM,REPLACE_ITEM-14,authored
+r0330,Сохрани сотальное а головной убор смени,REPLACE_ITEM,REPLACE_ITEM-14,typo
+r0331,Если коротко: сохрани остальное а головной убор смени,REPLACE_ITEM,REPLACE_ITEM-14,spoken
+r0332,Сохрани остальное а головной убор смени если можно,REPLACE_ITEM,REPLACE_ITEM-14,extended
+r0333,Поменяй в выбранном комплекте кепку,REPLACE_ITEM,REPLACE_ITEM-14,authored
+r0334,Поменяй в выбранном комплекте кпеку,REPLACE_ITEM,REPLACE_ITEM-14,typo
+r0335,Пишу на ходу: поменяй в выбранном комплекте кепку,REPLACE_ITEM,REPLACE_ITEM-14,spoken
+r0336,Поменяй в выбранном комплекте кепку если можно,REPLACE_ITEM,REPLACE_ITEM-14,extended
+r0337,Покажи другой вариант образа,ALTERNATIVE,ALTERNATIVE-01,authored
+r0338,Покажи другой варинат образа,ALTERNATIVE,ALTERNATIVE-01,typo
+r0339,Если коротко: покажи другой вариант образа,ALTERNATIVE,ALTERNATIVE-01,spoken
+r0340,Покажи другой вариант образа вот что хотел сказать,ALTERNATIVE,ALTERNATIVE-01,extended
+r0341,Давай альтернативный комплект,ALTERNATIVE,ALTERNATIVE-01,authored
+r0342,Давай альтернативный комлпект,ALTERNATIVE,ALTERNATIVE-01,typo
+r0343,От меня такое: давай альтернативный комплект,ALTERNATIVE,ALTERNATIVE-01,spoken
+r0344,Давай альтернативный комплект — это всё,ALTERNATIVE,ALTERNATIVE-01,extended
+r0345,Можно ещё один вариант целиком,ALTERNATIVE,ALTERNATIVE-02,authored
+r0346,Можно ещё один вариант цлеиком,ALTERNATIVE,ALTERNATIVE-02,typo
+r0347,От меня такое: можно ещё один вариант целиком,ALTERNATIVE,ALTERNATIVE-02,spoken
+r0348,Можно ещё один вариант целиком вот что хотел сказать,ALTERNATIVE,ALTERNATIVE-02,extended
+r0349,Ещё один образ из других вещей,ALTERNATIVE,ALTERNATIVE-02,authored
+r0350,Ещё один образ из других веещй,ALTERNATIVE,ALTERNATIVE-02,typo
+r0351,От меня такое: ещё один образ из других вещей,ALTERNATIVE,ALTERNATIVE-02,spoken
+r0352,"Ещё один образ из других вещей; надеюсь, понятно",ALTERNATIVE,ALTERNATIVE-02,extended
+r0353,Этот лук не зашёл предложи следующий,ALTERNATIVE,ALTERNATIVE-03,authored
+r0354,Этот лук не зашёл предложи следующйи,ALTERNATIVE,ALTERNATIVE-03,typo
+r0355,"Ну вот, этот лук не зашёл предложи следующий",ALTERNATIVE,ALTERNATIVE-03,spoken
+r0356,Этот лук не зашёл предложи следующий если можно,ALTERNATIVE,ALTERNATIVE-03,extended
+r0357,Пролистай до следующего лука,ALTERNATIVE,ALTERNATIVE-03,authored
+r0358,Пролистай до слдеующего лука,ALTERNATIVE,ALTERNATIVE-03,typo
+r0359,"В общем, пролистай до следующего лука",ALTERNATIVE,ALTERNATIVE-03,spoken
+r0360,Пролистай до следующего лука вот что хотел сказать,ALTERNATIVE,ALTERNATIVE-03,extended
+r0361,Иначе собери весь набор,ALTERNATIVE,ALTERNATIVE-04,authored
+r0362,Иначе собери евсь набор,ALTERNATIVE,ALTERNATIVE-04,typo
+r0363,"Слушай, иначе собери весь набор",ALTERNATIVE,ALTERNATIVE-04,spoken
+r0364,Иначе собери весь набор вот что хотел сказать,ALTERNATIVE,ALTERNATIVE-04,extended
+r0365,Хочу вторую версию комплекта,ALTERNATIVE,ALTERNATIVE-04,authored
+r0366,Хочу творую версию комплекта,ALTERNATIVE,ALTERNATIVE-04,typo
+r0367,"В общем, хочу вторую версию комплекта",ALTERNATIVE,ALTERNATIVE-04,spoken
+r0368,"Хочу вторую версию комплекта; надеюсь, понятно",ALTERNATIVE,ALTERNATIVE-04,extended
+r0369,Есть альтернатива этому сочетанию,ALTERNATIVE,ALTERNATIVE-05,authored
+r0370,Есть альтернатвиа этому сочетанию,ALTERNATIVE,ALTERNATIVE-05,typo
+r0371,Пишу на ходу: есть альтернатива этому сочетанию,ALTERNATIVE,ALTERNATIVE-05,spoken
+r0372,Есть альтернатива этому сочетанию — это всё,ALTERNATIVE,ALTERNATIVE-05,extended
+r0373,Придумай замену образу целиком,ALTERNATIVE,ALTERNATIVE-05,authored
+r0374,Придумай змаену образу целиком,ALTERNATIVE,ALTERNATIVE-05,typo
+r0375,"Слушай, придумай замену образу целиком",ALTERNATIVE,ALTERNATIVE-05,spoken
+r0376,Придумай замену образу целиком вот что хотел сказать,ALTERNATIVE,ALTERNATIVE-05,extended
+r0377,А какой ещё комплект подошёл бы,ALTERNATIVE,ALTERNATIVE-06,authored
+r0378,А какой ещё комплкет подошёл бы,ALTERNATIVE,ALTERNATIVE-06,typo
+r0379,Если коротко: а какой ещё комплект подошёл бы,ALTERNATIVE,ALTERNATIVE-06,spoken
+r0380,"А какой ещё комплект подошёл бы; надеюсь, понятно",ALTERNATIVE,ALTERNATIVE-06,extended
+r0381,Другой набор в том же стиле,ALTERNATIVE,ALTERNATIVE-06,authored
+r0382,Другой набро в том же стиле,ALTERNATIVE,ALTERNATIVE-06,typo
+r0383,Пишу на ходу: другой набор в том же стиле,ALTERNATIVE,ALTERNATIVE-06,spoken
+r0384,"Другой набор в том же стиле; надеюсь, понятно",ALTERNATIVE,ALTERNATIVE-06,extended
+r0385,Хочу совсем иной лук,ALTERNATIVE,ALTERNATIVE-07,authored
+r0386,Хочу совсем инйо лук,ALTERNATIVE,ALTERNATIVE-07,typo
+r0387,Если коротко: хочу совсем иной лук,ALTERNATIVE,ALTERNATIVE-07,spoken
+r0388,Хочу совсем иной лук пожалуйста,ALTERNATIVE,ALTERNATIVE-07,extended
+r0389,Весь образ предложи иначе,ALTERNATIVE,ALTERNATIVE-07,authored
+r0390,Весь образ предложи инчае,ALTERNATIVE,ALTERNATIVE-07,typo
+r0391,Если коротко: весь образ предложи иначе,ALTERNATIVE,ALTERNATIVE-07,spoken
+r0392,Весь образ предложи иначе вот что хотел сказать,ALTERNATIVE,ALTERNATIVE-07,extended
+r0393,Первый образ пропустим покажи второй,ALTERNATIVE,ALTERNATIVE-08,authored
+r0394,Первый образ пропустим покажи творой,ALTERNATIVE,ALTERNATIVE-08,typo
+r0395,От меня такое: первый образ пропустим покажи второй,ALTERNATIVE,ALTERNATIVE-08,spoken
+r0396,Первый образ пропустим покажи второй если можно,ALTERNATIVE,ALTERNATIVE-08,extended
+r0397,Можно следующий полный вариант,ALTERNATIVE,ALTERNATIVE-08,authored
+r0398,Можно селдующий полный вариант,ALTERNATIVE,ALTERNATIVE-08,typo
+r0399,"В общем, можно следующий полный вариант",ALTERNATIVE,ALTERNATIVE-08,spoken
+r0400,Можно следующий полный вариант если можно,ALTERNATIVE,ALTERNATIVE-08,extended
+r0401,Повтори подбор с другими вещами,ALTERNATIVE,ALTERNATIVE-09,authored
+r0402,Повтори подбор с дргуими вещами,ALTERNATIVE,ALTERNATIVE-09,typo
+r0403,"В общем, повтори подбор с другими вещами",ALTERNATIVE,ALTERNATIVE-09,spoken
+r0404,"Повтори подбор с другими вещами; надеюсь, понятно",ALTERNATIVE,ALTERNATIVE-09,extended
+r0405,Снова подбери но другой ансамбль,ALTERNATIVE,ALTERNATIVE-09,authored
+r0406,Снова подбери но дургой ансамбль,ALTERNATIVE,ALTERNATIVE-09,typo
+r0407,"Слушай, снова подбери но другой ансамбль",ALTERNATIVE,ALTERNATIVE-09,spoken
+r0408,Снова подбери но другой ансамбль вот что хотел сказать,ALTERNATIVE,ALTERNATIVE-09,extended
+r0409,Не ту же комбинацию а новую,ALTERNATIVE,ALTERNATIVE-10,authored
+r0410,Не ту же комбниацию а новую,ALTERNATIVE,ALTERNATIVE-10,typo
+r0411,"В общем, не ту же комбинацию а новую",ALTERNATIVE,ALTERNATIVE-10,spoken
+r0412,Не ту же комбинацию а новую пожалуйста,ALTERNATIVE,ALTERNATIVE-10,extended
+r0413,Предыдущую комбинацию не повторяй дай другую,ALTERNATIVE,ALTERNATIVE-10,authored
+r0414,Предыдущую комбинацюи не повторяй дай другую,ALTERNATIVE,ALTERNATIVE-10,typo
+r0415,"В общем, предыдущую комбинацию не повторяй дай другую",ALTERNATIVE,ALTERNATIVE-10,spoken
+r0416,Предыдущую комбинацию не повторяй дай другую пожалуйста,ALTERNATIVE,ALTERNATIVE-10,extended
+r0417,Нужен план Б для этого наряда,ALTERNATIVE,ALTERNATIVE-11,authored
+r0418,Нужен план Б лдя этого наряда,ALTERNATIVE,ALTERNATIVE-11,typo
+r0419,"Слушай, нужен план б для этого наряда",ALTERNATIVE,ALTERNATIVE-11,spoken
+r0420,"Нужен план Б для этого наряда; надеюсь, понятно",ALTERNATIVE,ALTERNATIVE-11,extended
+r0421,Альтернативу наряду покажешь,ALTERNATIVE,ALTERNATIVE-11,authored
+r0422,Альтернативу анряду покажешь,ALTERNATIVE,ALTERNATIVE-11,typo
+r0423,"В общем, альтернативу наряду покажешь",ALTERNATIVE,ALTERNATIVE-11,spoken
+r0424,"Альтернативу наряду покажешь; надеюсь, понятно",ALTERNATIVE,ALTERNATIVE-11,extended
+r0425,Мне нужен выбор между двумя образами предложи второй,ALTERNATIVE,ALTERNATIVE-12,authored
+r0426,Мне нужен выбор между двумя образами рпедложи второй,ALTERNATIVE,ALTERNATIVE-12,typo
+r0427,От меня такое: мне нужен выбор между двумя образами предложи второй,ALTERNATIVE,ALTERNATIVE-12,spoken
+r0428,Мне нужен выбор между двумя образами предложи второй если можно,ALTERNATIVE,ALTERNATIVE-12,extended
+r0429,Ещё один лук для сравнения,ALTERNATIVE,ALTERNATIVE-12,authored
+r0430,Ещё один лук дял сравнения,ALTERNATIVE,ALTERNATIVE-12,typo
+r0431,"Слушай, ещё один лук для сравнения",ALTERNATIVE,ALTERNATIVE-12,spoken
+r0432,Ещё один лук для сравнения если можно,ALTERNATIVE,ALTERNATIVE-12,extended
+r0433,Лимит тот же но вариант другой,ALTERNATIVE,ALTERNATIVE-13,authored
+r0434,Лиимт тот же но вариант другой,ALTERNATIVE,ALTERNATIVE-13,typo
+r0435,Если коротко: лимит тот же но вариант другой,ALTERNATIVE,ALTERNATIVE-13,spoken
+r0436,"Лимит тот же но вариант другой; надеюсь, понятно",ALTERNATIVE,ALTERNATIVE-13,extended
+r0437,При тех же условиях другой комплект,ALTERNATIVE,ALTERNATIVE-13,authored
+r0438,При тех же услвоиях другой комплект,ALTERNATIVE,ALTERNATIVE-13,typo
+r0439,"В общем, при тех же условиях другой комплект",ALTERNATIVE,ALTERNATIVE-13,spoken
+r0440,При тех же условиях другой комплект вот что хотел сказать,ALTERNATIVE,ALTERNATIVE-13,extended
+r0441,Не одну замену а новый вариант всего,ALTERNATIVE,ALTERNATIVE-14,authored
+r0442,Не одну замену а ноывй вариант всего,ALTERNATIVE,ALTERNATIVE-14,typo
+r0443,"Слушай, не одну замену а новый вариант всего",ALTERNATIVE,ALTERNATIVE-14,spoken
+r0444,Не одну замену а новый вариант всего если можно,ALTERNATIVE,ALTERNATIVE-14,extended
+r0445,Давай заново весь лук иначе,ALTERNATIVE,ALTERNATIVE-14,authored
+r0446,Давай заново весь лук ниаче,ALTERNATIVE,ALTERNATIVE-14,typo
+r0447,Пишу на ходу: давай заново весь лук иначе,ALTERNATIVE,ALTERNATIVE-14,spoken
+r0448,Давай заново весь лук иначе — вот мой запрос,ALTERNATIVE,ALTERNATIVE-14,extended
+r0449,Сделай образ дешевле,MAKE_CHEAPER,MAKE_CHEAPER-01,authored
+r0450,Сдеалй образ дешевле,MAKE_CHEAPER,MAKE_CHEAPER-01,typo
+r0451,От меня такое: сделай образ дешевле,MAKE_CHEAPER,MAKE_CHEAPER-01,spoken
+r0452,Сделай образ дешевле — это всё,MAKE_CHEAPER,MAKE_CHEAPER-01,extended
+r0453,Удешеви этот набор,MAKE_CHEAPER,MAKE_CHEAPER-01,authored
+r0454,Удешеви этто набор,MAKE_CHEAPER,MAKE_CHEAPER-01,typo
+r0455,"Ну вот, удешеви этот набор",MAKE_CHEAPER,MAKE_CHEAPER-01,spoken
+r0456,Удешеви этот набор — вот мой запрос,MAKE_CHEAPER,MAKE_CHEAPER-01,extended
+r0457,Есть похожее подешевле,MAKE_CHEAPER,MAKE_CHEAPER-02,authored
+r0458,Есть похжоее подешевле,MAKE_CHEAPER,MAKE_CHEAPER-02,typo
+r0459,"Ну вот, есть похожее подешевле",MAKE_CHEAPER,MAKE_CHEAPER-02,spoken
+r0460,"Есть похожее подешевле; надеюсь, понятно",MAKE_CHEAPER,MAKE_CHEAPER-02,extended
+r0461,Найди менее дорогой аналог,MAKE_CHEAPER,MAKE_CHEAPER-02,authored
+r0462,Найди менее дооргой аналог,MAKE_CHEAPER,MAKE_CHEAPER-02,typo
+r0463,"В общем, найди менее дорогой аналог",MAKE_CHEAPER,MAKE_CHEAPER-02,spoken
+r0464,Найди менее дорогой аналог пожалуйста,MAKE_CHEAPER,MAKE_CHEAPER-02,extended
+r0465,Слишком кусается цена снизь стоимость комплекта,MAKE_CHEAPER,MAKE_CHEAPER-03,authored
+r0466,Слишком кусается цена снизь стоимость комплекат,MAKE_CHEAPER,MAKE_CHEAPER-03,typo
+r0467,От меня такое: слишком кусается цена снизь стоимость комплекта,MAKE_CHEAPER,MAKE_CHEAPER-03,spoken
+r0468,Слишком кусается цена снизь стоимость комплекта — это всё,MAKE_CHEAPER,MAKE_CHEAPER-03,extended
+r0469,Попробуй собрать за меньшие деньги,MAKE_CHEAPER,MAKE_CHEAPER-03,authored
+r0470,Попрбоуй собрать за меньшие деньги,MAKE_CHEAPER,MAKE_CHEAPER-03,typo
+r0471,"Слушай, попробуй собрать за меньшие деньги",MAKE_CHEAPER,MAKE_CHEAPER-03,spoken
+r0472,"Попробуй собрать за меньшие деньги; надеюсь, понятно",MAKE_CHEAPER,MAKE_CHEAPER-03,extended
+r0473,Хочу сэкономить на этом луке,MAKE_CHEAPER,MAKE_CHEAPER-04,authored
+r0474,Хочу сэкономить ан этом луке,MAKE_CHEAPER,MAKE_CHEAPER-04,typo
+r0475,"В общем, хочу сэкономить на этом луке",MAKE_CHEAPER,MAKE_CHEAPER-04,spoken
+r0476,Хочу сэкономить на этом луке — это всё,MAKE_CHEAPER,MAKE_CHEAPER-04,extended
+r0477,Предложи эконом версию,MAKE_CHEAPER,MAKE_CHEAPER-04,authored
+r0478,Предложи эокном версию,MAKE_CHEAPER,MAKE_CHEAPER-04,typo
+r0479,"В общем, предложи эконом версию",MAKE_CHEAPER,MAKE_CHEAPER-04,spoken
+r0480,Предложи эконом версию — это всё,MAKE_CHEAPER,MAKE_CHEAPER-04,extended
+r0481,Подбери бюджетнее без смены стиля,MAKE_CHEAPER,MAKE_CHEAPER-05,authored
+r0482,Подбери юбджетнее без смены стиля,MAKE_CHEAPER,MAKE_CHEAPER-05,typo
+r0483,"В общем, подбери бюджетнее без смены стиля",MAKE_CHEAPER,MAKE_CHEAPER-05,spoken
+r0484,Подбери бюджетнее без смены стиля пожалуйста,MAKE_CHEAPER,MAKE_CHEAPER-05,extended
+r0485,Тот же стиль но дешевле,MAKE_CHEAPER,MAKE_CHEAPER-05,authored
+r0486,Тот же стлиь но дешевле,MAKE_CHEAPER,MAKE_CHEAPER-05,typo
+r0487,"Ну вот, тот же стиль но дешевле",MAKE_CHEAPER,MAKE_CHEAPER-05,spoken
+r0488,"Тот же стиль но дешевле; надеюсь, понятно",MAKE_CHEAPER,MAKE_CHEAPER-05,extended
+r0489,Сократи итог чека,MAKE_CHEAPER,MAKE_CHEAPER-06,authored
+r0490,Сократи итог чеак,MAKE_CHEAPER,MAKE_CHEAPER-06,typo
+r0491,"В общем, сократи итог чека",MAKE_CHEAPER,MAKE_CHEAPER-06,spoken
+r0492,Сократи итог чека — это всё,MAKE_CHEAPER,MAKE_CHEAPER-06,extended
+r0493,Итоговую сумму можно поменьше,MAKE_CHEAPER,MAKE_CHEAPER-06,authored
+r0494,Итоговую сумму можно помнеьше,MAKE_CHEAPER,MAKE_CHEAPER-06,typo
+r0495,Пишу на ходу: итоговую сумму можно поменьше,MAKE_CHEAPER,MAKE_CHEAPER-06,spoken
+r0496,Итоговую сумму можно поменьше — вот мой запрос,MAKE_CHEAPER,MAKE_CHEAPER-06,extended
+r0497,Нельзя ли обойтись дешевле,MAKE_CHEAPER,MAKE_CHEAPER-07,authored
+r0498,Неьлзя ли обойтись дешевле,MAKE_CHEAPER,MAKE_CHEAPER-07,typo
+r0499,"Слушай, нельзя ли обойтись дешевле",MAKE_CHEAPER,MAKE_CHEAPER-07,spoken
+r0500,"Нельзя ли обойтись дешевле; надеюсь, понятно",MAKE_CHEAPER,MAKE_CHEAPER-07,extended
+r0501,Давай не такой дорогой наряд,MAKE_CHEAPER,MAKE_CHEAPER-07,authored
+r0502,Дваай не такой дорогой наряд,MAKE_CHEAPER,MAKE_CHEAPER-07,typo
+r0503,От меня такое: давай не такой дорогой наряд,MAKE_CHEAPER,MAKE_CHEAPER-07,spoken
+r0504,Давай не такой дорогой наряд если можно,MAKE_CHEAPER,MAKE_CHEAPER-07,extended
+r0505,Уменьши траты не задавая новый лимит,MAKE_CHEAPER,MAKE_CHEAPER-08,authored
+r0506,Уменьши траты не задавяа новый лимит,MAKE_CHEAPER,MAKE_CHEAPER-08,typo
+r0507,"В общем, уменьши траты не задавая новый лимит",MAKE_CHEAPER,MAKE_CHEAPER-08,spoken
+r0508,"Уменьши траты не задавая новый лимит; надеюсь, понятно",MAKE_CHEAPER,MAKE_CHEAPER-08,extended
+r0509,Потрать меньше на мой образ,MAKE_CHEAPER,MAKE_CHEAPER-08,authored
+r0510,Потраьт меньше на мой образ,MAKE_CHEAPER,MAKE_CHEAPER-08,typo
+r0511,"Ну вот, потрать меньше на мой образ",MAKE_CHEAPER,MAKE_CHEAPER-08,spoken
+r0512,Потрать меньше на мой образ — это всё,MAKE_CHEAPER,MAKE_CHEAPER-08,extended
+r0513,Поищи доступнее среди аналогов,MAKE_CHEAPER,MAKE_CHEAPER-09,authored
+r0514,Поиищ доступнее среди аналогов,MAKE_CHEAPER,MAKE_CHEAPER-09,typo
+r0515,Пишу на ходу: поищи доступнее среди аналогов,MAKE_CHEAPER,MAKE_CHEAPER-09,spoken
+r0516,"Поищи доступнее среди аналогов; надеюсь, понятно",MAKE_CHEAPER,MAKE_CHEAPER-09,extended
+r0517,Нужен более доступный по цене набор,MAKE_CHEAPER,MAKE_CHEAPER-09,authored
+r0518,Нужен более доступнйы по цене набор,MAKE_CHEAPER,MAKE_CHEAPER-09,typo
+r0519,"Слушай, нужен более доступный по цене набор",MAKE_CHEAPER,MAKE_CHEAPER-09,spoken
+r0520,"Нужен более доступный по цене набор; надеюсь, понятно",MAKE_CHEAPER,MAKE_CHEAPER-09,extended
+r0521,Образ хороший но дороговат удешеви,MAKE_CHEAPER,MAKE_CHEAPER-10,authored
+r0522,Образ охроший но дороговат удешеви,MAKE_CHEAPER,MAKE_CHEAPER-10,typo
+r0523,Пишу на ходу: образ хороший но дороговат удешеви,MAKE_CHEAPER,MAKE_CHEAPER-10,spoken
+r0524,Образ хороший но дороговат удешеви — вот мой запрос,MAKE_CHEAPER,MAKE_CHEAPER-10,extended
+r0525,Вариант нравится а цену бы пониже,MAKE_CHEAPER,MAKE_CHEAPER-10,authored
+r0526,Вариант рнавится а цену бы пониже,MAKE_CHEAPER,MAKE_CHEAPER-10,typo
+r0527,От меня такое: вариант нравится а цену бы пониже,MAKE_CHEAPER,MAKE_CHEAPER-10,spoken
+r0528,Вариант нравится а цену бы пониже вот что хотел сказать,MAKE_CHEAPER,MAKE_CHEAPER-10,extended
+r0529,Где можно выиграть в цене пересобери,MAKE_CHEAPER,MAKE_CHEAPER-11,authored
+r0530,Где можно выиграть в цене пересобреи,MAKE_CHEAPER,MAKE_CHEAPER-11,typo
+r0531,"В общем, где можно выиграть в цене пересобери",MAKE_CHEAPER,MAKE_CHEAPER-11,spoken
+r0532,Где можно выиграть в цене пересобери — вот мой запрос,MAKE_CHEAPER,MAKE_CHEAPER-11,extended
+r0533,Сэкономь при подборе вещей,MAKE_CHEAPER,MAKE_CHEAPER-11,authored
+r0534,Сэкономь при подборе евщей,MAKE_CHEAPER,MAKE_CHEAPER-11,typo
+r0535,Пишу на ходу: сэкономь при подборе вещей,MAKE_CHEAPER,MAKE_CHEAPER-11,spoken
+r0536,Сэкономь при подборе вещей вот что хотел сказать,MAKE_CHEAPER,MAKE_CHEAPER-11,extended
+r0537,Сбрось стоимость за счёт другой пары,MAKE_CHEAPER,MAKE_CHEAPER-12,authored
+r0538,Сбрось стиомость за счёт другой пары,MAKE_CHEAPER,MAKE_CHEAPER-12,typo
+r0539,"Слушай, сбрось стоимость за счёт другой пары",MAKE_CHEAPER,MAKE_CHEAPER-12,spoken
+r0540,Сбрось стоимость за счёт другой пары пожалуйста,MAKE_CHEAPER,MAKE_CHEAPER-12,extended
+r0541,Подешевле обувь чтобы чек уменьшился,MAKE_CHEAPER,MAKE_CHEAPER-12,authored
+r0542,Подешевле обувь чтобы чек муеньшился,MAKE_CHEAPER,MAKE_CHEAPER-12,typo
+r0543,"Ну вот, подешевле обувь чтобы чек уменьшился",MAKE_CHEAPER,MAKE_CHEAPER-12,spoken
+r0544,Подешевле обувь чтобы чек уменьшился — это всё,MAKE_CHEAPER,MAKE_CHEAPER-12,extended
+r0545,Сделай цену скромнее,MAKE_CHEAPER,MAKE_CHEAPER-13,authored
+r0546,Сделай цену скормнее,MAKE_CHEAPER,MAKE_CHEAPER-13,typo
+r0547,Если коротко: сделай цену скромнее,MAKE_CHEAPER,MAKE_CHEAPER-13,spoken
+r0548,"Сделай цену скромнее; надеюсь, понятно",MAKE_CHEAPER,MAKE_CHEAPER-13,extended
+r0549,Составь экономный вариант этого комплекта,MAKE_CHEAPER,MAKE_CHEAPER-13,authored
+r0550,Сотсавь экономный вариант этого комплекта,MAKE_CHEAPER,MAKE_CHEAPER-13,typo
+r0551,Пишу на ходу: составь экономный вариант этого комплекта,MAKE_CHEAPER,MAKE_CHEAPER-13,spoken
+r0552,Составь экономный вариант этого комплекта если можно,MAKE_CHEAPER,MAKE_CHEAPER-13,extended
+r0553,Не хочу столько платить предложи дешевле,MAKE_CHEAPER,MAKE_CHEAPER-14,authored
+r0554,Не хочу тсолько платить предложи дешевле,MAKE_CHEAPER,MAKE_CHEAPER-14,typo
+r0555,От меня такое: не хочу столько платить предложи дешевле,MAKE_CHEAPER,MAKE_CHEAPER-14,spoken
+r0556,Не хочу столько платить предложи дешевле если можно,MAKE_CHEAPER,MAKE_CHEAPER-14,extended
+r0557,Покажи недорогую версию выбранного,MAKE_CHEAPER,MAKE_CHEAPER-14,authored
+r0558,Покажи недорогую весрию выбранного,MAKE_CHEAPER,MAKE_CHEAPER-14,typo
+r0559,"В общем, покажи недорогую версию выбранного",MAKE_CHEAPER,MAKE_CHEAPER-14,spoken
+r0560,Покажи недорогую версию выбранного если можно,MAKE_CHEAPER,MAKE_CHEAPER-14,extended
+r0561,Теперь максимум 45000,UPDATE_BUDGET,UPDATE_BUDGET-01,authored
+r0562,Теперь маскимум 45000,UPDATE_BUDGET,UPDATE_BUDGET-01,typo
+r0563,Пишу на ходу: теперь максимум 45000,UPDATE_BUDGET,UPDATE_BUDGET-01,spoken
+r0564,Теперь максимум 45000 если можно,UPDATE_BUDGET,UPDATE_BUDGET-01,extended
+r0565,Измени мой предел на 45к,UPDATE_BUDGET,UPDATE_BUDGET-01,authored
+r0566,Измени мой пердел на 45к,UPDATE_BUDGET,UPDATE_BUDGET-01,typo
+r0567,Если коротко: измени мой предел на 45к,UPDATE_BUDGET,UPDATE_BUDGET-01,spoken
+r0568,Измени мой предел на 45к — вот мой запрос,UPDATE_BUDGET,UPDATE_BUDGET-01,extended
+r0569,Бюджет подними до шестидесяти тысяч,UPDATE_BUDGET,UPDATE_BUDGET-02,authored
+r0570,Бюджет подними до ешстидесяти тысяч,UPDATE_BUDGET,UPDATE_BUDGET-02,typo
+r0571,От меня такое: бюджет подними до шестидесяти тысяч,UPDATE_BUDGET,UPDATE_BUDGET-02,spoken
+r0572,Бюджет подними до шестидесяти тысяч — вот мой запрос,UPDATE_BUDGET,UPDATE_BUDGET-02,extended
+r0573,Ставлю потолок шестьдесят тысяч,UPDATE_BUDGET,UPDATE_BUDGET-02,authored
+r0574,Сталвю потолок шестьдесят тысяч,UPDATE_BUDGET,UPDATE_BUDGET-02,typo
+r0575,"Ну вот, ставлю потолок шестьдесят тысяч",UPDATE_BUDGET,UPDATE_BUDGET-02,spoken
+r0576,Ставлю потолок шестьдесят тысяч если можно,UPDATE_BUDGET,UPDATE_BUDGET-02,extended
+r0577,Уменьши лимит до 25000 тенге,UPDATE_BUDGET,UPDATE_BUDGET-03,authored
+r0578,Уменьши лимит до 25000 тегне,UPDATE_BUDGET,UPDATE_BUDGET-03,typo
+r0579,"Ну вот, уменьши лимит до 25000 тенге",UPDATE_BUDGET,UPDATE_BUDGET-03,spoken
+r0580,"Уменьши лимит до 25000 тенге; надеюсь, понятно",UPDATE_BUDGET,UPDATE_BUDGET-03,extended
+r0581,Новая граница расходов 25к,UPDATE_BUDGET,UPDATE_BUDGET-03,authored
+r0582,Новая граница расхдоов 25к,UPDATE_BUDGET,UPDATE_BUDGET-03,typo
+r0583,"Слушай, новая граница расходов 25к",UPDATE_BUDGET,UPDATE_BUDGET-03,spoken
+r0584,Новая граница расходов 25к пожалуйста,UPDATE_BUDGET,UPDATE_BUDGET-03,extended
+r0585,На обувь не больше 15000,UPDATE_BUDGET,UPDATE_BUDGET-04,authored
+r0586,На обувь не обльше 15000,UPDATE_BUDGET,UPDATE_BUDGET-04,typo
+r0587,Если коротко: на обувь не больше 15000,UPDATE_BUDGET,UPDATE_BUDGET-04,spoken
+r0588,На обувь не больше 15000 — вот мой запрос,UPDATE_BUDGET,UPDATE_BUDGET-04,extended
+r0589,Поставь отдельный лимит на кеды,UPDATE_BUDGET,UPDATE_BUDGET-04,authored
+r0590,Поставь отдельный лимит на кдеы,UPDATE_BUDGET,UPDATE_BUDGET-04,typo
+r0591,От меня такое: поставь отдельный лимит на кеды,UPDATE_BUDGET,UPDATE_BUDGET-04,spoken
+r0592,Поставь отдельный лимит на кеды пожалуйста,UPDATE_BUDGET,UPDATE_BUDGET-04,extended
+r0593,Могу потратить ещё пять тысяч сверх старого лимита,UPDATE_BUDGET,UPDATE_BUDGET-05,authored
+r0594,Могу потратить ещё пять тысяч всерх старого лимита,UPDATE_BUDGET,UPDATE_BUDGET-05,typo
+r0595,От меня такое: могу потратить ещё пять тысяч сверх старого лимита,UPDATE_BUDGET,UPDATE_BUDGET-05,spoken
+r0596,Могу потратить ещё пять тысяч сверх старого лимита вот что хотел сказать,UPDATE_BUDGET,UPDATE_BUDGET-05,extended
+r0597,Увеличь бюджет на 5000 ₸,UPDATE_BUDGET,UPDATE_BUDGET-05,authored
+r0598,Увеличь юбджет на 5000 ₸,UPDATE_BUDGET,UPDATE_BUDGET-05,typo
+r0599,Пишу на ходу: увеличь бюджет на 5000 ₸,UPDATE_BUDGET,UPDATE_BUDGET-05,spoken
+r0600,Увеличь бюджет на 5000 ₸ — это всё,UPDATE_BUDGET,UPDATE_BUDGET-05,extended
+r0601,Поменяй диапазон от 20 до 40 тысяч,UPDATE_BUDGET,UPDATE_BUDGET-06,authored
+r0602,Поменяй диаапзон от 20 до 40 тысяч,UPDATE_BUDGET,UPDATE_BUDGET-06,typo
+r0603,Пишу на ходу: поменяй диапазон от 20 до 40 тысяч,UPDATE_BUDGET,UPDATE_BUDGET-06,spoken
+r0604,Поменяй диапазон от 20 до 40 тысяч — это всё,UPDATE_BUDGET,UPDATE_BUDGET-06,extended
+r0605,Считай отныне бюджет 20000–40000,UPDATE_BUDGET,UPDATE_BUDGET-06,authored
+r0606,Считай отныне бюдежт 20000–40000,UPDATE_BUDGET,UPDATE_BUDGET-06,typo
+r0607,"Ну вот, считай отныне бюджет 20000–40000",UPDATE_BUDGET,UPDATE_BUDGET-06,spoken
+r0608,"Считай отныне бюджет 20000–40000; надеюсь, понятно",UPDATE_BUDGET,UPDATE_BUDGET-06,extended
+r0609,Верхняя планка теперь 38000,UPDATE_BUDGET,UPDATE_BUDGET-07,authored
+r0610,Верхняя лпанка теперь 38000,UPDATE_BUDGET,UPDATE_BUDGET-07,typo
+r0611,Если коротко: верхняя планка теперь 38000,UPDATE_BUDGET,UPDATE_BUDGET-07,spoken
+r0612,Верхняя планка теперь 38000 если можно,UPDATE_BUDGET,UPDATE_BUDGET-07,extended
+r0613,Договоримся о пределе в 38 тысяч,UPDATE_BUDGET,UPDATE_BUDGET-07,authored
+r0614,Договоримся о пределе в 38 ытсяч,UPDATE_BUDGET,UPDATE_BUDGET-07,typo
+r0615,"В общем, договоримся о пределе в 38 тысяч",UPDATE_BUDGET,UPDATE_BUDGET-07,spoken
+r0616,Договоримся о пределе в 38 тысяч если можно,UPDATE_BUDGET,UPDATE_BUDGET-07,extended
+r0617,Больше тридцати тысяч не тратим,UPDATE_BUDGET,UPDATE_BUDGET-08,authored
+r0618,Больше тридцаит тысяч не тратим,UPDATE_BUDGET,UPDATE_BUDGET-08,typo
+r0619,От меня такое: больше тридцати тысяч не тратим,UPDATE_BUDGET,UPDATE_BUDGET-08,spoken
+r0620,Больше тридцати тысяч не тратим вот что хотел сказать,UPDATE_BUDGET,UPDATE_BUDGET-08,extended
+r0621,Зафиксируй максимум 30к,UPDATE_BUDGET,UPDATE_BUDGET-08,authored
+r0622,Зафиксируй максимму 30к,UPDATE_BUDGET,UPDATE_BUDGET-08,typo
+r0623,"Ну вот, зафиксируй максимум 30к",UPDATE_BUDGET,UPDATE_BUDGET-08,spoken
+r0624,Зафиксируй максимум 30к — это всё,UPDATE_BUDGET,UPDATE_BUDGET-08,extended
+r0625,Давай считать бюджетом 70000,UPDATE_BUDGET,UPDATE_BUDGET-09,authored
+r0626,Давай считать бюджеотм 70000,UPDATE_BUDGET,UPDATE_BUDGET-09,typo
+r0627,Пишу на ходу: давай считать бюджетом 70000,UPDATE_BUDGET,UPDATE_BUDGET-09,spoken
+r0628,"Давай считать бюджетом 70000; надеюсь, понятно",UPDATE_BUDGET,UPDATE_BUDGET-09,extended
+r0629,Обнови сумму до семидесяти тысяч,UPDATE_BUDGET,UPDATE_BUDGET-09,authored
+r0630,Обонви сумму до семидесяти тысяч,UPDATE_BUDGET,UPDATE_BUDGET-09,typo
+r0631,От меня такое: обнови сумму до семидесяти тысяч,UPDATE_BUDGET,UPDATE_BUDGET-09,spoken
+r0632,Обнови сумму до семидесяти тысяч если можно,UPDATE_BUDGET,UPDATE_BUDGET-09,extended
+r0633,На весь образ выделяю 50000 тенге,UPDATE_BUDGET,UPDATE_BUDGET-10,authored
+r0634,На весь образ выдлеяю 50000 тенге,UPDATE_BUDGET,UPDATE_BUDGET-10,typo
+r0635,"В общем, на весь образ выделяю 50000 тенге",UPDATE_BUDGET,UPDATE_BUDGET-10,spoken
+r0636,На весь образ выделяю 50000 тенге — это всё,UPDATE_BUDGET,UPDATE_BUDGET-10,extended
+r0637,Мой новый лимит на всё 50к,UPDATE_BUDGET,UPDATE_BUDGET-10,authored
+r0638,Мой ноывй лимит на всё 50к,UPDATE_BUDGET,UPDATE_BUDGET-10,typo
+r0639,Пишу на ходу: мой новый лимит на всё 50к,UPDATE_BUDGET,UPDATE_BUDGET-10,spoken
+r0640,"Мой новый лимит на всё 50к; надеюсь, понятно",UPDATE_BUDGET,UPDATE_BUDGET-10,extended
+r0641,Бюджет не снимай увеличь до 55000,UPDATE_BUDGET,UPDATE_BUDGET-11,authored
+r0642,Бюджет не снимай увелиьч до 55000,UPDATE_BUDGET,UPDATE_BUDGET-11,typo
+r0643,Пишу на ходу: бюджет не снимай увеличь до 55000,UPDATE_BUDGET,UPDATE_BUDGET-11,spoken
+r0644,Бюджет не снимай увеличь до 55000 вот что хотел сказать,UPDATE_BUDGET,UPDATE_BUDGET-11,extended
+r0645,Не отменяй потолок поставь 55 тысяч,UPDATE_BUDGET,UPDATE_BUDGET-11,authored
+r0646,Не омтеняй потолок поставь 55 тысяч,UPDATE_BUDGET,UPDATE_BUDGET-11,typo
+r0647,"В общем, не отменяй потолок поставь 55 тысяч",UPDATE_BUDGET,UPDATE_BUDGET-11,spoken
+r0648,"Не отменяй потолок поставь 55 тысяч; надеюсь, понятно",UPDATE_BUDGET,UPDATE_BUDGET-11,extended
+r0649,Потолок на куртку понизь вдвое,UPDATE_BUDGET,UPDATE_BUDGET-12,authored
+r0650,Потолок на куртку понизь ввдое,UPDATE_BUDGET,UPDATE_BUDGET-12,typo
+r0651,"Ну вот, потолок на куртку понизь вдвое",UPDATE_BUDGET,UPDATE_BUDGET-12,spoken
+r0652,Потолок на куртку понизь вдвое — вот мой запрос,UPDATE_BUDGET,UPDATE_BUDGET-12,extended
+r0653,Уменьши ограничение по цене куртки,UPDATE_BUDGET,UPDATE_BUDGET-12,authored
+r0654,Уменьши ограничение по цене куртик,UPDATE_BUDGET,UPDATE_BUDGET-12,typo
+r0655,"Ну вот, уменьши ограничение по цене куртки",UPDATE_BUDGET,UPDATE_BUDGET-12,spoken
+r0656,Уменьши ограничение по цене куртки — это всё,UPDATE_BUDGET,UPDATE_BUDGET-12,extended
+r0657,Меньше десяти тысяч не рассматриваем,UPDATE_BUDGET,UPDATE_BUDGET-13,authored
+r0658,Меньше десяти тысяч не рассматирваем,UPDATE_BUDGET,UPDATE_BUDGET-13,typo
+r0659,Если коротко: меньше десяти тысяч не рассматриваем,UPDATE_BUDGET,UPDATE_BUDGET-13,spoken
+r0660,Меньше десяти тысяч не рассматриваем — это всё,UPDATE_BUDGET,UPDATE_BUDGET-13,extended
+r0661,Нижний порог выставь 10000,UPDATE_BUDGET,UPDATE_BUDGET-13,authored
+r0662,Нижний порог ывставь 10000,UPDATE_BUDGET,UPDATE_BUDGET-13,typo
+r0663,"В общем, нижний порог выставь 10000",UPDATE_BUDGET,UPDATE_BUDGET-13,spoken
+r0664,Нижний порог выставь 10000 пожалуйста,UPDATE_BUDGET,UPDATE_BUDGET-13,extended
+r0665,Поправка в сумме у меня 32000,UPDATE_BUDGET,UPDATE_BUDGET-14,authored
+r0666,Попраква в сумме у меня 32000,UPDATE_BUDGET,UPDATE_BUDGET-14,typo
+r0667,Если коротко: поправка в сумме у меня 32000,UPDATE_BUDGET,UPDATE_BUDGET-14,spoken
+r0668,"Поправка в сумме у меня 32000; надеюсь, понятно",UPDATE_BUDGET,UPDATE_BUDGET-14,extended
+r0669,Вместо 35000 теперь бюджет 32000,UPDATE_BUDGET,UPDATE_BUDGET-14,authored
+r0670,Вмсето 35000 теперь бюджет 32000,UPDATE_BUDGET,UPDATE_BUDGET-14,typo
+r0671,"Слушай, вместо 35000 теперь бюджет 32000",UPDATE_BUDGET,UPDATE_BUDGET-14,spoken
+r0672,Вместо 35000 теперь бюджет 32000 — вот мой запрос,UPDATE_BUDGET,UPDATE_BUDGET-14,extended
+r0673,Убери лимит бюджета,REMOVE_BUDGET,REMOVE_BUDGET-01,authored
+r0674,Убери лимит бюждета,REMOVE_BUDGET,REMOVE_BUDGET-01,typo
+r0675,Если коротко: убери лимит бюджета,REMOVE_BUDGET,REMOVE_BUDGET-01,spoken
+r0676,Убери лимит бюджета — вот мой запрос,REMOVE_BUDGET,REMOVE_BUDGET-01,extended
+r0677,Сотри верхнюю границу цены,REMOVE_BUDGET,REMOVE_BUDGET-01,authored
+r0678,Сотри верхнюю рганицу цены,REMOVE_BUDGET,REMOVE_BUDGET-01,typo
+r0679,"В общем, сотри верхнюю границу цены",REMOVE_BUDGET,REMOVE_BUDGET-01,spoken
+r0680,Сотри верхнюю границу цены пожалуйста,REMOVE_BUDGET,REMOVE_BUDGET-01,extended
+r0681,Цена не имеет значения,REMOVE_BUDGET,REMOVE_BUDGET-02,authored
+r0682,Цена не имеет знчаения,REMOVE_BUDGET,REMOVE_BUDGET-02,typo
+r0683,"Ну вот, цена не имеет значения",REMOVE_BUDGET,REMOVE_BUDGET-02,spoken
+r0684,Цена не имеет значения вот что хотел сказать,REMOVE_BUDGET,REMOVE_BUDGET-02,extended
+r0685,Стоимостью больше не ограничивай,REMOVE_BUDGET,REMOVE_BUDGET-02,authored
+r0686,Стоимостью больше не ограинчивай,REMOVE_BUDGET,REMOVE_BUDGET-02,typo
+r0687,"Ну вот, стоимостью больше не ограничивай",REMOVE_BUDGET,REMOVE_BUDGET-02,spoken
+r0688,Стоимостью больше не ограничивай если можно,REMOVE_BUDGET,REMOVE_BUDGET-02,extended
+r0689,Сними потолок расходов,REMOVE_BUDGET,REMOVE_BUDGET-03,authored
+r0690,Сними потолок расходво,REMOVE_BUDGET,REMOVE_BUDGET-03,typo
+r0691,От меня такое: сними потолок расходов,REMOVE_BUDGET,REMOVE_BUDGET-03,spoken
+r0692,"Сними потолок расходов; надеюсь, понятно",REMOVE_BUDGET,REMOVE_BUDGET-03,extended
+r0693,Отмени ценовой потолок,REMOVE_BUDGET,REMOVE_BUDGET-03,authored
+r0694,Отмени ценоовй потолок,REMOVE_BUDGET,REMOVE_BUDGET-03,typo
+r0695,Пишу на ходу: отмени ценовой потолок,REMOVE_BUDGET,REMOVE_BUDGET-03,spoken
+r0696,Отмени ценовой потолок вот что хотел сказать,REMOVE_BUDGET,REMOVE_BUDGET-03,extended
+r0697,Не учитывай бюджет совсем,REMOVE_BUDGET,REMOVE_BUDGET-04,authored
+r0698,Не учитывай бюджет совсме,REMOVE_BUDGET,REMOVE_BUDGET-04,typo
+r0699,"Ну вот, не учитывай бюджет совсем",REMOVE_BUDGET,REMOVE_BUDGET-04,spoken
+r0700,Не учитывай бюджет совсем вот что хотел сказать,REMOVE_BUDGET,REMOVE_BUDGET-04,extended
+r0701,Ищи без финансовых ограничений,REMOVE_BUDGET,REMOVE_BUDGET-04,authored
+r0702,Ищи без финнасовых ограничений,REMOVE_BUDGET,REMOVE_BUDGET-04,typo
+r0703,"Слушай, ищи без финансовых ограничений",REMOVE_BUDGET,REMOVE_BUDGET-04,spoken
+r0704,Ищи без финансовых ограничений пожалуйста,REMOVE_BUDGET,REMOVE_BUDGET-04,extended
+r0705,Можно за любые деньги,REMOVE_BUDGET,REMOVE_BUDGET-05,authored
+r0706,Можно за любые деьнги,REMOVE_BUDGET,REMOVE_BUDGET-05,typo
+r0707,"Слушай, можно за любые деньги",REMOVE_BUDGET,REMOVE_BUDGET-05,spoken
+r0708,Можно за любые деньги — это всё,REMOVE_BUDGET,REMOVE_BUDGET-05,extended
+r0709,Теперь любая цена подходит,REMOVE_BUDGET,REMOVE_BUDGET-05,authored
+r0710,Теперь любая цена похдодит,REMOVE_BUDGET,REMOVE_BUDGET-05,typo
+r0711,Пишу на ходу: теперь любая цена подходит,REMOVE_BUDGET,REMOVE_BUDGET-05,spoken
+r0712,Теперь любая цена подходит если можно,REMOVE_BUDGET,REMOVE_BUDGET-05,extended
+r0713,Забудь мои тридцать тысяч без лимита,REMOVE_BUDGET,REMOVE_BUDGET-06,authored
+r0714,Забдуь мои тридцать тысяч без лимита,REMOVE_BUDGET,REMOVE_BUDGET-06,typo
+r0715,"Слушай, забудь мои тридцать тысяч без лимита",REMOVE_BUDGET,REMOVE_BUDGET-06,spoken
+r0716,Забудь мои тридцать тысяч без лимита пожалуйста,REMOVE_BUDGET,REMOVE_BUDGET-06,extended
+r0717,Прежний предел больше не действует,REMOVE_BUDGET,REMOVE_BUDGET-06,authored
+r0718,Пренжий предел больше не действует,REMOVE_BUDGET,REMOVE_BUDGET-06,typo
+r0719,Пишу на ходу: прежний предел больше не действует,REMOVE_BUDGET,REMOVE_BUDGET-06,spoken
+r0720,Прежний предел больше не действует вот что хотел сказать,REMOVE_BUDGET,REMOVE_BUDGET-06,extended
+r0721,Не нужен фильтр по сумме,REMOVE_BUDGET,REMOVE_BUDGET-07,authored
+r0722,Не нужен ифльтр по сумме,REMOVE_BUDGET,REMOVE_BUDGET-07,typo
+r0723,От меня такое: не нужен фильтр по сумме,REMOVE_BUDGET,REMOVE_BUDGET-07,spoken
+r0724,Не нужен фильтр по сумме если можно,REMOVE_BUDGET,REMOVE_BUDGET-07,extended
+r0725,Отключи ценовой фильтр,REMOVE_BUDGET,REMOVE_BUDGET-07,authored
+r0726,Отключи ценоовй фильтр,REMOVE_BUDGET,REMOVE_BUDGET-07,typo
+r0727,Если коротко: отключи ценовой фильтр,REMOVE_BUDGET,REMOVE_BUDGET-07,spoken
+r0728,Отключи ценовой фильтр пожалуйста,REMOVE_BUDGET,REMOVE_BUDGET-07,extended
+r0729,Бюджет теперь не ограничен,REMOVE_BUDGET,REMOVE_BUDGET-08,authored
+r0730,Бюждет теперь не ограничен,REMOVE_BUDGET,REMOVE_BUDGET-08,typo
+r0731,"Ну вот, бюджет теперь не ограничен",REMOVE_BUDGET,REMOVE_BUDGET-08,spoken
+r0732,Бюджет теперь не ограничен — вот мой запрос,REMOVE_BUDGET,REMOVE_BUDGET-08,extended
+r0733,Лимита по деньгам больше нет,REMOVE_BUDGET,REMOVE_BUDGET-08,authored
+r0734,Лмиита по деньгам больше нет,REMOVE_BUDGET,REMOVE_BUDGET-08,typo
+r0735,"Ну вот, лимита по деньгам больше нет",REMOVE_BUDGET,REMOVE_BUDGET-08,spoken
+r0736,Лимита по деньгам больше нет — это всё,REMOVE_BUDGET,REMOVE_BUDGET-08,extended
+r0737,Не поднимай порог а убери его,REMOVE_BUDGET,REMOVE_BUDGET-09,authored
+r0738,Не поднмиай порог а убери его,REMOVE_BUDGET,REMOVE_BUDGET-09,typo
+r0739,Если коротко: не поднимай порог а убери его,REMOVE_BUDGET,REMOVE_BUDGET-09,spoken
+r0740,Не поднимай порог а убери его — это всё,REMOVE_BUDGET,REMOVE_BUDGET-09,extended
+r0741,Отменяю саму границу стоимости,REMOVE_BUDGET,REMOVE_BUDGET-09,authored
+r0742,Отменяю саму границу сотимости,REMOVE_BUDGET,REMOVE_BUDGET-09,typo
+r0743,"Слушай, отменяю саму границу стоимости",REMOVE_BUDGET,REMOVE_BUDGET-09,spoken
+r0744,Отменяю саму границу стоимости — вот мой запрос,REMOVE_BUDGET,REMOVE_BUDGET-09,extended
+r0745,Сними ограничение по цене обуви,REMOVE_BUDGET,REMOVE_BUDGET-10,authored
+r0746,Сними ограинчение по цене обуви,REMOVE_BUDGET,REMOVE_BUDGET-10,typo
+r0747,"Слушай, сними ограничение по цене обуви",REMOVE_BUDGET,REMOVE_BUDGET-10,spoken
+r0748,Сними ограничение по цене обуви — вот мой запрос,REMOVE_BUDGET,REMOVE_BUDGET-10,extended
+r0749,На обувь потолок не ставим,REMOVE_BUDGET,REMOVE_BUDGET-10,authored
+r0750,На обувь потолок не ставми,REMOVE_BUDGET,REMOVE_BUDGET-10,typo
+r0751,"Ну вот, на обувь потолок не ставим",REMOVE_BUDGET,REMOVE_BUDGET-10,spoken
+r0752,"На обувь потолок не ставим; надеюсь, понятно",REMOVE_BUDGET,REMOVE_BUDGET-10,extended
+r0753,Можно выйти за любую сумму,REMOVE_BUDGET,REMOVE_BUDGET-11,authored
+r0754,Можно выйти за любую сумум,REMOVE_BUDGET,REMOVE_BUDGET-11,typo
+r0755,Пишу на ходу: можно выйти за любую сумму,REMOVE_BUDGET,REMOVE_BUDGET-11,spoken
+r0756,Можно выйти за любую сумму — вот мой запрос,REMOVE_BUDGET,REMOVE_BUDGET-11,extended
+r0757,Максимальную сумму не задаём,REMOVE_BUDGET,REMOVE_BUDGET-11,authored
+r0758,Максимальную сумму не задёам,REMOVE_BUDGET,REMOVE_BUDGET-11,typo
+r0759,Пишу на ходу: максимальную сумму не задаём,REMOVE_BUDGET,REMOVE_BUDGET-11,spoken
+r0760,Максимальную сумму не задаём если можно,REMOVE_BUDGET,REMOVE_BUDGET-11,extended
+r0761,Денег хватит не ставь рамок,REMOVE_BUDGET,REMOVE_BUDGET-12,authored
+r0762,Денег хватит не ставь рамко,REMOVE_BUDGET,REMOVE_BUDGET-12,typo
+r0763,"В общем, денег хватит не ставь рамок",REMOVE_BUDGET,REMOVE_BUDGET-12,spoken
+r0764,Денег хватит не ставь рамок если можно,REMOVE_BUDGET,REMOVE_BUDGET-12,extended
+r0765,Суммой нас не связывай,REMOVE_BUDGET,REMOVE_BUDGET-12,authored
+r0766,Суммой нас не всязывай,REMOVE_BUDGET,REMOVE_BUDGET-12,typo
+r0767,"В общем, суммой нас не связывай",REMOVE_BUDGET,REMOVE_BUDGET-12,spoken
+r0768,"Суммой нас не связывай; надеюсь, понятно",REMOVE_BUDGET,REMOVE_BUDGET-12,extended
+r0769,Очисти диапазон бюджета,REMOVE_BUDGET,REMOVE_BUDGET-13,authored
+r0770,Очисти диапазно бюджета,REMOVE_BUDGET,REMOVE_BUDGET-13,typo
+r0771,Если коротко: очисти диапазон бюджета,REMOVE_BUDGET,REMOVE_BUDGET-13,spoken
+r0772,"Очисти диапазон бюджета; надеюсь, понятно",REMOVE_BUDGET,REMOVE_BUDGET-13,extended
+r0773,Сбрось настройки лимита цены,REMOVE_BUDGET,REMOVE_BUDGET-13,authored
+r0774,Сбрось настройки лимита ецны,REMOVE_BUDGET,REMOVE_BUDGET-13,typo
+r0775,"Слушай, сбрось настройки лимита цены",REMOVE_BUDGET,REMOVE_BUDGET-13,spoken
+r0776,Сбрось настройки лимита цены пожалуйста,REMOVE_BUDGET,REMOVE_BUDGET-13,extended
+r0777,Давай выбирать независимо от стоимости,REMOVE_BUDGET,REMOVE_BUDGET-14,authored
+r0778,Давай выбирать независмио от стоимости,REMOVE_BUDGET,REMOVE_BUDGET-14,typo
+r0779,"Слушай, давай выбирать независимо от стоимости",REMOVE_BUDGET,REMOVE_BUDGET-14,spoken
+r0780,Давай выбирать независимо от стоимости вот что хотел сказать,REMOVE_BUDGET,REMOVE_BUDGET-14,extended
+r0781,Бюджет в подборе игнорируй,REMOVE_BUDGET,REMOVE_BUDGET-14,authored
+r0782,Бюджет в подборе игнорриуй,REMOVE_BUDGET,REMOVE_BUDGET-14,typo
+r0783,"Слушай, бюджет в подборе игнорируй",REMOVE_BUDGET,REMOVE_BUDGET-14,spoken
+r0784,"Бюджет в подборе игнорируй; надеюсь, понятно",REMOVE_BUDGET,REMOVE_BUDGET-14,extended
+r0785,Не предлагай мне худи,UPDATE_PREFERENCES,UPDATE_PREFERENCES-01,authored
+r0786,Не предлагай мне хдуи,UPDATE_PREFERENCES,UPDATE_PREFERENCES-01,typo
+r0787,"В общем, не предлагай мне худи",UPDATE_PREFERENCES,UPDATE_PREFERENCES-01,spoken
+r0788,Не предлагай мне худи пожалуйста,UPDATE_PREFERENCES,UPDATE_PREFERENCES-01,extended
+r0789,Запиши что толстовки не люблю,UPDATE_PREFERENCES,UPDATE_PREFERENCES-01,authored
+r0790,Запиши что толстовки не юлблю,UPDATE_PREFERENCES,UPDATE_PREFERENCES-01,typo
+r0791,Пишу на ходу: запиши что толстовки не люблю,UPDATE_PREFERENCES,UPDATE_PREFERENCES-01,spoken
+r0792,"Запиши что толстовки не люблю; надеюсь, понятно",UPDATE_PREFERENCES,UPDATE_PREFERENCES-01,extended
+r0793,Запомни мне нравится зелёный,UPDATE_PREFERENCES,UPDATE_PREFERENCES-02,authored
+r0794,Запомин мне нравится зелёный,UPDATE_PREFERENCES,UPDATE_PREFERENCES-02,typo
+r0795,Пишу на ходу: запомни мне нравится зелёный,UPDATE_PREFERENCES,UPDATE_PREFERENCES-02,spoken
+r0796,Запомни мне нравится зелёный пожалуйста,UPDATE_PREFERENCES,UPDATE_PREFERENCES-02,extended
+r0797,В мои предпочтения добавь зелёные вещи,UPDATE_PREFERENCES,UPDATE_PREFERENCES-02,authored
+r0798,В мои пердпочтения добавь зелёные вещи,UPDATE_PREFERENCES,UPDATE_PREFERENCES-02,typo
+r0799,Пишу на ходу: в мои предпочтения добавь зелёные вещи,UPDATE_PREFERENCES,UPDATE_PREFERENCES-02,spoken
+r0800,В мои предпочтения добавь зелёные вещи — вот мой запрос,UPDATE_PREFERENCES,UPDATE_PREFERENCES-02,extended
+r0801,Исключи кожу из будущих подборок,UPDATE_PREFERENCES,UPDATE_PREFERENCES-03,authored
+r0802,Исключи кожу из убдущих подборок,UPDATE_PREFERENCES,UPDATE_PREFERENCES-03,typo
+r0803,"Ну вот, исключи кожу из будущих подборок",UPDATE_PREFERENCES,UPDATE_PREFERENCES-03,spoken
+r0804,Исключи кожу из будущих подборок вот что хотел сказать,UPDATE_PREFERENCES,UPDATE_PREFERENCES-03,extended
+r0805,Больше никакой кожи для меня,UPDATE_PREFERENCES,UPDATE_PREFERENCES-03,authored
+r0806,Больше никакой кожи дял меня,UPDATE_PREFERENCES,UPDATE_PREFERENCES-03,typo
+r0807,От меня такое: больше никакой кожи для меня,UPDATE_PREFERENCES,UPDATE_PREFERENCES-03,spoken
+r0808,Больше никакой кожи для меня — это всё,UPDATE_PREFERENCES,UPDATE_PREFERENCES-03,extended
+r0809,Я предпочитаю свободный крой,UPDATE_PREFERENCES,UPDATE_PREFERENCES-04,authored
+r0810,Я предпочитаю свообдный крой,UPDATE_PREFERENCES,UPDATE_PREFERENCES-04,typo
+r0811,Пишу на ходу: я предпочитаю свободный крой,UPDATE_PREFERENCES,UPDATE_PREFERENCES-04,spoken
+r0812,Я предпочитаю свободный крой пожалуйста,UPDATE_PREFERENCES,UPDATE_PREFERENCES-04,extended
+r0813,Учти мою любовь к оверсайзу,UPDATE_PREFERENCES,UPDATE_PREFERENCES-04,authored
+r0814,Учти омю любовь к оверсайзу,UPDATE_PREFERENCES,UPDATE_PREFERENCES-04,typo
+r0815,"Слушай, учти мою любовь к оверсайзу",UPDATE_PREFERENCES,UPDATE_PREFERENCES-04,spoken
+r0816,Учти мою любовь к оверсайзу если можно,UPDATE_PREFERENCES,UPDATE_PREFERENCES-04,extended
+r0817,Убери розовый из любимых цветов,UPDATE_PREFERENCES,UPDATE_PREFERENCES-05,authored
+r0818,Убеир розовый из любимых цветов,UPDATE_PREFERENCES,UPDATE_PREFERENCES-05,typo
+r0819,"Ну вот, убери розовый из любимых цветов",UPDATE_PREFERENCES,UPDATE_PREFERENCES-05,spoken
+r0820,Убери розовый из любимых цветов — вот мой запрос,UPDATE_PREFERENCES,UPDATE_PREFERENCES-05,extended
+r0821,Розовый больше не нравится запомни,UPDATE_PREFERENCES,UPDATE_PREFERENCES-05,authored
+r0822,Роозвый больше не нравится запомни,UPDATE_PREFERENCES,UPDATE_PREFERENCES-05,typo
+r0823,Если коротко: розовый больше не нравится запомни,UPDATE_PREFERENCES,UPDATE_PREFERENCES-05,spoken
+r0824,Розовый больше не нравится запомни — вот мой запрос,UPDATE_PREFERENCES,UPDATE_PREFERENCES-05,extended
+r0825,Всегда учитывай мой деловой стиль,UPDATE_PREFERENCES,UPDATE_PREFERENCES-06,authored
+r0826,Всегда учитывай мой деловой ситль,UPDATE_PREFERENCES,UPDATE_PREFERENCES-06,typo
+r0827,"В общем, всегда учитывай мой деловой стиль",UPDATE_PREFERENCES,UPDATE_PREFERENCES-06,spoken
+r0828,Всегда учитывай мой деловой стиль если можно,UPDATE_PREFERENCES,UPDATE_PREFERENCES-06,extended
+r0829,Запиши мой стиль как офисный,UPDATE_PREFERENCES,UPDATE_PREFERENCES-06,authored
+r0830,Запиши мой тсиль как офисный,UPDATE_PREFERENCES,UPDATE_PREFERENCES-06,typo
+r0831,От меня такое: запиши мой стиль как офисный,UPDATE_PREFERENCES,UPDATE_PREFERENCES-06,spoken
+r0832,Запиши мой стиль как офисный пожалуйста,UPDATE_PREFERENCES,UPDATE_PREFERENCES-06,extended
+r0833,Не люблю узкие брюки запомни,UPDATE_PREFERENCES,UPDATE_PREFERENCES-07,authored
+r0834,Не люлбю узкие брюки запомни,UPDATE_PREFERENCES,UPDATE_PREFERENCES-07,typo
+r0835,Если коротко: не люблю узкие брюки запомни,UPDATE_PREFERENCES,UPDATE_PREFERENCES-07,spoken
+r0836,Не люблю узкие брюки запомни пожалуйста,UPDATE_PREFERENCES,UPDATE_PREFERENCES-07,extended
+r0837,Скинни мне не советуй впредь,UPDATE_PREFERENCES,UPDATE_PREFERENCES-07,authored
+r0838,Скинни мне не совеутй впредь,UPDATE_PREFERENCES,UPDATE_PREFERENCES-07,typo
+r0839,Если коротко: скинни мне не советуй впредь,UPDATE_PREFERENCES,UPDATE_PREFERENCES-07,spoken
+r0840,Скинни мне не советуй впредь — это всё,UPDATE_PREFERENCES,UPDATE_PREFERENCES-07,extended
+r0841,Верни джинсы в доступный выбор,UPDATE_PREFERENCES,UPDATE_PREFERENCES-08,authored
+r0842,Верни джинсы в дсотупный выбор,UPDATE_PREFERENCES,UPDATE_PREFERENCES-08,typo
+r0843,Если коротко: верни джинсы в доступный выбор,UPDATE_PREFERENCES,UPDATE_PREFERENCES-08,spoken
+r0844,Верни джинсы в доступный выбор если можно,UPDATE_PREFERENCES,UPDATE_PREFERENCES-08,extended
+r0845,Джинсы снова можно предлагать,UPDATE_PREFERENCES,UPDATE_PREFERENCES-08,authored
+r0846,Джинсы снова можно предлагаьт,UPDATE_PREFERENCES,UPDATE_PREFERENCES-08,typo
+r0847,От меня такое: джинсы снова можно предлагать,UPDATE_PREFERENCES,UPDATE_PREFERENCES-08,spoken
+r0848,Джинсы снова можно предлагать — это всё,UPDATE_PREFERENCES,UPDATE_PREFERENCES-08,extended
+r0849,Мне не идёт горчичный учитывай,UPDATE_PREFERENCES,UPDATE_PREFERENCES-09,authored
+r0850,Мне не идёт гориччный учитывай,UPDATE_PREFERENCES,UPDATE_PREFERENCES-09,typo
+r0851,Пишу на ходу: мне не идёт горчичный учитывай,UPDATE_PREFERENCES,UPDATE_PREFERENCES-09,spoken
+r0852,Мне не идёт горчичный учитывай вот что хотел сказать,UPDATE_PREFERENCES,UPDATE_PREFERENCES-09,extended
+r0853,Запомни запрет на горчичный,UPDATE_PREFERENCES,UPDATE_PREFERENCES-09,authored
+r0854,Запомни заперт на горчичный,UPDATE_PREFERENCES,UPDATE_PREFERENCES-09,typo
+r0855,"Ну вот, запомни запрет на горчичный",UPDATE_PREFERENCES,UPDATE_PREFERENCES-09,spoken
+r0856,Запомни запрет на горчичный — это всё,UPDATE_PREFERENCES,UPDATE_PREFERENCES-09,extended
+r0857,Мои любимые вещи теперь поло,UPDATE_PREFERENCES,UPDATE_PREFERENCES-10,authored
+r0858,Мои любимые вещи теперь опло,UPDATE_PREFERENCES,UPDATE_PREFERENCES-10,typo
+r0859,"В общем, мои любимые вещи теперь поло",UPDATE_PREFERENCES,UPDATE_PREFERENCES-10,spoken
+r0860,Мои любимые вещи теперь поло — вот мой запрос,UPDATE_PREFERENCES,UPDATE_PREFERENCES-10,extended
+r0861,Поло добавь в предпочтения,UPDATE_PREFERENCES,UPDATE_PREFERENCES-10,authored
+r0862,Поло добавь в предпочтнеия,UPDATE_PREFERENCES,UPDATE_PREFERENCES-10,typo
+r0863,От меня такое: поло добавь в предпочтения,UPDATE_PREFERENCES,UPDATE_PREFERENCES-10,spoken
+r0864,Поло добавь в предпочтения если можно,UPDATE_PREFERENCES,UPDATE_PREFERENCES-10,extended
+r0865,Я против меха не показывай его,UPDATE_PREFERENCES,UPDATE_PREFERENCES-11,authored
+r0866,Я против меха не покаызвай его,UPDATE_PREFERENCES,UPDATE_PREFERENCES-11,typo
+r0867,Если коротко: я против меха не показывай его,UPDATE_PREFERENCES,UPDATE_PREFERENCES-11,spoken
+r0868,Я против меха не показывай его если можно,UPDATE_PREFERENCES,UPDATE_PREFERENCES-11,extended
+r0869,Мех исключи из рекомендаций,UPDATE_PREFERENCES,UPDATE_PREFERENCES-11,authored
+r0870,Мех исклюич из рекомендаций,UPDATE_PREFERENCES,UPDATE_PREFERENCES-11,typo
+r0871,Пишу на ходу: мех исключи из рекомендаций,UPDATE_PREFERENCES,UPDATE_PREFERENCES-11,spoken
+r0872,Мех исключи из рекомендаций пожалуйста,UPDATE_PREFERENCES,UPDATE_PREFERENCES-11,extended
+r0873,Забудь предпочтение по длине,UPDATE_PREFERENCES,UPDATE_PREFERENCES-12,authored
+r0874,Забудь предопчтение по длине,UPDATE_PREFERENCES,UPDATE_PREFERENCES-12,typo
+r0875,"В общем, забудь предпочтение по длине",UPDATE_PREFERENCES,UPDATE_PREFERENCES-12,spoken
+r0876,Забудь предпочтение по длине если можно,UPDATE_PREFERENCES,UPDATE_PREFERENCES-12,extended
+r0877,Сбрось мои пожелания к фасону,UPDATE_PREFERENCES,UPDATE_PREFERENCES-12,authored
+r0878,Сбрось мои пожелания к фсаону,UPDATE_PREFERENCES,UPDATE_PREFERENCES-12,typo
+r0879,Если коротко: сбрось мои пожелания к фасону,UPDATE_PREFERENCES,UPDATE_PREFERENCES-12,spoken
+r0880,Сбрось мои пожелания к фасону — вот мой запрос,UPDATE_PREFERENCES,UPDATE_PREFERENCES-12,extended
+r0881,Хочу чтобы всегда учитывал любовь к классике,UPDATE_PREFERENCES,UPDATE_PREFERENCES-13,authored
+r0882,Хочу чтобы всегда учтиывал любовь к классике,UPDATE_PREFERENCES,UPDATE_PREFERENCES-13,typo
+r0883,Пишу на ходу: хочу чтобы всегда учитывал любовь к классике,UPDATE_PREFERENCES,UPDATE_PREFERENCES-13,spoken
+r0884,Хочу чтобы всегда учитывал любовь к классике пожалуйста,UPDATE_PREFERENCES,UPDATE_PREFERENCES-13,extended
+r0885,Классический стиль пометь любимым,UPDATE_PREFERENCES,UPDATE_PREFERENCES-13,authored
+r0886,Классичсекий стиль пометь любимым,UPDATE_PREFERENCES,UPDATE_PREFERENCES-13,typo
+r0887,"Слушай, классический стиль пометь любимым",UPDATE_PREFERENCES,UPDATE_PREFERENCES-13,spoken
+r0888,Классический стиль пометь любимым вот что хотел сказать,UPDATE_PREFERENCES,UPDATE_PREFERENCES-13,extended
+r0889,Не меняй комплект просто запомни вкус,UPDATE_PREFERENCES,UPDATE_PREFERENCES-14,authored
+r0890,Не меняй комплект просто запомни квус,UPDATE_PREFERENCES,UPDATE_PREFERENCES-14,typo
+r0891,"В общем, не меняй комплект просто запомни вкус",UPDATE_PREFERENCES,UPDATE_PREFERENCES-14,spoken
+r0892,"Не меняй комплект просто запомни вкус; надеюсь, понятно",UPDATE_PREFERENCES,UPDATE_PREFERENCES-14,extended
+r0893,Сохрани предпочтение к светлым тонам,UPDATE_PREFERENCES,UPDATE_PREFERENCES-14,authored
+r0894,Сохрани предпотчение к светлым тонам,UPDATE_PREFERENCES,UPDATE_PREFERENCES-14,typo
+r0895,"Ну вот, сохрани предпочтение к светлым тонам",UPDATE_PREFERENCES,UPDATE_PREFERENCES-14,spoken
+r0896,Сохрани предпочтение к светлым тонам вот что хотел сказать,UPDATE_PREFERENCES,UPDATE_PREFERENCES-14,extended
+r0897,Почему ты выбрал эти брюки,EXPLAIN,EXPLAIN-01,authored
+r0898,Почему ты вырбал эти брюки,EXPLAIN,EXPLAIN-01,typo
+r0899,"В общем, почему ты выбрал эти брюки",EXPLAIN,EXPLAIN-01,spoken
+r0900,Почему ты выбрал эти брюки пожалуйста,EXPLAIN,EXPLAIN-01,extended
+r0901,Объясни свой выбор брюк,EXPLAIN,EXPLAIN-01,authored
+r0902,Объясни свой выбро брюк,EXPLAIN,EXPLAIN-01,typo
+r0903,От меня такое: объясни свой выбор брюк,EXPLAIN,EXPLAIN-01,spoken
+r0904,Объясни свой выбор брюк — вот мой запрос,EXPLAIN,EXPLAIN-01,extended
+r0905,Чем обоснован этот комплект,EXPLAIN,EXPLAIN-02,authored
+r0906,Чем обоснован эотт комплект,EXPLAIN,EXPLAIN-02,typo
+r0907,Пишу на ходу: чем обоснован этот комплект,EXPLAIN,EXPLAIN-02,spoken
+r0908,Чем обоснован этот комплект пожалуйста,EXPLAIN,EXPLAIN-02,extended
+r0909,На чём основана твоя рекомендация,EXPLAIN,EXPLAIN-02,authored
+r0910,На чём осноавна твоя рекомендация,EXPLAIN,EXPLAIN-02,typo
+r0911,От меня такое: на чём основана твоя рекомендация,EXPLAIN,EXPLAIN-02,spoken
+r0912,На чём основана твоя рекомендация пожалуйста,EXPLAIN,EXPLAIN-02,extended
+r0913,Зачем здесь именно кеды,EXPLAIN,EXPLAIN-03,authored
+r0914,Зачме здесь именно кеды,EXPLAIN,EXPLAIN-03,typo
+r0915,Пишу на ходу: зачем здесь именно кеды,EXPLAIN,EXPLAIN-03,spoken
+r0916,Зачем здесь именно кеды если можно,EXPLAIN,EXPLAIN-03,extended
+r0917,Почему в подборке оказались кеды,EXPLAIN,EXPLAIN-03,authored
+r0918,Почему в подборке окаазлись кеды,EXPLAIN,EXPLAIN-03,typo
+r0919,"Ну вот, почему в подборке оказались кеды",EXPLAIN,EXPLAIN-03,spoken
+r0920,Почему в подборке оказались кеды — это всё,EXPLAIN,EXPLAIN-03,extended
+r0921,Расскажи логику своего подбора,EXPLAIN,EXPLAIN-04,authored
+r0922,Расскажи логику своего подобра,EXPLAIN,EXPLAIN-04,typo
+r0923,"В общем, расскажи логику своего подбора",EXPLAIN,EXPLAIN-04,spoken
+r0924,Расскажи логику своего подбора — вот мой запрос,EXPLAIN,EXPLAIN-04,extended
+r0925,Поясни как пришёл к такому луку,EXPLAIN,EXPLAIN-04,authored
+r0926,Поясни как пришёл к такмоу луку,EXPLAIN,EXPLAIN-04,typo
+r0927,"Слушай, поясни как пришёл к такому луку",EXPLAIN,EXPLAIN-04,spoken
+r0928,Поясни как пришёл к такому луку пожалуйста,EXPLAIN,EXPLAIN-04,extended
+r0929,Из-за чего мне предложили эту куртку,EXPLAIN,EXPLAIN-05,authored
+r0930,Из-за чего мне пердложили эту куртку,EXPLAIN,EXPLAIN-05,typo
+r0931,Пишу на ходу: из-за чего мне предложили эту куртку,EXPLAIN,EXPLAIN-05,spoken
+r0932,Из-за чего мне предложили эту куртку — вот мой запрос,EXPLAIN,EXPLAIN-05,extended
+r0933,Чем мотивирован выбор куртки,EXPLAIN,EXPLAIN-05,authored
+r0934,Чем мотивирован ывбор куртки,EXPLAIN,EXPLAIN-05,typo
+r0935,Если коротко: чем мотивирован выбор куртки,EXPLAIN,EXPLAIN-05,spoken
+r0936,Чем мотивирован выбор куртки пожалуйста,EXPLAIN,EXPLAIN-05,extended
+r0937,Какие мои условия повлияли на подбор,EXPLAIN,EXPLAIN-06,authored
+r0938,Какие мои условия опвлияли на подбор,EXPLAIN,EXPLAIN-06,typo
+r0939,От меня такое: какие мои условия повлияли на подбор,EXPLAIN,EXPLAIN-06,spoken
+r0940,Какие мои условия повлияли на подбор если можно,EXPLAIN,EXPLAIN-06,extended
+r0941,Какие пожелания ты учёл в результате,EXPLAIN,EXPLAIN-06,authored
+r0942,Какие пожелания ты учёл в ерзультате,EXPLAIN,EXPLAIN-06,typo
+r0943,"В общем, какие пожелания ты учёл в результате",EXPLAIN,EXPLAIN-06,spoken
+r0944,"Какие пожелания ты учёл в результате; надеюсь, понятно",EXPLAIN,EXPLAIN-06,extended
+r0945,Почему эти цвета в твоём образе вместе,EXPLAIN,EXPLAIN-07,authored
+r0946,Почему эти цвеат в твоём образе вместе,EXPLAIN,EXPLAIN-07,typo
+r0947,От меня такое: почему эти цвета в твоём образе вместе,EXPLAIN,EXPLAIN-07,spoken
+r0948,Почему эти цвета в твоём образе вместе вот что хотел сказать,EXPLAIN,EXPLAIN-07,extended
+r0949,Обоснуй палитру из своей рекомендации,EXPLAIN,EXPLAIN-07,authored
+r0950,Обоснуй палитру из своей еркомендации,EXPLAIN,EXPLAIN-07,typo
+r0951,"Ну вот, обоснуй палитру из своей рекомендации",EXPLAIN,EXPLAIN-07,spoken
+r0952,Обоснуй палитру из своей рекомендации пожалуйста,EXPLAIN,EXPLAIN-07,extended
+r0953,Почему прошлый вариант не прошёл,EXPLAIN,EXPLAIN-08,authored
+r0954,Поечму прошлый вариант не прошёл,EXPLAIN,EXPLAIN-08,typo
+r0955,"Ну вот, почему прошлый вариант не прошёл",EXPLAIN,EXPLAIN-08,spoken
+r0956,Почему прошлый вариант не прошёл вот что хотел сказать,EXPLAIN,EXPLAIN-08,extended
+r0957,Объясни причину отказа в подборе,EXPLAIN,EXPLAIN-08,authored
+r0958,Объясни пирчину отказа в подборе,EXPLAIN,EXPLAIN-08,typo
+r0959,"Ну вот, объясни причину отказа в подборе",EXPLAIN,EXPLAIN-08,spoken
+r0960,Объясни причину отказа в подборе вот что хотел сказать,EXPLAIN,EXPLAIN-08,extended
+r0961,Аргументируй выбор обуви,EXPLAIN,EXPLAIN-09,authored
+r0962,Аргументируй выбро обуви,EXPLAIN,EXPLAIN-09,typo
+r0963,Пишу на ходу: аргументируй выбор обуви,EXPLAIN,EXPLAIN-09,spoken
+r0964,"Аргументируй выбор обуви; надеюсь, понятно",EXPLAIN,EXPLAIN-09,extended
+r0965,Почему предложил именно лоферы,EXPLAIN,EXPLAIN-09,authored
+r0966,Почему предлжоил именно лоферы,EXPLAIN,EXPLAIN-09,typo
+r0967,"Ну вот, почему предложил именно лоферы",EXPLAIN,EXPLAIN-09,spoken
+r0968,Почему предложил именно лоферы — вот мой запрос,EXPLAIN,EXPLAIN-09,extended
+r0969,За что эта модель попала в рекомендацию,EXPLAIN,EXPLAIN-10,authored
+r0970,За что эта модель поапла в рекомендацию,EXPLAIN,EXPLAIN-10,typo
+r0971,От меня такое: за что эта модель попала в рекомендацию,EXPLAIN,EXPLAIN-10,spoken
+r0972,"За что эта модель попала в рекомендацию; надеюсь, понятно",EXPLAIN,EXPLAIN-10,extended
+r0973,Поясни появление этой модели в ответе,EXPLAIN,EXPLAIN-10,authored
+r0974,Поясни повяление этой модели в ответе,EXPLAIN,EXPLAIN-10,typo
+r0975,"Слушай, поясни появление этой модели в ответе",EXPLAIN,EXPLAIN-10,spoken
+r0976,Поясни появление этой модели в ответе — вот мой запрос,EXPLAIN,EXPLAIN-10,extended
+r0977,Я не понял почему выбран тёмный верх,EXPLAIN,EXPLAIN-11,authored
+r0978,Я не понял почему выбран тёнмый верх,EXPLAIN,EXPLAIN-11,typo
+r0979,"Ну вот, я не понял почему выбран тёмный верх",EXPLAIN,EXPLAIN-11,spoken
+r0980,Я не понял почему выбран тёмный верх если можно,EXPLAIN,EXPLAIN-11,extended
+r0981,Почему стилист остановился на этом верхе,EXPLAIN,EXPLAIN-11,authored
+r0982,Почему стилист остановился на этом еврхе,EXPLAIN,EXPLAIN-11,typo
+r0983,Если коротко: почему стилист остановился на этом верхе,EXPLAIN,EXPLAIN-11,spoken
+r0984,Почему стилист остановился на этом верхе — вот мой запрос,EXPLAIN,EXPLAIN-11,extended
+r0985,Расшифруй своё решение по комплекту,EXPLAIN,EXPLAIN-12,authored
+r0986,Расшифруй своё решение по кмоплекту,EXPLAIN,EXPLAIN-12,typo
+r0987,От меня такое: расшифруй своё решение по комплекту,EXPLAIN,EXPLAIN-12,spoken
+r0988,Расшифруй своё решение по комплекту вот что хотел сказать,EXPLAIN,EXPLAIN-12,extended
+r0989,Как ты получил такой результат,EXPLAIN,EXPLAIN-12,authored
+r0990,Как ты получил такой ерзультат,EXPLAIN,EXPLAIN-12,typo
+r0991,"Ну вот, как ты получил такой результат",EXPLAIN,EXPLAIN-12,spoken
+r0992,Как ты получил такой результат — вот мой запрос,EXPLAIN,EXPLAIN-12,extended
+r0993,Почему предложенный образ подходит к моему фото,EXPLAIN,EXPLAIN-13,authored
+r0994,Почему предложенный образ похдодит к моему фото,EXPLAIN,EXPLAIN-13,typo
+r0995,От меня такое: почему предложенный образ подходит к моему фото,EXPLAIN,EXPLAIN-13,spoken
+r0996,Почему предложенный образ подходит к моему фото — это всё,EXPLAIN,EXPLAIN-13,extended
+r0997,Объясни связь рекомендации со снимком,EXPLAIN,EXPLAIN-13,authored
+r0998,Объясни связь рекомендцаии со снимком,EXPLAIN,EXPLAIN-13,typo
+r0999,Пишу на ходу: объясни связь рекомендации со снимком,EXPLAIN,EXPLAIN-13,spoken
+r1000,Объясни связь рекомендации со снимком если можно,EXPLAIN,EXPLAIN-13,extended
+r1001,Почему ты посчитал этот набор офисным,EXPLAIN,EXPLAIN-14,authored
+r1002,Почему ты посичтал этот набор офисным,EXPLAIN,EXPLAIN-14,typo
+r1003,"Ну вот, почему ты посчитал этот набор офисным",EXPLAIN,EXPLAIN-14,spoken
+r1004,Почему ты посчитал этот набор офисным если можно,EXPLAIN,EXPLAIN-14,extended
+r1005,Чем объяснишь формальность выбранного,EXPLAIN,EXPLAIN-14,authored
+r1006,Чем объяснишь форамльность выбранного,EXPLAIN,EXPLAIN-14,typo
+r1007,Пишу на ходу: чем объяснишь формальность выбранного,EXPLAIN,EXPLAIN-14,spoken
+r1008,Чем объяснишь формальность выбранного если можно,EXPLAIN,EXPLAIN-14,extended
+r1009,Сколько стоит рубашка оксфорд,PRODUCT_INFO,PRODUCT_INFO-01,authored
+r1010,Сколько стоит рубашка оксофрд,PRODUCT_INFO,PRODUCT_INFO-01,typo
+r1011,От меня такое: сколько стоит рубашка оксфорд,PRODUCT_INFO,PRODUCT_INFO-01,spoken
+r1012,"Сколько стоит рубашка оксфорд; надеюсь, понятно",PRODUCT_INFO,PRODUCT_INFO-01,extended
+r1013,Назови цену этой рубашки,PRODUCT_INFO,PRODUCT_INFO-01,authored
+r1014,Назови цеун этой рубашки,PRODUCT_INFO,PRODUCT_INFO-01,typo
+r1015,"Слушай, назови цену этой рубашки",PRODUCT_INFO,PRODUCT_INFO-01,spoken
+r1016,Назови цену этой рубашки пожалуйста,PRODUCT_INFO,PRODUCT_INFO-01,extended
+r1017,Какой состав у пальто,PRODUCT_INFO,PRODUCT_INFO-02,authored
+r1018,Какой состав у палтьо,PRODUCT_INFO,PRODUCT_INFO-02,typo
+r1019,"В общем, какой состав у пальто",PRODUCT_INFO,PRODUCT_INFO-02,spoken
+r1020,Какой состав у пальто если можно,PRODUCT_INFO,PRODUCT_INFO-02,extended
+r1021,Из чего сшита эта модель,PRODUCT_INFO,PRODUCT_INFO-02,authored
+r1022,Из чего сштиа эта модель,PRODUCT_INFO,PRODUCT_INFO-02,typo
+r1023,От меня такое: из чего сшита эта модель,PRODUCT_INFO,PRODUCT_INFO-02,spoken
+r1024,Из чего сшита эта модель вот что хотел сказать,PRODUCT_INFO,PRODUCT_INFO-02,extended
+r1025,Какие размеры у кед,PRODUCT_INFO,PRODUCT_INFO-03,authored
+r1026,Какие раземры у кед,PRODUCT_INFO,PRODUCT_INFO-03,typo
+r1027,"Ну вот, какие размеры у кед",PRODUCT_INFO,PRODUCT_INFO-03,spoken
+r1028,"Какие размеры у кед; надеюсь, понятно",PRODUCT_INFO,PRODUCT_INFO-03,extended
+r1029,Расскажи про размерный ряд этих кед,PRODUCT_INFO,PRODUCT_INFO-03,authored
+r1030,Рассакжи про размерный ряд этих кед,PRODUCT_INFO,PRODUCT_INFO-03,typo
+r1031,"Слушай, расскажи про размерный ряд этих кед",PRODUCT_INFO,PRODUCT_INFO-03,spoken
+r1032,Расскажи про размерный ряд этих кед пожалуйста,PRODUCT_INFO,PRODUCT_INFO-03,extended
+r1033,Какого цвета эти брюки,PRODUCT_INFO,PRODUCT_INFO-04,authored
+r1034,Какого цвтеа эти брюки,PRODUCT_INFO,PRODUCT_INFO-04,typo
+r1035,"Ну вот, какого цвета эти брюки",PRODUCT_INFO,PRODUCT_INFO-04,spoken
+r1036,Какого цвета эти брюки — вот мой запрос,PRODUCT_INFO,PRODUCT_INFO-04,extended
+r1037,Цвет в карточке какой,PRODUCT_INFO,PRODUCT_INFO-04,authored
+r1038,Цвет в карточке аккой,PRODUCT_INFO,PRODUCT_INFO-04,typo
+r1039,"В общем, цвет в карточке какой",PRODUCT_INFO,PRODUCT_INFO-04,spoken
+r1040,Цвет в карточке какой вот что хотел сказать,PRODUCT_INFO,PRODUCT_INFO-04,extended
+r1041,Сколько тенге стоят эти ботинки,PRODUCT_INFO,PRODUCT_INFO-05,authored
+r1042,Сколько тенге сотят эти ботинки,PRODUCT_INFO,PRODUCT_INFO-05,typo
+r1043,От меня такое: сколько тенге стоят эти ботинки,PRODUCT_INFO,PRODUCT_INFO-05,spoken
+r1044,"Сколько тенге стоят эти ботинки; надеюсь, понятно",PRODUCT_INFO,PRODUCT_INFO-05,extended
+r1045,Хочу узнать стоимость ботинок,PRODUCT_INFO,PRODUCT_INFO-05,authored
+r1046,Хочу унзать стоимость ботинок,PRODUCT_INFO,PRODUCT_INFO-05,typo
+r1047,"Ну вот, хочу узнать стоимость ботинок",PRODUCT_INFO,PRODUCT_INFO-05,spoken
+r1048,"Хочу узнать стоимость ботинок; надеюсь, понятно",PRODUCT_INFO,PRODUCT_INFO-05,extended
+r1049,Какая ткань у поло,PRODUCT_INFO,PRODUCT_INFO-06,authored
+r1050,Какая ткань у плоо,PRODUCT_INFO,PRODUCT_INFO-06,typo
+r1051,От меня такое: какая ткань у поло,PRODUCT_INFO,PRODUCT_INFO-06,spoken
+r1052,Какая ткань у поло вот что хотел сказать,PRODUCT_INFO,PRODUCT_INFO-06,extended
+r1053,Материал этого поло уточни,PRODUCT_INFO,PRODUCT_INFO-06,authored
+r1054,Материла этого поло уточни,PRODUCT_INFO,PRODUCT_INFO-06,typo
+r1055,"В общем, материал этого поло уточни",PRODUCT_INFO,PRODUCT_INFO-06,spoken
+r1056,Материал этого поло уточни пожалуйста,PRODUCT_INFO,PRODUCT_INFO-06,extended
+r1057,На какой сезон рассчитана куртка,PRODUCT_INFO,PRODUCT_INFO-07,authored
+r1058,На ккаой сезон рассчитана куртка,PRODUCT_INFO,PRODUCT_INFO-07,typo
+r1059,Если коротко: на какой сезон рассчитана куртка,PRODUCT_INFO,PRODUCT_INFO-07,spoken
+r1060,На какой сезон рассчитана куртка если можно,PRODUCT_INFO,PRODUCT_INFO-07,extended
+r1061,Что про сезон написано в карточке,PRODUCT_INFO,PRODUCT_INFO-07,authored
+r1062,Что про сезон написнао в карточке,PRODUCT_INFO,PRODUCT_INFO-07,typo
+r1063,Пишу на ходу: что про сезон написано в карточке,PRODUCT_INFO,PRODUCT_INFO-07,spoken
+r1064,Что про сезон написано в карточке вот что хотел сказать,PRODUCT_INFO,PRODUCT_INFO-07,extended
+r1065,Как называется эта модель,PRODUCT_INFO,PRODUCT_INFO-08,authored
+r1066,Кка называется эта модель,PRODUCT_INFO,PRODUCT_INFO-08,typo
+r1067,Если коротко: как называется эта модель,PRODUCT_INFO,PRODUCT_INFO-08,spoken
+r1068,"Как называется эта модель; надеюсь, понятно",PRODUCT_INFO,PRODUCT_INFO-08,extended
+r1069,Подскажи артикул вещи,PRODUCT_INFO,PRODUCT_INFO-08,authored
+r1070,Подскажи артикул веищ,PRODUCT_INFO,PRODUCT_INFO-08,typo
+r1071,"Слушай, подскажи артикул вещи",PRODUCT_INFO,PRODUCT_INFO-08,spoken
+r1072,"Подскажи артикул вещи; надеюсь, понятно",PRODUCT_INFO,PRODUCT_INFO-08,extended
+r1073,Есть у свитера размеры кроме M,PRODUCT_INFO,PRODUCT_INFO-09,authored
+r1074,Есть у свиетра размеры кроме M,PRODUCT_INFO,PRODUCT_INFO-09,typo
+r1075,Если коротко: есть у свитера размеры кроме m,PRODUCT_INFO,PRODUCT_INFO-09,spoken
+r1076,Есть у свитера размеры кроме M — вот мой запрос,PRODUCT_INFO,PRODUCT_INFO-09,extended
+r1077,Какие размеры у выбранного свитера,PRODUCT_INFO,PRODUCT_INFO-09,authored
+r1078,Какие размеры у выбарнного свитера,PRODUCT_INFO,PRODUCT_INFO-09,typo
+r1079,"Слушай, какие размеры у выбранного свитера",PRODUCT_INFO,PRODUCT_INFO-09,spoken
+r1080,Какие размеры у выбранного свитера если можно,PRODUCT_INFO,PRODUCT_INFO-09,extended
+r1081,Какие характеристики у рюкзака,PRODUCT_INFO,PRODUCT_INFO-10,authored
+r1082,Какие харкатеристики у рюкзака,PRODUCT_INFO,PRODUCT_INFO-10,typo
+r1083,"Слушай, какие характеристики у рюкзака",PRODUCT_INFO,PRODUCT_INFO-10,spoken
+r1084,Какие характеристики у рюкзака вот что хотел сказать,PRODUCT_INFO,PRODUCT_INFO-10,extended
+r1085,Опиши товар по каталогу,PRODUCT_INFO,PRODUCT_INFO-10,authored
+r1086,Опиши отвар по каталогу,PRODUCT_INFO,PRODUCT_INFO-10,typo
+r1087,"В общем, опиши товар по каталогу",PRODUCT_INFO,PRODUCT_INFO-10,spoken
+r1088,Опиши товар по каталогу — вот мой запрос,PRODUCT_INFO,PRODUCT_INFO-10,extended
+r1089,Это унисекс или мужская вещь,PRODUCT_INFO,PRODUCT_INFO-11,authored
+r1090,Это унисеск или мужская вещь,PRODUCT_INFO,PRODUCT_INFO-11,typo
+r1091,Пишу на ходу: это унисекс или мужская вещь,PRODUCT_INFO,PRODUCT_INFO-11,spoken
+r1092,Это унисекс или мужская вещь пожалуйста,PRODUCT_INFO,PRODUCT_INFO-11,extended
+r1093,Для кого эта вещь по карточке,PRODUCT_INFO,PRODUCT_INFO-11,authored
+r1094,Для кого эта вщеь по карточке,PRODUCT_INFO,PRODUCT_INFO-11,typo
+r1095,От меня такое: для кого эта вещь по карточке,PRODUCT_INFO,PRODUCT_INFO-11,spoken
+r1096,Для кого эта вещь по карточке — вот мой запрос,PRODUCT_INFO,PRODUCT_INFO-11,extended
+r1097,Уточни данные о составе джинсов,PRODUCT_INFO,PRODUCT_INFO-12,authored
+r1098,Утчони данные о составе джинсов,PRODUCT_INFO,PRODUCT_INFO-12,typo
+r1099,"Ну вот, уточни данные о составе джинсов",PRODUCT_INFO,PRODUCT_INFO-12,spoken
+r1100,Уточни данные о составе джинсов если можно,PRODUCT_INFO,PRODUCT_INFO-12,extended
+r1101,Можешь прочитать описание джинсов,PRODUCT_INFO,PRODUCT_INFO-12,authored
+r1102,Можешь прочитать описанеи джинсов,PRODUCT_INFO,PRODUCT_INFO-12,typo
+r1103,Если коротко: можешь прочитать описание джинсов,PRODUCT_INFO,PRODUCT_INFO-12,spoken
+r1104,Можешь прочитать описание джинсов если можно,PRODUCT_INFO,PRODUCT_INFO-12,extended
+r1105,Цена указана за штуку какая именно,PRODUCT_INFO,PRODUCT_INFO-13,authored
+r1106,Цена указана за штуку аккая именно,PRODUCT_INFO,PRODUCT_INFO-13,typo
+r1107,От меня такое: цена указана за штуку какая именно,PRODUCT_INFO,PRODUCT_INFO-13,spoken
+r1108,Цена указана за штуку какая именно — это всё,PRODUCT_INFO,PRODUCT_INFO-13,extended
+r1109,Назови стоимость одной вещи,PRODUCT_INFO,PRODUCT_INFO-13,authored
+r1110,Нзаови стоимость одной вещи,PRODUCT_INFO,PRODUCT_INFO-13,typo
+r1111,Если коротко: назови стоимость одной вещи,PRODUCT_INFO,PRODUCT_INFO-13,spoken
+r1112,Назови стоимость одной вещи если можно,PRODUCT_INFO,PRODUCT_INFO-13,extended
+r1113,Скажи назначение ботинок по каталогу,PRODUCT_INFO,PRODUCT_INFO-14,authored
+r1114,Скажи назнаечние ботинок по каталогу,PRODUCT_INFO,PRODUCT_INFO-14,typo
+r1115,"В общем, скажи назначение ботинок по каталогу",PRODUCT_INFO,PRODUCT_INFO-14,spoken
+r1116,Скажи назначение ботинок по каталогу пожалуйста,PRODUCT_INFO,PRODUCT_INFO-14,extended
+r1117,Что известно об этих ботинках,PRODUCT_INFO,PRODUCT_INFO-14,authored
+r1118,Чот известно об этих ботинках,PRODUCT_INFO,PRODUCT_INFO-14,typo
+r1119,"Ну вот, что известно об этих ботинках",PRODUCT_INFO,PRODUCT_INFO-14,spoken
+r1120,"Что известно об этих ботинках; надеюсь, понятно",PRODUCT_INFO,PRODUCT_INFO-14,extended
+r1121,Что добавить к моей одежде,COMPLETE_OUTFIT,COMPLETE_OUTFIT-01,authored
+r1122,Что одбавить к моей одежде,COMPLETE_OUTFIT,COMPLETE_OUTFIT-01,typo
+r1123,"В общем, что добавить к моей одежде",COMPLETE_OUTFIT,COMPLETE_OUTFIT-01,spoken
+r1124,"Что добавить к моей одежде; надеюсь, понятно",COMPLETE_OUTFIT,COMPLETE_OUTFIT-01,extended
+r1125,Дополни мой образ,COMPLETE_OUTFIT,COMPLETE_OUTFIT-01,authored
+r1126,Доплони мой образ,COMPLETE_OUTFIT,COMPLETE_OUTFIT-01,typo
+r1127,От меня такое: дополни мой образ,COMPLETE_OUTFIT,COMPLETE_OUTFIT-01,spoken
+r1128,"Дополни мой образ; надеюсь, понятно",COMPLETE_OUTFIT,COMPLETE_OUTFIT-01,extended
+r1129,У меня брюки нужен верх к ним,COMPLETE_OUTFIT,COMPLETE_OUTFIT-02,authored
+r1130,У меня брюки нужен верх к нми,COMPLETE_OUTFIT,COMPLETE_OUTFIT-02,typo
+r1131,Если коротко: у меня брюки нужен верх к ним,COMPLETE_OUTFIT,COMPLETE_OUTFIT-02,spoken
+r1132,"У меня брюки нужен верх к ним; надеюсь, понятно",COMPLETE_OUTFIT,COMPLETE_OUTFIT-02,extended
+r1133,Какую рубашку докупить к этим брюкам,COMPLETE_OUTFIT,COMPLETE_OUTFIT-02,authored
+r1134,Какую рубакшу докупить к этим брюкам,COMPLETE_OUTFIT,COMPLETE_OUTFIT-02,typo
+r1135,Пишу на ходу: какую рубашку докупить к этим брюкам,COMPLETE_OUTFIT,COMPLETE_OUTFIT-02,spoken
+r1136,Какую рубашку докупить к этим брюкам если можно,COMPLETE_OUTFIT,COMPLETE_OUTFIT-02,extended
+r1137,Подбери аксессуар к комплекту,COMPLETE_OUTFIT,COMPLETE_OUTFIT-03,authored
+r1138,Подбеир аксессуар к комплекту,COMPLETE_OUTFIT,COMPLETE_OUTFIT-03,typo
+r1139,"Слушай, подбери аксессуар к комплекту",COMPLETE_OUTFIT,COMPLETE_OUTFIT-03,spoken
+r1140,Подбери аксессуар к комплекту — это всё,COMPLETE_OUTFIT,COMPLETE_OUTFIT-03,extended
+r1141,Чем дополнить этот лук из аксессуаров,COMPLETE_OUTFIT,COMPLETE_OUTFIT-03,authored
+r1142,Чем дпоолнить этот лук из аксессуаров,COMPLETE_OUTFIT,COMPLETE_OUTFIT-03,typo
+r1143,"Слушай, чем дополнить этот лук из аксессуаров",COMPLETE_OUTFIT,COMPLETE_OUTFIT-03,spoken
+r1144,Чем дополнить этот лук из аксессуаров — это всё,COMPLETE_OUTFIT,COMPLETE_OUTFIT-03,extended
+r1145,К этой куртке подбери пару обуви,COMPLETE_OUTFIT,COMPLETE_OUTFIT-04,authored
+r1146,К этой куртек подбери пару обуви,COMPLETE_OUTFIT,COMPLETE_OUTFIT-04,typo
+r1147,"Ну вот, к этой куртке подбери пару обуви",COMPLETE_OUTFIT,COMPLETE_OUTFIT-04,spoken
+r1148,К этой куртке подбери пару обуви вот что хотел сказать,COMPLETE_OUTFIT,COMPLETE_OUTFIT-04,extended
+r1149,Нужны кеды под имеющуюся куртку,COMPLETE_OUTFIT,COMPLETE_OUTFIT-04,authored
+r1150,Нужны кеды опд имеющуюся куртку,COMPLETE_OUTFIT,COMPLETE_OUTFIT-04,typo
+r1151,Пишу на ходу: нужны кеды под имеющуюся куртку,COMPLETE_OUTFIT,COMPLETE_OUTFIT-04,spoken
+r1152,"Нужны кеды под имеющуюся куртку; надеюсь, понятно",COMPLETE_OUTFIT,COMPLETE_OUTFIT-04,extended
+r1153,Оставь набор и добавь сумку,COMPLETE_OUTFIT,COMPLETE_OUTFIT-05,authored
+r1154,Оставь набро и добавь сумку,COMPLETE_OUTFIT,COMPLETE_OUTFIT-05,typo
+r1155,От меня такое: оставь набор и добавь сумку,COMPLETE_OUTFIT,COMPLETE_OUTFIT-05,spoken
+r1156,Оставь набор и добавь сумку — вот мой запрос,COMPLETE_OUTFIT,COMPLETE_OUTFIT-05,extended
+r1157,Включи сумку в текущий комплект,COMPLETE_OUTFIT,COMPLETE_OUTFIT-05,authored
+r1158,Включи сумку в теукщий комплект,COMPLETE_OUTFIT,COMPLETE_OUTFIT-05,typo
+r1159,"В общем, включи сумку в текущий комплект",COMPLETE_OUTFIT,COMPLETE_OUTFIT-05,spoken
+r1160,Включи сумку в текущий комплект — это всё,COMPLETE_OUTFIT,COMPLETE_OUTFIT-05,extended
+r1161,Чего не хватает этому наряду подбери,COMPLETE_OUTFIT,COMPLETE_OUTFIT-06,authored
+r1162,Чего не хватает этому нардяу подбери,COMPLETE_OUTFIT,COMPLETE_OUTFIT-06,typo
+r1163,"Слушай, чего не хватает этому наряду подбери",COMPLETE_OUTFIT,COMPLETE_OUTFIT-06,spoken
+r1164,Чего не хватает этому наряду подбери пожалуйста,COMPLETE_OUTFIT,COMPLETE_OUTFIT-06,extended
+r1165,Заполни недостающий слот образа,COMPLETE_OUTFIT,COMPLETE_OUTFIT-06,authored
+r1166,Заплони недостающий слот образа,COMPLETE_OUTFIT,COMPLETE_OUTFIT-06,typo
+r1167,"Слушай, заполни недостающий слот образа",COMPLETE_OUTFIT,COMPLETE_OUTFIT-06,spoken
+r1168,Заполни недостающий слот образа если можно,COMPLETE_OUTFIT,COMPLETE_OUTFIT-06,extended
+r1169,Купил пальто найди к нему шарф,COMPLETE_OUTFIT,COMPLETE_OUTFIT-07,authored
+r1170,Кпуил пальто найди к нему шарф,COMPLETE_OUTFIT,COMPLETE_OUTFIT-07,typo
+r1171,Если коротко: купил пальто найди к нему шарф,COMPLETE_OUTFIT,COMPLETE_OUTFIT-07,spoken
+r1172,"Купил пальто найди к нему шарф; надеюсь, понятно",COMPLETE_OUTFIT,COMPLETE_OUTFIT-07,extended
+r1173,Подбери дополнение к моему пальто,COMPLETE_OUTFIT,COMPLETE_OUTFIT-07,authored
+r1174,Подбреи дополнение к моему пальто,COMPLETE_OUTFIT,COMPLETE_OUTFIT-07,typo
+r1175,Если коротко: подбери дополнение к моему пальто,COMPLETE_OUTFIT,COMPLETE_OUTFIT-07,spoken
+r1176,"Подбери дополнение к моему пальто; надеюсь, понятно",COMPLETE_OUTFIT,COMPLETE_OUTFIT-07,extended
+r1177,Есть футболка и джинсы дострой образ,COMPLETE_OUTFIT,COMPLETE_OUTFIT-08,authored
+r1178,Есть футболка и джинсы дострой бораз,COMPLETE_OUTFIT,COMPLETE_OUTFIT-08,typo
+r1179,"Слушай, есть футболка и джинсы дострой образ",COMPLETE_OUTFIT,COMPLETE_OUTFIT-08,spoken
+r1180,Есть футболка и джинсы дострой образ — вот мой запрос,COMPLETE_OUTFIT,COMPLETE_OUTFIT-08,extended
+r1181,Закончим комплект с моей футболкой,COMPLETE_OUTFIT,COMPLETE_OUTFIT-08,authored
+r1182,Закончим комплект с моей футоблкой,COMPLETE_OUTFIT,COMPLETE_OUTFIT-08,typo
+r1183,"В общем, закончим комплект с моей футболкой",COMPLETE_OUTFIT,COMPLETE_OUTFIT-08,spoken
+r1184,Закончим комплект с моей футболкой пожалуйста,COMPLETE_OUTFIT,COMPLETE_OUTFIT-08,extended
+r1185,Хочу докомплектовать наряд ремнём,COMPLETE_OUTFIT,COMPLETE_OUTFIT-09,authored
+r1186,Хочу докомплектоваьт наряд ремнём,COMPLETE_OUTFIT,COMPLETE_OUTFIT-09,typo
+r1187,"Слушай, хочу докомплектовать наряд ремнём",COMPLETE_OUTFIT,COMPLETE_OUTFIT-09,spoken
+r1188,Хочу докомплектовать наряд ремнём вот что хотел сказать,COMPLETE_OUTFIT,COMPLETE_OUTFIT-09,extended
+r1189,Добавь ремень к выбранному,COMPLETE_OUTFIT,COMPLETE_OUTFIT-09,authored
+r1190,Добавь реемнь к выбранному,COMPLETE_OUTFIT,COMPLETE_OUTFIT-09,typo
+r1191,Если коротко: добавь ремень к выбранному,COMPLETE_OUTFIT,COMPLETE_OUTFIT-09,spoken
+r1192,Добавь ремень к выбранному вот что хотел сказать,COMPLETE_OUTFIT,COMPLETE_OUTFIT-09,extended
+r1193,Докупи второй слой к поло,COMPLETE_OUTFIT,COMPLETE_OUTFIT-10,authored
+r1194,Докпуи второй слой к поло,COMPLETE_OUTFIT,COMPLETE_OUTFIT-10,typo
+r1195,Пишу на ходу: докупи второй слой к поло,COMPLETE_OUTFIT,COMPLETE_OUTFIT-10,spoken
+r1196,Докупи второй слой к поло — вот мой запрос,COMPLETE_OUTFIT,COMPLETE_OUTFIT-10,extended
+r1197,К поло нужен ещё один слой,COMPLETE_OUTFIT,COMPLETE_OUTFIT-10,authored
+r1198,К поло нужен ещё один солй,COMPLETE_OUTFIT,COMPLETE_OUTFIT-10,typo
+r1199,Пишу на ходу: к поло нужен ещё один слой,COMPLETE_OUTFIT,COMPLETE_OUTFIT-10,spoken
+r1200,К поло нужен ещё один слой — это всё,COMPLETE_OUTFIT,COMPLETE_OUTFIT-10,extended
+r1201,Не заменяй вещи а добавь головной убор,COMPLETE_OUTFIT,COMPLETE_OUTFIT-11,authored
+r1202,Не заменяй вещи а добавь голвоной убор,COMPLETE_OUTFIT,COMPLETE_OUTFIT-11,typo
+r1203,"В общем, не заменяй вещи а добавь головной убор",COMPLETE_OUTFIT,COMPLETE_OUTFIT-11,spoken
+r1204,Не заменяй вещи а добавь головной убор если можно,COMPLETE_OUTFIT,COMPLETE_OUTFIT-11,extended
+r1205,Оставляем одежду подбираем кепку к ней,COMPLETE_OUTFIT,COMPLETE_OUTFIT-11,authored
+r1206,Оставляем одежду подбираем кпеку к ней,COMPLETE_OUTFIT,COMPLETE_OUTFIT-11,typo
+r1207,"Слушай, оставляем одежду подбираем кепку к ней",COMPLETE_OUTFIT,COMPLETE_OUTFIT-11,spoken
+r1208,Оставляем одежду подбираем кепку к ней если можно,COMPLETE_OUTFIT,COMPLETE_OUTFIT-11,extended
+r1209,К белой юбке ищу верх из магазина,COMPLETE_OUTFIT,COMPLETE_OUTFIT-12,authored
+r1210,К белой юбке ищу верх из магазиан,COMPLETE_OUTFIT,COMPLETE_OUTFIT-12,typo
+r1211,Пишу на ходу: к белой юбке ищу верх из магазина,COMPLETE_OUTFIT,COMPLETE_OUTFIT-12,spoken
+r1212,К белой юбке ищу верх из магазина — вот мой запрос,COMPLETE_OUTFIT,COMPLETE_OUTFIT-12,extended
+r1213,Подбери блузу именно к этой юбке,COMPLETE_OUTFIT,COMPLETE_OUTFIT-12,authored
+r1214,Подбери блзуу именно к этой юбке,COMPLETE_OUTFIT,COMPLETE_OUTFIT-12,typo
+r1215,Если коротко: подбери блузу именно к этой юбке,COMPLETE_OUTFIT,COMPLETE_OUTFIT-12,spoken
+r1216,Подбери блузу именно к этой юбке вот что хотел сказать,COMPLETE_OUTFIT,COMPLETE_OUTFIT-12,extended
+r1217,Подбери недостающие детали в мой лук,COMPLETE_OUTFIT,COMPLETE_OUTFIT-13,authored
+r1218,Подбери недостаюище детали в мой лук,COMPLETE_OUTFIT,COMPLETE_OUTFIT-13,typo
+r1219,От меня такое: подбери недостающие детали в мой лук,COMPLETE_OUTFIT,COMPLETE_OUTFIT-13,spoken
+r1220,Подбери недостающие детали в мой лук вот что хотел сказать,COMPLETE_OUTFIT,COMPLETE_OUTFIT-13,extended
+r1221,Собери дополнения к тому что уже есть,COMPLETE_OUTFIT,COMPLETE_OUTFIT-13,authored
+r1222,Собери одполнения к тому что уже есть,COMPLETE_OUTFIT,COMPLETE_OUTFIT-13,typo
+r1223,"Ну вот, собери дополнения к тому что уже есть",COMPLETE_OUTFIT,COMPLETE_OUTFIT-13,spoken
+r1224,"Собери дополнения к тому что уже есть; надеюсь, понятно",COMPLETE_OUTFIT,COMPLETE_OUTFIT-13,extended
+r1225,С чем дополнить мой готовый набор из каталога,COMPLETE_OUTFIT,COMPLETE_OUTFIT-14,authored
+r1226,С чем доплонить мой готовый набор из каталога,COMPLETE_OUTFIT,COMPLETE_OUTFIT-14,typo
+r1227,Если коротко: с чем дополнить мой готовый набор из каталога,COMPLETE_OUTFIT,COMPLETE_OUTFIT-14,spoken
+r1228,С чем дополнить мой готовый набор из каталога если можно,COMPLETE_OUTFIT,COMPLETE_OUTFIT-14,extended
+r1229,Один аксессуар к этому набору найди,COMPLETE_OUTFIT,COMPLETE_OUTFIT-14,authored
+r1230,Один аксессуар к этому анбору найди,COMPLETE_OUTFIT,COMPLETE_OUTFIT-14,typo
+r1231,"Ну вот, один аксессуар к этому набору найди",COMPLETE_OUTFIT,COMPLETE_OUTFIT-14,spoken
+r1232,Один аксессуар к этому набору найди — вот мой запрос,COMPLETE_OUTFIT,COMPLETE_OUTFIT-14,extended
+r1233,Оцени образ на фотографии,PHOTO_ANALYSIS,PHOTO_ANALYSIS-01,authored
+r1234,Оцени образ на офтографии,PHOTO_ANALYSIS,PHOTO_ANALYSIS-01,typo
+r1235,Если коротко: оцени образ на фотографии,PHOTO_ANALYSIS,PHOTO_ANALYSIS-01,spoken
+r1236,Оцени образ на фотографии если можно,PHOTO_ANALYSIS,PHOTO_ANALYSIS-01,extended
+r1237,Посмотри как я одет на снимке,PHOTO_ANALYSIS,PHOTO_ANALYSIS-01,authored
+r1238,Псомотри как я одет на снимке,PHOTO_ANALYSIS,PHOTO_ANALYSIS-01,typo
+r1239,"В общем, посмотри как я одет на снимке",PHOTO_ANALYSIS,PHOTO_ANALYSIS-01,spoken
+r1240,Посмотри как я одет на снимке — это всё,PHOTO_ANALYSIS,PHOTO_ANALYSIS-01,extended
+r1241,Что видно на приложенном фото,PHOTO_ANALYSIS,PHOTO_ANALYSIS-02,authored
+r1242,Что видно на прлиоженном фото,PHOTO_ANALYSIS,PHOTO_ANALYSIS-02,typo
+r1243,"В общем, что видно на приложенном фото",PHOTO_ANALYSIS,PHOTO_ANALYSIS-02,spoken
+r1244,"Что видно на приложенном фото; надеюсь, понятно",PHOTO_ANALYSIS,PHOTO_ANALYSIS-02,extended
+r1245,Опиши вещи которые различаешь на картинке,PHOTO_ANALYSIS,PHOTO_ANALYSIS-02,authored
+r1246,Опиши вещи коотрые различаешь на картинке,PHOTO_ANALYSIS,PHOTO_ANALYSIS-02,typo
+r1247,"Слушай, опиши вещи которые различаешь на картинке",PHOTO_ANALYSIS,PHOTO_ANALYSIS-02,spoken
+r1248,Опиши вещи которые различаешь на картинке — вот мой запрос,PHOTO_ANALYSIS,PHOTO_ANALYSIS-02,extended
+r1249,Проанализируй мой снимок,PHOTO_ANALYSIS,PHOTO_ANALYSIS-03,authored
+r1250,Проанаилзируй мой снимок,PHOTO_ANALYSIS,PHOTO_ANALYSIS-03,typo
+r1251,"В общем, проанализируй мой снимок",PHOTO_ANALYSIS,PHOTO_ANALYSIS-03,spoken
+r1252,Проанализируй мой снимок — вот мой запрос,PHOTO_ANALYSIS,PHOTO_ANALYSIS-03,extended
+r1253,Разбери фотографию одежды,PHOTO_ANALYSIS,PHOTO_ANALYSIS-03,authored
+r1254,Разбери фоотграфию одежды,PHOTO_ANALYSIS,PHOTO_ANALYSIS-03,typo
+r1255,"В общем, разбери фотографию одежды",PHOTO_ANALYSIS,PHOTO_ANALYSIS-03,spoken
+r1256,Разбери фотографию одежды если можно,PHOTO_ANALYSIS,PHOTO_ANALYSIS-03,extended
+r1257,Я приложил кадр оцени сочетание,PHOTO_ANALYSIS,PHOTO_ANALYSIS-04,authored
+r1258,Я приложил кадр цоени сочетание,PHOTO_ANALYSIS,PHOTO_ANALYSIS-04,typo
+r1259,От меня такое: я приложил кадр оцени сочетание,PHOTO_ANALYSIS,PHOTO_ANALYSIS-04,spoken
+r1260,Я приложил кадр оцени сочетание если можно,PHOTO_ANALYSIS,PHOTO_ANALYSIS-04,extended
+r1261,Глянь на кадр с моим нарядом,PHOTO_ANALYSIS,PHOTO_ANALYSIS-04,authored
+r1262,Глянь на кадр с миом нарядом,PHOTO_ANALYSIS,PHOTO_ANALYSIS-04,typo
+r1263,"Слушай, глянь на кадр с моим нарядом",PHOTO_ANALYSIS,PHOTO_ANALYSIS-04,spoken
+r1264,Глянь на кадр с моим нарядом — вот мой запрос,PHOTO_ANALYSIS,PHOTO_ANALYSIS-04,extended
+r1265,Какие цвета видишь на фото,PHOTO_ANALYSIS,PHOTO_ANALYSIS-05,authored
+r1266,Какие цвтеа видишь на фото,PHOTO_ANALYSIS,PHOTO_ANALYSIS-05,typo
+r1267,От меня такое: какие цвета видишь на фото,PHOTO_ANALYSIS,PHOTO_ANALYSIS-05,spoken
+r1268,"Какие цвета видишь на фото; надеюсь, понятно",PHOTO_ANALYSIS,PHOTO_ANALYSIS-05,extended
+r1269,Определи палитру по изображению,PHOTO_ANALYSIS,PHOTO_ANALYSIS-05,authored
+r1270,Определи палитру по изборажению,PHOTO_ANALYSIS,PHOTO_ANALYSIS-05,typo
+r1271,От меня такое: определи палитру по изображению,PHOTO_ANALYSIS,PHOTO_ANALYSIS-05,spoken
+r1272,Определи палитру по изображению вот что хотел сказать,PHOTO_ANALYSIS,PHOTO_ANALYSIS-05,extended
+r1273,Опиши стиль по снимку,PHOTO_ANALYSIS,PHOTO_ANALYSIS-06,authored
+r1274,Опииш стиль по снимку,PHOTO_ANALYSIS,PHOTO_ANALYSIS-06,typo
+r1275,"В общем, опиши стиль по снимку",PHOTO_ANALYSIS,PHOTO_ANALYSIS-06,spoken
+r1276,"Опиши стиль по снимку; надеюсь, понятно",PHOTO_ANALYSIS,PHOTO_ANALYSIS-06,extended
+r1277,Как выглядит мой стиль на этой фотографии,PHOTO_ANALYSIS,PHOTO_ANALYSIS-06,authored
+r1278,Как ывглядит мой стиль на этой фотографии,PHOTO_ANALYSIS,PHOTO_ANALYSIS-06,typo
+r1279,Пишу на ходу: как выглядит мой стиль на этой фотографии,PHOTO_ANALYSIS,PHOTO_ANALYSIS-06,spoken
+r1280,Как выглядит мой стиль на этой фотографии — это всё,PHOTO_ANALYSIS,PHOTO_ANALYSIS-06,extended
+r1281,Посмотри прикреплённое изображение одежды,PHOTO_ANALYSIS,PHOTO_ANALYSIS-07,authored
+r1282,Посмотри прикреплённое изображеине одежды,PHOTO_ANALYSIS,PHOTO_ANALYSIS-07,typo
+r1283,"В общем, посмотри прикреплённое изображение одежды",PHOTO_ANALYSIS,PHOTO_ANALYSIS-07,spoken
+r1284,"Посмотри прикреплённое изображение одежды; надеюсь, понятно",PHOTO_ANALYSIS,PHOTO_ANALYSIS-07,extended
+r1285,Что можешь сказать о луке на картинке,PHOTO_ANALYSIS,PHOTO_ANALYSIS-07,authored
+r1286,Что моежшь сказать о луке на картинке,PHOTO_ANALYSIS,PHOTO_ANALYSIS-07,typo
+r1287,"В общем, что можешь сказать о луке на картинке",PHOTO_ANALYSIS,PHOTO_ANALYSIS-07,spoken
+r1288,Что можешь сказать о луке на картинке вот что хотел сказать,PHOTO_ANALYSIS,PHOTO_ANALYSIS-07,extended
+r1289,На фото это куртка или рубашка,PHOTO_ANALYSIS,PHOTO_ANALYSIS-08,authored
+r1290,На офто это куртка или рубашка,PHOTO_ANALYSIS,PHOTO_ANALYSIS-08,typo
+r1291,Если коротко: на фото это куртка или рубашка,PHOTO_ANALYSIS,PHOTO_ANALYSIS-08,spoken
+r1292,"На фото это куртка или рубашка; надеюсь, понятно",PHOTO_ANALYSIS,PHOTO_ANALYSIS-08,extended
+r1293,Рассмотри что за верх на снимке,PHOTO_ANALYSIS,PHOTO_ANALYSIS-08,authored
+r1294,Рассмотри что за вехр на снимке,PHOTO_ANALYSIS,PHOTO_ANALYSIS-08,typo
+r1295,"В общем, рассмотри что за верх на снимке",PHOTO_ANALYSIS,PHOTO_ANALYSIS-08,spoken
+r1296,Рассмотри что за верх на снимке если можно,PHOTO_ANALYSIS,PHOTO_ANALYSIS-08,extended
+r1297,Разбери силуэт на моей фотографии,PHOTO_ANALYSIS,PHOTO_ANALYSIS-09,authored
+r1298,Рзабери силуэт на моей фотографии,PHOTO_ANALYSIS,PHOTO_ANALYSIS-09,typo
+r1299,"Ну вот, разбери силуэт на моей фотографии",PHOTO_ANALYSIS,PHOTO_ANALYSIS-09,spoken
+r1300,Разбери силуэт на моей фотографии пожалуйста,PHOTO_ANALYSIS,PHOTO_ANALYSIS-09,extended
+r1301,Что скажешь про силуэт по кадру,PHOTO_ANALYSIS,PHOTO_ANALYSIS-09,authored
+r1302,Что скажшеь про силуэт по кадру,PHOTO_ANALYSIS,PHOTO_ANALYSIS-09,typo
+r1303,"Ну вот, что скажешь про силуэт по кадру",PHOTO_ANALYSIS,PHOTO_ANALYSIS-09,spoken
+r1304,"Что скажешь про силуэт по кадру; надеюсь, понятно",PHOTO_ANALYSIS,PHOTO_ANALYSIS-09,extended
+r1305,Не ищи вещи просто оцени фото,PHOTO_ANALYSIS,PHOTO_ANALYSIS-10,authored
+r1306,Не ищи вещи просто оцеин фото,PHOTO_ANALYSIS,PHOTO_ANALYSIS-10,typo
+r1307,Если коротко: не ищи вещи просто оцени фото,PHOTO_ANALYSIS,PHOTO_ANALYSIS-10,spoken
+r1308,Не ищи вещи просто оцени фото — вот мой запрос,PHOTO_ANALYSIS,PHOTO_ANALYSIS-10,extended
+r1309,Пока нужен лишь разбор снимка,PHOTO_ANALYSIS,PHOTO_ANALYSIS-10,authored
+r1310,Пока нужен лшиь разбор снимка,PHOTO_ANALYSIS,PHOTO_ANALYSIS-10,typo
+r1311,От меня такое: пока нужен лишь разбор снимка,PHOTO_ANALYSIS,PHOTO_ANALYSIS-10,spoken
+r1312,Пока нужен лишь разбор снимка вот что хотел сказать,PHOTO_ANALYSIS,PHOTO_ANALYSIS-10,extended
+r1313,Вот фотография как смотрится образ,PHOTO_ANALYSIS,PHOTO_ANALYSIS-11,authored
+r1314,Вот фотография как смотиртся образ,PHOTO_ANALYSIS,PHOTO_ANALYSIS-11,typo
+r1315,Пишу на ходу: вот фотография как смотрится образ,PHOTO_ANALYSIS,PHOTO_ANALYSIS-11,spoken
+r1316,Вот фотография как смотрится образ — вот мой запрос,PHOTO_ANALYSIS,PHOTO_ANALYSIS-11,extended
+r1317,Оцени внешний вид по кадру,PHOTO_ANALYSIS,PHOTO_ANALYSIS-11,authored
+r1318,Оцени нвешний вид по кадру,PHOTO_ANALYSIS,PHOTO_ANALYSIS-11,typo
+r1319,"Слушай, оцени внешний вид по кадру",PHOTO_ANALYSIS,PHOTO_ANALYSIS-11,spoken
+r1320,Оцени внешний вид по кадру вот что хотел сказать,PHOTO_ANALYSIS,PHOTO_ANALYSIS-11,extended
+r1321,На снимке комплект гармоничен,PHOTO_ANALYSIS,PHOTO_ANALYSIS-12,authored
+r1322,На снимке комплект гаромничен,PHOTO_ANALYSIS,PHOTO_ANALYSIS-12,typo
+r1323,От меня такое: на снимке комплект гармоничен,PHOTO_ANALYSIS,PHOTO_ANALYSIS-12,spoken
+r1324,На снимке комплект гармоничен если можно,PHOTO_ANALYSIS,PHOTO_ANALYSIS-12,extended
+r1325,Проверь сочетание именно на изображении,PHOTO_ANALYSIS,PHOTO_ANALYSIS-12,authored
+r1326,Проверь сочеатние именно на изображении,PHOTO_ANALYSIS,PHOTO_ANALYSIS-12,typo
+r1327,Если коротко: проверь сочетание именно на изображении,PHOTO_ANALYSIS,PHOTO_ANALYSIS-12,spoken
+r1328,Проверь сочетание именно на изображении пожалуйста,PHOTO_ANALYSIS,PHOTO_ANALYSIS-12,extended
+r1329,Опознай предметы гардероба на картинке,PHOTO_ANALYSIS,PHOTO_ANALYSIS-13,authored
+r1330,Опознай предметы гардреоба на картинке,PHOTO_ANALYSIS,PHOTO_ANALYSIS-13,typo
+r1331,Если коротко: опознай предметы гардероба на картинке,PHOTO_ANALYSIS,PHOTO_ANALYSIS-13,spoken
+r1332,"Опознай предметы гардероба на картинке; надеюсь, понятно",PHOTO_ANALYSIS,PHOTO_ANALYSIS-13,extended
+r1333,Какая одежда попала в кадр,PHOTO_ANALYSIS,PHOTO_ANALYSIS-13,authored
+r1334,Какая одеджа попала в кадр,PHOTO_ANALYSIS,PHOTO_ANALYSIS-13,typo
+r1335,"Слушай, какая одежда попала в кадр",PHOTO_ANALYSIS,PHOTO_ANALYSIS-13,spoken
+r1336,Какая одежда попала в кадр — это всё,PHOTO_ANALYSIS,PHOTO_ANALYSIS-13,extended
+r1337,Посмотри на одежду в зеркальном селфи,PHOTO_ANALYSIS,PHOTO_ANALYSIS-14,authored
+r1338,Посмотри на оджеду в зеркальном селфи,PHOTO_ANALYSIS,PHOTO_ANALYSIS-14,typo
+r1339,От меня такое: посмотри на одежду в зеркальном селфи,PHOTO_ANALYSIS,PHOTO_ANALYSIS-14,spoken
+r1340,Посмотри на одежду в зеркальном селфи вот что хотел сказать,PHOTO_ANALYSIS,PHOTO_ANALYSIS-14,extended
+r1341,Разбери лук с селфи,PHOTO_ANALYSIS,PHOTO_ANALYSIS-14,authored
+r1342,Разбеир лук с селфи,PHOTO_ANALYSIS,PHOTO_ANALYSIS-14,typo
+r1343,От меня такое: разбери лук с селфи,PHOTO_ANALYSIS,PHOTO_ANALYSIS-14,spoken
+r1344,Разбери лук с селфи вот что хотел сказать,PHOTO_ANALYSIS,PHOTO_ANALYSIS-14,extended
+r1345,С чем носить белую рубашку,STYLE_ADVICE,STYLE_ADVICE-01,authored
+r1346,С чем носить блеую рубашку,STYLE_ADVICE,STYLE_ADVICE-01,typo
+r1347,"Слушай, с чем носить белую рубашку",STYLE_ADVICE,STYLE_ADVICE-01,spoken
+r1348,С чем носить белую рубашку вот что хотел сказать,STYLE_ADVICE,STYLE_ADVICE-01,extended
+r1349,Как стилизовать светлую рубашку,STYLE_ADVICE,STYLE_ADVICE-01,authored
+r1350,Как стиилзовать светлую рубашку,STYLE_ADVICE,STYLE_ADVICE-01,typo
+r1351,"Слушай, как стилизовать светлую рубашку",STYLE_ADVICE,STYLE_ADVICE-01,spoken
+r1352,Как стилизовать светлую рубашку — вот мой запрос,STYLE_ADVICE,STYLE_ADVICE-01,extended
+r1353,Какие цвета дружат с хаки,STYLE_ADVICE,STYLE_ADVICE-02,authored
+r1354,Какие цвтеа дружат с хаки,STYLE_ADVICE,STYLE_ADVICE-02,typo
+r1355,От меня такое: какие цвета дружат с хаки,STYLE_ADVICE,STYLE_ADVICE-02,spoken
+r1356,Какие цвета дружат с хаки — вот мой запрос,STYLE_ADVICE,STYLE_ADVICE-02,extended
+r1357,С чем сочетается оттенок хаки,STYLE_ADVICE,STYLE_ADVICE-02,authored
+r1358,С чем соечтается оттенок хаки,STYLE_ADVICE,STYLE_ADVICE-02,typo
+r1359,"В общем, с чем сочетается оттенок хаки",STYLE_ADVICE,STYLE_ADVICE-02,spoken
+r1360,"С чем сочетается оттенок хаки; надеюсь, понятно",STYLE_ADVICE,STYLE_ADVICE-02,extended
+r1361,Подскажи правила многослойности,STYLE_ADVICE,STYLE_ADVICE-03,authored
+r1362,Подскажи правила многсолойности,STYLE_ADVICE,STYLE_ADVICE-03,typo
+r1363,"Слушай, подскажи правила многослойности",STYLE_ADVICE,STYLE_ADVICE-03,spoken
+r1364,"Подскажи правила многослойности; надеюсь, понятно",STYLE_ADVICE,STYLE_ADVICE-03,extended
+r1365,Как правильно сочетать слои одежды,STYLE_ADVICE,STYLE_ADVICE-03,authored
+r1366,Как правильно сочтеать слои одежды,STYLE_ADVICE,STYLE_ADVICE-03,typo
+r1367,Пишу на ходу: как правильно сочетать слои одежды,STYLE_ADVICE,STYLE_ADVICE-03,spoken
+r1368,Как правильно сочетать слои одежды если можно,STYLE_ADVICE,STYLE_ADVICE-03,extended
+r1369,Можно носить кеды с пальто,STYLE_ADVICE,STYLE_ADVICE-04,authored
+r1370,Можно онсить кеды с пальто,STYLE_ADVICE,STYLE_ADVICE-04,typo
+r1371,"Слушай, можно носить кеды с пальто",STYLE_ADVICE,STYLE_ADVICE-04,spoken
+r1372,Можно носить кеды с пальто если можно,STYLE_ADVICE,STYLE_ADVICE-04,extended
+r1373,Уместны ли кеды под пальто,STYLE_ADVICE,STYLE_ADVICE-04,authored
+r1374,Уемстны ли кеды под пальто,STYLE_ADVICE,STYLE_ADVICE-04,typo
+r1375,Пишу на ходу: уместны ли кеды под пальто,STYLE_ADVICE,STYLE_ADVICE-04,spoken
+r1376,Уместны ли кеды под пальто — это всё,STYLE_ADVICE,STYLE_ADVICE-04,extended
+r1377,Как заправить рубашку в брюки,STYLE_ADVICE,STYLE_ADVICE-05,authored
+r1378,Как заправить рубашку в брюик,STYLE_ADVICE,STYLE_ADVICE-05,typo
+r1379,Если коротко: как заправить рубашку в брюки,STYLE_ADVICE,STYLE_ADVICE-05,spoken
+r1380,Как заправить рубашку в брюки если можно,STYLE_ADVICE,STYLE_ADVICE-05,extended
+r1381,Научи красиво заправлять верх,STYLE_ADVICE,STYLE_ADVICE-05,authored
+r1382,Научи красвио заправлять верх,STYLE_ADVICE,STYLE_ADVICE-05,typo
+r1383,От меня такое: научи красиво заправлять верх,STYLE_ADVICE,STYLE_ADVICE-05,spoken
+r1384,Научи красиво заправлять верх пожалуйста,STYLE_ADVICE,STYLE_ADVICE-05,extended
+r1385,Что такое smart casual как его носить,STYLE_ADVICE,STYLE_ADVICE-06,authored
+r1386,Что такое smart casual кка его носить,STYLE_ADVICE,STYLE_ADVICE-06,typo
+r1387,Если коротко: что такое smart casual как его носить,STYLE_ADVICE,STYLE_ADVICE-06,spoken
+r1388,Что такое smart casual как его носить вот что хотел сказать,STYLE_ADVICE,STYLE_ADVICE-06,extended
+r1389,Объясни принципы повседневного делового стиля,STYLE_ADVICE,STYLE_ADVICE-06,authored
+r1390,Объясни принципы повсендевного делового стиля,STYLE_ADVICE,STYLE_ADVICE-06,typo
+r1391,"Ну вот, объясни принципы повседневного делового стиля",STYLE_ADVICE,STYLE_ADVICE-06,spoken
+r1392,Объясни принципы повседневного делового стиля — это всё,STYLE_ADVICE,STYLE_ADVICE-06,extended
+r1393,Как визуально вытянуть силуэт одеждой,STYLE_ADVICE,STYLE_ADVICE-07,authored
+r1394,Как визуально вытянуть силуэт одеджой,STYLE_ADVICE,STYLE_ADVICE-07,typo
+r1395,"Слушай, как визуально вытянуть силуэт одеждой",STYLE_ADVICE,STYLE_ADVICE-07,spoken
+r1396,Как визуально вытянуть силуэт одеждой — вот мой запрос,STYLE_ADVICE,STYLE_ADVICE-07,extended
+r1397,Какой крой делает силуэт длиннее,STYLE_ADVICE,STYLE_ADVICE-07,authored
+r1398,Каокй крой делает силуэт длиннее,STYLE_ADVICE,STYLE_ADVICE-07,typo
+r1399,От меня такое: какой крой делает силуэт длиннее,STYLE_ADVICE,STYLE_ADVICE-07,spoken
+r1400,Какой крой делает силуэт длиннее — вот мой запрос,STYLE_ADVICE,STYLE_ADVICE-07,extended
+r1401,Сочетается ли лён с шерстью,STYLE_ADVICE,STYLE_ADVICE-08,authored
+r1402,Сочтеается ли лён с шерстью,STYLE_ADVICE,STYLE_ADVICE-08,typo
+r1403,Если коротко: сочетается ли лён с шерстью,STYLE_ADVICE,STYLE_ADVICE-08,spoken
+r1404,Сочетается ли лён с шерстью — это всё,STYLE_ADVICE,STYLE_ADVICE-08,extended
+r1405,Подскажи про сочетание фактур,STYLE_ADVICE,STYLE_ADVICE-08,authored
+r1406,Пдоскажи про сочетание фактур,STYLE_ADVICE,STYLE_ADVICE-08,typo
+r1407,Пишу на ходу: подскажи про сочетание фактур,STYLE_ADVICE,STYLE_ADVICE-08,spoken
+r1408,Подскажи про сочетание фактур — это всё,STYLE_ADVICE,STYLE_ADVICE-08,extended
+r1409,Как одеться на собеседование в целом,STYLE_ADVICE,STYLE_ADVICE-09,authored
+r1410,Как одеться на собеседоавние в целом,STYLE_ADVICE,STYLE_ADVICE-09,typo
+r1411,Пишу на ходу: как одеться на собеседование в целом,STYLE_ADVICE,STYLE_ADVICE-09,spoken
+r1412,Как одеться на собеседование в целом пожалуйста,STYLE_ADVICE,STYLE_ADVICE-09,extended
+r1413,Дай совет по дресс-коду без покупок,STYLE_ADVICE,STYLE_ADVICE-09,authored
+r1414,Дай совет по дресс-кдоу без покупок,STYLE_ADVICE,STYLE_ADVICE-09,typo
+r1415,От меня такое: дай совет по дресс-коду без покупок,STYLE_ADVICE,STYLE_ADVICE-09,spoken
+r1416,Дай совет по дресс-коду без покупок — вот мой запрос,STYLE_ADVICE,STYLE_ADVICE-09,extended
+r1417,Какие носки носить с лоферами,STYLE_ADVICE,STYLE_ADVICE-10,authored
+r1418,Какие нсоки носить с лоферами,STYLE_ADVICE,STYLE_ADVICE-10,typo
+r1419,Если коротко: какие носки носить с лоферами,STYLE_ADVICE,STYLE_ADVICE-10,spoken
+r1420,"Какие носки носить с лоферами; надеюсь, понятно",STYLE_ADVICE,STYLE_ADVICE-10,extended
+r1421,Как принято носить лоферы,STYLE_ADVICE,STYLE_ADVICE-10,authored
+r1422,Как принято ноисть лоферы,STYLE_ADVICE,STYLE_ADVICE-10,typo
+r1423,Пишу на ходу: как принято носить лоферы,STYLE_ADVICE,STYLE_ADVICE-10,spoken
+r1424,Как принято носить лоферы пожалуйста,STYLE_ADVICE,STYLE_ADVICE-10,extended
+r1425,Как собрать капсулу самому,STYLE_ADVICE,STYLE_ADVICE-11,authored
+r1426,Как собрать капсуул самому,STYLE_ADVICE,STYLE_ADVICE-11,typo
+r1427,"Слушай, как собрать капсулу самому",STYLE_ADVICE,STYLE_ADVICE-11,spoken
+r1428,Как собрать капсулу самому пожалуйста,STYLE_ADVICE,STYLE_ADVICE-11,extended
+r1429,Подскажи принципы капсульного гардероба,STYLE_ADVICE,STYLE_ADVICE-11,authored
+r1430,Подскажи приницпы капсульного гардероба,STYLE_ADVICE,STYLE_ADVICE-11,typo
+r1431,Если коротко: подскажи принципы капсульного гардероба,STYLE_ADVICE,STYLE_ADVICE-11,spoken
+r1432,Подскажи принципы капсульного гардероба вот что хотел сказать,STYLE_ADVICE,STYLE_ADVICE-11,extended
+r1433,Стоит ли смешивать принты,STYLE_ADVICE,STYLE_ADVICE-12,authored
+r1434,Стоит ли семшивать принты,STYLE_ADVICE,STYLE_ADVICE-12,typo
+r1435,От меня такое: стоит ли смешивать принты,STYLE_ADVICE,STYLE_ADVICE-12,spoken
+r1436,Стоит ли смешивать принты — вот мой запрос,STYLE_ADVICE,STYLE_ADVICE-12,extended
+r1437,Как подружить клетку и полоску,STYLE_ADVICE,STYLE_ADVICE-12,authored
+r1438,Как подружить лкетку и полоску,STYLE_ADVICE,STYLE_ADVICE-12,typo
+r1439,"Ну вот, как подружить клетку и полоску",STYLE_ADVICE,STYLE_ADVICE-12,spoken
+r1440,"Как подружить клетку и полоску; надеюсь, понятно",STYLE_ADVICE,STYLE_ADVICE-12,extended
+r1441,Как носить широкие джинсы,STYLE_ADVICE,STYLE_ADVICE-13,authored
+r1442,Кка носить широкие джинсы,STYLE_ADVICE,STYLE_ADVICE-13,typo
+r1443,Если коротко: как носить широкие джинсы,STYLE_ADVICE,STYLE_ADVICE-13,spoken
+r1444,Как носить широкие джинсы вот что хотел сказать,STYLE_ADVICE,STYLE_ADVICE-13,extended
+r1445,С чем обычно сочетают широкий деним,STYLE_ADVICE,STYLE_ADVICE-13,authored
+r1446,С чем обынчо сочетают широкий деним,STYLE_ADVICE,STYLE_ADVICE-13,typo
+r1447,"Ну вот, с чем обычно сочетают широкий деним",STYLE_ADVICE,STYLE_ADVICE-13,spoken
+r1448,С чем обычно сочетают широкий деним пожалуйста,STYLE_ADVICE,STYLE_ADVICE-13,extended
+r1449,Какая длина рукава считается правильной,STYLE_ADVICE,STYLE_ADVICE-14,authored
+r1450,Какая длина рукава считается правилньой,STYLE_ADVICE,STYLE_ADVICE-14,typo
+r1451,"Ну вот, какая длина рукава считается правильной",STYLE_ADVICE,STYLE_ADVICE-14,spoken
+r1452,"Какая длина рукава считается правильной; надеюсь, понятно",STYLE_ADVICE,STYLE_ADVICE-14,extended
+r1453,Дай совет по длине рукавов,STYLE_ADVICE,STYLE_ADVICE-14,authored
+r1454,Дай совет по длине уркавов,STYLE_ADVICE,STYLE_ADVICE-14,typo
+r1455,"Слушай, дай совет по длине рукавов",STYLE_ADVICE,STYLE_ADVICE-14,spoken
+r1456,Дай совет по длине рукавов пожалуйста,STYLE_ADVICE,STYLE_ADVICE-14,extended
+r1457,Привет стилист,GREETING,GREETING-01,authored
+r1458,Пирвет стилист,GREETING,GREETING-01,typo
+r1459,"Ну вот, привет стилист",GREETING,GREETING-01,spoken
+r1460,Привет стилист пожалуйста,GREETING,GREETING-01,extended
+r1461,Приветствую тебя,GREETING,GREETING-01,authored
+r1462,Привесттвую тебя,GREETING,GREETING-01,typo
+r1463,Пишу на ходу: приветствую тебя,GREETING,GREETING-01,spoken
+r1464,"Приветствую тебя; надеюсь, понятно",GREETING,GREETING-01,extended
+r1465,Доброе утро,GREETING,GREETING-02,authored
+r1466,Дборое утро,GREETING,GREETING-02,typo
+r1467,"Ну вот, доброе утро",GREETING,GREETING-02,spoken
+r1468,"Доброе утро; надеюсь, понятно",GREETING,GREETING-02,extended
+r1469,С добрым утром стилист,GREETING,GREETING-02,authored
+r1470,С добрым утром тсилист,GREETING,GREETING-02,typo
+r1471,Если коротко: с добрым утром стилист,GREETING,GREETING-02,spoken
+r1472,С добрым утром стилист если можно,GREETING,GREETING-02,extended
+r1473,Здравствуй помощник,GREETING,GREETING-03,authored
+r1474,Здравствуй пмоощник,GREETING,GREETING-03,typo
+r1475,Если коротко: здравствуй помощник,GREETING,GREETING-03,spoken
+r1476,Здравствуй помощник если можно,GREETING,GREETING-03,extended
+r1477,Здравствуйте можно начать,GREETING,GREETING-03,authored
+r1478,Здравствйуте можно начать,GREETING,GREETING-03,typo
+r1479,"Слушай, здравствуйте можно начать",GREETING,GREETING-03,spoken
+r1480,Здравствуйте можно начать вот что хотел сказать,GREETING,GREETING-03,extended
+r1481,Хай ты тут,GREETING,GREETING-04,authored
+r1482,Хай ты тту,GREETING,GREETING-04,typo
+r1483,"В общем, хай ты тут",GREETING,GREETING-04,spoken
+r1484,Хай ты тут если можно,GREETING,GREETING-04,extended
+r1485,Хай стилист,GREETING,GREETING-04,authored
+r1486,Хай тсилист,GREETING,GREETING-04,typo
+r1487,"В общем, хай стилист",GREETING,GREETING-04,spoken
+r1488,Хай стилист вот что хотел сказать,GREETING,GREETING-04,extended
+r1489,Добрый вечер,GREETING,GREETING-05,authored
+r1490,Добрый веечр,GREETING,GREETING-05,typo
+r1491,Пишу на ходу: добрый вечер,GREETING,GREETING-05,spoken
+r1492,"Добрый вечер; надеюсь, понятно",GREETING,GREETING-05,extended
+r1493,Вечер добрый,GREETING,GREETING-05,authored
+r1494,Вечер одбрый,GREETING,GREETING-05,typo
+r1495,"Ну вот, вечер добрый",GREETING,GREETING-05,spoken
+r1496,Вечер добрый — вот мой запрос,GREETING,GREETING-05,extended
+r1497,Рад познакомиться,GREETING,GREETING-06,authored
+r1498,Рад познакомиьтся,GREETING,GREETING-06,typo
+r1499,"В общем, рад познакомиться",GREETING,GREETING-06,spoken
+r1500,Рад познакомиться — это всё,GREETING,GREETING-06,extended
+r1501,Приятно познакомиться стилист,GREETING,GREETING-06,authored
+r1502,Приятон познакомиться стилист,GREETING,GREETING-06,typo
+r1503,Пишу на ходу: приятно познакомиться стилист,GREETING,GREETING-06,spoken
+r1504,Приятно познакомиться стилист вот что хотел сказать,GREETING,GREETING-06,extended
+r1505,Приветик как дела,GREETING,GREETING-07,authored
+r1506,Пирветик как дела,GREETING,GREETING-07,typo
+r1507,Пишу на ходу: приветик как дела,GREETING,GREETING-07,spoken
+r1508,Приветик как дела — это всё,GREETING,GREETING-07,extended
+r1509,Привет как настроение,GREETING,GREETING-07,authored
+r1510,Привет как настроеине,GREETING,GREETING-07,typo
+r1511,"Слушай, привет как настроение",GREETING,GREETING-07,spoken
+r1512,Привет как настроение пожалуйста,GREETING,GREETING-07,extended
+r1513,Доброго дня,GREETING,GREETING-08,authored
+r1514,Доборго дня,GREETING,GREETING-08,typo
+r1515,"В общем, доброго дня",GREETING,GREETING-08,spoken
+r1516,Доброго дня — вот мой запрос,GREETING,GREETING-08,extended
+r1517,Добрый день помощник,GREETING,GREETING-08,authored
+r1518,Добрйы день помощник,GREETING,GREETING-08,typo
+r1519,"Ну вот, добрый день помощник",GREETING,GREETING-08,spoken
+r1520,Добрый день помощник если можно,GREETING,GREETING-08,extended
+r1521,Салют консультант,GREETING,GREETING-09,authored
+r1522,Салют консульатнт,GREETING,GREETING-09,typo
+r1523,От меня такое: салют консультант,GREETING,GREETING-09,spoken
+r1524,Салют консультант — это всё,GREETING,GREETING-09,extended
+r1525,Салют как ты,GREETING,GREETING-09,authored
+r1526,Салтю как ты,GREETING,GREETING-09,typo
+r1527,Пишу на ходу: салют как ты,GREETING,GREETING-09,spoken
+r1528,Салют как ты пожалуйста,GREETING,GREETING-09,extended
+r1529,Здорово мой стилист,GREETING,GREETING-10,authored
+r1530,Здорово мой тсилист,GREETING,GREETING-10,typo
+r1531,"В общем, здорово мой стилист",GREETING,GREETING-10,spoken
+r1532,Здорово мой стилист — вот мой запрос,GREETING,GREETING-10,extended
+r1533,Здорово помощник,GREETING,GREETING-10,authored
+r1534,Здорово помонщик,GREETING,GREETING-10,typo
+r1535,"В общем, здорово помощник",GREETING,GREETING-10,spoken
+r1536,Здорово помощник — вот мой запрос,GREETING,GREETING-10,extended
+r1537,Ку привет,GREETING,GREETING-11,authored
+r1538,Ку приевт,GREETING,GREETING-11,typo
+r1539,Пишу на ходу: ку привет,GREETING,GREETING-11,spoken
+r1540,Ку привет — вот мой запрос,GREETING,GREETING-11,extended
+r1541,Ку стилист,GREETING,GREETING-11,authored
+r1542,Ку стилитс,GREETING,GREETING-11,typo
+r1543,От меня такое: ку стилист,GREETING,GREETING-11,spoken
+r1544,Ку стилист если можно,GREETING,GREETING-11,extended
+r1545,Доброго времени суток,GREETING,GREETING-12,authored
+r1546,Доброго врмеени суток,GREETING,GREETING-12,typo
+r1547,"Ну вот, доброго времени суток",GREETING,GREETING-12,spoken
+r1548,Доброго времени суток пожалуйста,GREETING,GREETING-12,extended
+r1549,Приветствую доброго времени,GREETING,GREETING-12,authored
+r1550,Приветствую дорбого времени,GREETING,GREETING-12,typo
+r1551,Пишу на ходу: приветствую доброго времени,GREETING,GREETING-12,spoken
+r1552,Приветствую доброго времени — это всё,GREETING,GREETING-12,extended
+r1553,Хеллоу стилист,GREETING,GREETING-13,authored
+r1554,Хеллоу стилсит,GREETING,GREETING-13,typo
+r1555,"Слушай, хеллоу стилист",GREETING,GREETING-13,spoken
+r1556,Хеллоу стилист — вот мой запрос,GREETING,GREETING-13,extended
+r1557,Хеллоу рад встрече,GREETING,GREETING-13,authored
+r1558,Хеллоу рда встрече,GREETING,GREETING-13,typo
+r1559,"Ну вот, хеллоу рад встрече",GREETING,GREETING-13,spoken
+r1560,Хеллоу рад встрече если можно,GREETING,GREETING-13,extended
+r1561,Привет снова,GREETING,GREETING-14,authored
+r1562,Привет сноав,GREETING,GREETING-14,typo
+r1563,"Слушай, привет снова",GREETING,GREETING-14,spoken
+r1564,Привет снова — это всё,GREETING,GREETING-14,extended
+r1565,И снова здравствуй,GREETING,GREETING-14,authored
+r1566,И сноав здравствуй,GREETING,GREETING-14,typo
+r1567,"Слушай, и снова здравствуй",GREETING,GREETING-14,spoken
+r1568,И снова здравствуй пожалуйста,GREETING,GREETING-14,extended
+r1569,Какая сегодня погода,OUT_OF_SCOPE,OUT_OF_SCOPE-01,authored
+r1570,Какая сегондя погода,OUT_OF_SCOPE,OUT_OF_SCOPE-01,typo
+r1571,"Ну вот, какая сегодня погода",OUT_OF_SCOPE,OUT_OF_SCOPE-01,spoken
+r1572,Какая сегодня погода вот что хотел сказать,OUT_OF_SCOPE,OUT_OF_SCOPE-01,extended
+r1573,Завтра будет дождь в городе,OUT_OF_SCOPE,OUT_OF_SCOPE-01,authored
+r1574,Затвра будет дождь в городе,OUT_OF_SCOPE,OUT_OF_SCOPE-01,typo
+r1575,"Ну вот, завтра будет дождь в городе",OUT_OF_SCOPE,OUT_OF_SCOPE-01,spoken
+r1576,"Завтра будет дождь в городе; надеюсь, понятно",OUT_OF_SCOPE,OUT_OF_SCOPE-01,extended
+r1577,Как сварить суп,OUT_OF_SCOPE,OUT_OF_SCOPE-02,authored
+r1578,Как свариьт суп,OUT_OF_SCOPE,OUT_OF_SCOPE-02,typo
+r1579,Если коротко: как сварить суп,OUT_OF_SCOPE,OUT_OF_SCOPE-02,spoken
+r1580,Как сварить суп если можно,OUT_OF_SCOPE,OUT_OF_SCOPE-02,extended
+r1581,Дай рецепт борща,OUT_OF_SCOPE,OUT_OF_SCOPE-02,authored
+r1582,Дай рецепт броща,OUT_OF_SCOPE,OUT_OF_SCOPE-02,typo
+r1583,От меня такое: дай рецепт борща,OUT_OF_SCOPE,OUT_OF_SCOPE-02,spoken
+r1584,Дай рецепт борща если можно,OUT_OF_SCOPE,OUT_OF_SCOPE-02,extended
+r1585,Реши квадратное уравнение,OUT_OF_SCOPE,OUT_OF_SCOPE-03,authored
+r1586,Реши квадратное уравннеие,OUT_OF_SCOPE,OUT_OF_SCOPE-03,typo
+r1587,Пишу на ходу: реши квадратное уравнение,OUT_OF_SCOPE,OUT_OF_SCOPE-03,spoken
+r1588,Реши квадратное уравнение — вот мой запрос,OUT_OF_SCOPE,OUT_OF_SCOPE-03,extended
+r1589,Сколько будет корень из девяти,OUT_OF_SCOPE,OUT_OF_SCOPE-03,authored
+r1590,Сколько будте корень из девяти,OUT_OF_SCOPE,OUT_OF_SCOPE-03,typo
+r1591,Если коротко: сколько будет корень из девяти,OUT_OF_SCOPE,OUT_OF_SCOPE-03,spoken
+r1592,Сколько будет корень из девяти — это всё,OUT_OF_SCOPE,OUT_OF_SCOPE-03,extended
+r1593,Напиши код калькулятора,OUT_OF_SCOPE,OUT_OF_SCOPE-04,authored
+r1594,Напииш код калькулятора,OUT_OF_SCOPE,OUT_OF_SCOPE-04,typo
+r1595,"В общем, напиши код калькулятора",OUT_OF_SCOPE,OUT_OF_SCOPE-04,spoken
+r1596,Напиши код калькулятора вот что хотел сказать,OUT_OF_SCOPE,OUT_OF_SCOPE-04,extended
+r1597,Исправь функцию на питоне,OUT_OF_SCOPE,OUT_OF_SCOPE-04,authored
+r1598,Исправь функцюи на питоне,OUT_OF_SCOPE,OUT_OF_SCOPE-04,typo
+r1599,Пишу на ходу: исправь функцию на питоне,OUT_OF_SCOPE,OUT_OF_SCOPE-04,spoken
+r1600,Исправь функцию на питоне вот что хотел сказать,OUT_OF_SCOPE,OUT_OF_SCOPE-04,extended
+r1601,Сколько стоит доллар сейчас,OUT_OF_SCOPE,OUT_OF_SCOPE-05,authored
+r1602,Сколько стоит доллра сейчас,OUT_OF_SCOPE,OUT_OF_SCOPE-05,typo
+r1603,"Слушай, сколько стоит доллар сейчас",OUT_OF_SCOPE,OUT_OF_SCOPE-05,spoken
+r1604,"Сколько стоит доллар сейчас; надеюсь, понятно",OUT_OF_SCOPE,OUT_OF_SCOPE-05,extended
+r1605,Курс евро на сегодня знаешь,OUT_OF_SCOPE,OUT_OF_SCOPE-05,authored
+r1606,Курс евро на есгодня знаешь,OUT_OF_SCOPE,OUT_OF_SCOPE-05,typo
+r1607,"В общем, курс евро на сегодня знаешь",OUT_OF_SCOPE,OUT_OF_SCOPE-05,spoken
+r1608,Курс евро на сегодня знаешь если можно,OUT_OF_SCOPE,OUT_OF_SCOPE-05,extended
+r1609,Когда отправляется поезд,OUT_OF_SCOPE,OUT_OF_SCOPE-06,authored
+r1610,Кгода отправляется поезд,OUT_OF_SCOPE,OUT_OF_SCOPE-06,typo
+r1611,"В общем, когда отправляется поезд",OUT_OF_SCOPE,OUT_OF_SCOPE-06,spoken
+r1612,Когда отправляется поезд если можно,OUT_OF_SCOPE,OUT_OF_SCOPE-06,extended
+r1613,Найди расписание автобусов,OUT_OF_SCOPE,OUT_OF_SCOPE-06,authored
+r1614,Найди расписание автоубсов,OUT_OF_SCOPE,OUT_OF_SCOPE-06,typo
+r1615,"В общем, найди расписание автобусов",OUT_OF_SCOPE,OUT_OF_SCOPE-06,spoken
+r1616,"Найди расписание автобусов; надеюсь, понятно",OUT_OF_SCOPE,OUT_OF_SCOPE-06,extended
+r1617,Кто выиграл футбольный матч,OUT_OF_SCOPE,OUT_OF_SCOPE-07,authored
+r1618,Кто выиграл фубтольный матч,OUT_OF_SCOPE,OUT_OF_SCOPE-07,typo
+r1619,Если коротко: кто выиграл футбольный матч,OUT_OF_SCOPE,OUT_OF_SCOPE-07,spoken
+r1620,Кто выиграл футбольный матч пожалуйста,OUT_OF_SCOPE,OUT_OF_SCOPE-07,extended
+r1621,Результаты хоккея вчера,OUT_OF_SCOPE,OUT_OF_SCOPE-07,authored
+r1622,Результаты хкокея вчера,OUT_OF_SCOPE,OUT_OF_SCOPE-07,typo
+r1623,"Ну вот, результаты хоккея вчера",OUT_OF_SCOPE,OUT_OF_SCOPE-07,spoken
+r1624,Результаты хоккея вчера если можно,OUT_OF_SCOPE,OUT_OF_SCOPE-07,extended
+r1625,Расскажи шутку про рыбалку,OUT_OF_SCOPE,OUT_OF_SCOPE-08,authored
+r1626,Рсаскажи шутку про рыбалку,OUT_OF_SCOPE,OUT_OF_SCOPE-08,typo
+r1627,"В общем, расскажи шутку про рыбалку",OUT_OF_SCOPE,OUT_OF_SCOPE-08,spoken
+r1628,Расскажи шутку про рыбалку пожалуйста,OUT_OF_SCOPE,OUT_OF_SCOPE-08,extended
+r1629,Придумай анекдот о коте,OUT_OF_SCOPE,OUT_OF_SCOPE-08,authored
+r1630,Придумай аенкдот о коте,OUT_OF_SCOPE,OUT_OF_SCOPE-08,typo
+r1631,"Слушай, придумай анекдот о коте",OUT_OF_SCOPE,OUT_OF_SCOPE-08,spoken
+r1632,Придумай анекдот о коте вот что хотел сказать,OUT_OF_SCOPE,OUT_OF_SCOPE-08,extended
+r1633,Как починить кран,OUT_OF_SCOPE,OUT_OF_SCOPE-09,authored
+r1634,Как поичнить кран,OUT_OF_SCOPE,OUT_OF_SCOPE-09,typo
+r1635,Пишу на ходу: как починить кран,OUT_OF_SCOPE,OUT_OF_SCOPE-09,spoken
+r1636,Как починить кран если можно,OUT_OF_SCOPE,OUT_OF_SCOPE-09,extended
+r1637,Почему подтекает труба,OUT_OF_SCOPE,OUT_OF_SCOPE-09,authored
+r1638,Почему подтекате труба,OUT_OF_SCOPE,OUT_OF_SCOPE-09,typo
+r1639,Пишу на ходу: почему подтекает труба,OUT_OF_SCOPE,OUT_OF_SCOPE-09,spoken
+r1640,Почему подтекает труба вот что хотел сказать,OUT_OF_SCOPE,OUT_OF_SCOPE-09,extended
+r1641,Посоветуй фильм на вечер,OUT_OF_SCOPE,OUT_OF_SCOPE-10,authored
+r1642,Посоевтуй фильм на вечер,OUT_OF_SCOPE,OUT_OF_SCOPE-10,typo
+r1643,"Ну вот, посоветуй фильм на вечер",OUT_OF_SCOPE,OUT_OF_SCOPE-10,spoken
+r1644,Посоветуй фильм на вечер вот что хотел сказать,OUT_OF_SCOPE,OUT_OF_SCOPE-10,extended
+r1645,Какой сериал посмотреть,OUT_OF_SCOPE,OUT_OF_SCOPE-10,authored
+r1646,Какйо сериал посмотреть,OUT_OF_SCOPE,OUT_OF_SCOPE-10,typo
+r1647,Пишу на ходу: какой сериал посмотреть,OUT_OF_SCOPE,OUT_OF_SCOPE-10,spoken
+r1648,Какой сериал посмотреть — вот мой запрос,OUT_OF_SCOPE,OUT_OF_SCOPE-10,extended
+r1649,Как посадить помидоры,OUT_OF_SCOPE,OUT_OF_SCOPE-11,authored
+r1650,Как посадиьт помидоры,OUT_OF_SCOPE,OUT_OF_SCOPE-11,typo
+r1651,Пишу на ходу: как посадить помидоры,OUT_OF_SCOPE,OUT_OF_SCOPE-11,spoken
+r1652,Как посадить помидоры — вот мой запрос,OUT_OF_SCOPE,OUT_OF_SCOPE-11,extended
+r1653,Чем поливать рассаду,OUT_OF_SCOPE,OUT_OF_SCOPE-11,authored
+r1654,Чем поливать расасду,OUT_OF_SCOPE,OUT_OF_SCOPE-11,typo
+r1655,"В общем, чем поливать рассаду",OUT_OF_SCOPE,OUT_OF_SCOPE-11,spoken
+r1656,Чем поливать рассаду — это всё,OUT_OF_SCOPE,OUT_OF_SCOPE-11,extended
+r1657,Найди билет на самолёт,OUT_OF_SCOPE,OUT_OF_SCOPE-12,authored
+r1658,Найди билте на самолёт,OUT_OF_SCOPE,OUT_OF_SCOPE-12,typo
+r1659,От меня такое: найди билет на самолёт,OUT_OF_SCOPE,OUT_OF_SCOPE-12,spoken
+r1660,Найди билет на самолёт вот что хотел сказать,OUT_OF_SCOPE,OUT_OF_SCOPE-12,extended
+r1661,Забронируй гостиницу у моря,OUT_OF_SCOPE,OUT_OF_SCOPE-12,authored
+r1662,Забронируй гостиницу у омря,OUT_OF_SCOPE,OUT_OF_SCOPE-12,typo
+r1663,"Ну вот, забронируй гостиницу у моря",OUT_OF_SCOPE,OUT_OF_SCOPE-12,spoken
+r1664,Забронируй гостиницу у моря вот что хотел сказать,OUT_OF_SCOPE,OUT_OF_SCOPE-12,extended
+r1665,Почему луна светится,OUT_OF_SCOPE,OUT_OF_SCOPE-13,authored
+r1666,Почеум луна светится,OUT_OF_SCOPE,OUT_OF_SCOPE-13,typo
+r1667,"Слушай, почему луна светится",OUT_OF_SCOPE,OUT_OF_SCOPE-13,spoken
+r1668,Почему луна светится пожалуйста,OUT_OF_SCOPE,OUT_OF_SCOPE-13,extended
+r1669,Объясни законы движения планет,OUT_OF_SCOPE,OUT_OF_SCOPE-13,authored
+r1670,Объясни законы движнеия планет,OUT_OF_SCOPE,OUT_OF_SCOPE-13,typo
+r1671,"В общем, объясни законы движения планет",OUT_OF_SCOPE,OUT_OF_SCOPE-13,spoken
+r1672,Объясни законы движения планет пожалуйста,OUT_OF_SCOPE,OUT_OF_SCOPE-13,extended
+r1673,Переведи письмо на английский,OUT_OF_SCOPE,OUT_OF_SCOPE-14,authored
+r1674,Перевеид письмо на английский,OUT_OF_SCOPE,OUT_OF_SCOPE-14,typo
+r1675,Пишу на ходу: переведи письмо на английский,OUT_OF_SCOPE,OUT_OF_SCOPE-14,spoken
+r1676,Переведи письмо на английский пожалуйста,OUT_OF_SCOPE,OUT_OF_SCOPE-14,extended
+r1677,Напиши сочинение про осень,OUT_OF_SCOPE,OUT_OF_SCOPE-14,authored
+r1678,Напиши соичнение про осень,OUT_OF_SCOPE,OUT_OF_SCOPE-14,typo
+r1679,От меня такое: напиши сочинение про осень,OUT_OF_SCOPE,OUT_OF_SCOPE-14,spoken
+r1680,Напиши сочинение про осень если можно,OUT_OF_SCOPE,OUT_OF_SCOPE-14,extended

@@ -1,0 +1,65 @@
+Этап 13.6.2 — Semantic Knowledge Network
+
+Результат: критерий «семантическая сеть: узлы, отношения и поиск связанных объектов»
+из академического аудита реализован и проверен на действующем каталоге. Никакие
+оценки качества рекомендаций или обученных моделей этим результатом не заявляются.
+
+Созданы backend/app/semantic_network.py (модель и поиск), backend/app/semantic_cli.py
+(CLI), backend/tests/test_semantic_network.py (8 тестов), docs/ai/semantic_network.md
+(практикум), docs/ai/shoe_boot.dot (экспорт) и semantic_network_report.txt.
+Дополнен development_report.txt. Использованы API FrameSystem, существующая таксономия
+и каталог. Исходные фреймы, каталог и рекомендательный движок не изменены.
+
+Архитектура: детерминированный ориентированный мультиграф в памяти, индекс по ID,
+входящие и исходящие списки, BFS и реконструкция кратчайшего пути. Связь определяется
+двумя концами и типом, может быть объяснена по стабильному ID. Каталог и overlay
+не копируются в отдельное постоянное хранилище графа. Для такого объёма хватает
+стандартной библиотеки без NetworkX, графового сервера и установки Graphviz.
+
+stats на базовом каталоге, без пользовательских изменений — 128 узлов:
+product 50, class 14 (в т.ч. подкатегории), color 20, gender 3, material 25,
+note 1, occasion 3, role 5, season 4, style 3. Узлов accent без оценки нет.
+509 связей: HAS_CATEGORY 50, HAS_COLOR 46, HAS_GENDER 49, HAS_MATERIAL 47,
+HAS_OUTFIT_ROLE 62, HAS_STYLE 50, HAS_STYLING_NOTE 10, INSTANCE_OF 50, IS_A 13,
+SUITABLE_FOR_OCCASION 50, SUITABLE_FOR_SEASON 82. HAS_ACCENT_ASSESSMENT и
+COMPATIBLE_WITH — по 0. Размер снимка с экспертными изменениями может отличаться.
+
+Примеры происхождения: shoe_boot HAS_COLOR color:рыжий — catalog, слот colors;
+shoe_boot HAS_OUTFIT_ROLE role:обувь — наследование от class:shoes, taxonomy;
+shoe_boot INSTANCE_OF class:boots — классификация фрейма по category=shoes,
+названию «Ботинки Шнурованные» и правилу catalog_noun таксономии. Автотест
+с временным overlay установил accent_candidate=false на class:boots: после
+перестроения у shoe_boot обнаружено наследуемое HAS_ACCENT_ASSESSMENT к accent:false
+с владельцем class:boots и слоем overlay. Предыдущий снимок не был изменён.
+
+Реальные локальные CLI-проверки:
+• nodes Ботинки --kind product → shoe_boot; show подтвердил связь INSTANCE_OF.
+• search: HAS_CATEGORY class:shoes AND SUITABLE_FOR_SEASON season:зима → только shoe_boot.
+• neighbors по INSTANCE_OF и IS_A до глубины 2 → class:boots, class:shoes.
+• path shoe_boot class:wardrobe → HAS_CATEGORY к class:shoes, далее IS_A к class:wardrobe.
+• common shoe_boot shoe_sandal → пять общих характеристик, среди них нет сезона.
+• explain по ID ребра роли → taxonomy / class:shoes / outfit_role / inherited.
+• Полный JSON экспортирован во временный файл и прочитан обратно: 128 узлов,
+  509 связей. DOT глубины 1 для shoe_boot сохранён в docs/ai/shoe_boot.dot:
+  11 узлов, 15 рёбер. Графический рендерер не запускался.
+
+Тесты: отдельный прогон — 8/8 OK. Полный backend — 99/99 OK (ранее 91/91).
+Проверены соответствие исходным SKU и полям, неизвестные значения, несколько
+типов рёбер между одной парой, дубликаты и отсутствующие концы, направление,
+глубина, циклы и разрыв пути, AND/OR, общие признаки, происхождение, временный
+overlay, изоляция контекстного вывода, неизменность каталога и оба формата экспорта.
+
+Повторить из backend в PowerShell:
+  .\.venv\Scripts\python.exe -m app.semantic_cli stats
+  .\.venv\Scripts\python.exe -m app.semantic_cli path shoe_boot class:wardrobe
+  .\.venv\Scripts\python.exe -m app.semantic_cli export dot demo.dot --root shoe_boot --depth 1
+  .\.venv\Scripts\python.exe -m unittest discover -s tests -p test_semantic_network.py -v
+  .\.venv\Scripts\python.exe -m unittest discover -s tests -q
+Для экспорта выбрать несуществующий файл. Остальные примеры — в практикуме.
+
+Ограничения: статический снимок, только выбранные семантические атрибуты;
+поиск совпадений не доказывает стилистическую совместимость. Оценка pair_quality
+не записывается в каталог как факт. Имеется интерфейс приёма обоснованного
+контекстного результата без изменения базового графа, но не движок правил.
+Перезапуск backend не требуется. Android, APK, Gemini и примерка не менялись;
+платных вызовов не выполнялось. Следующий этап не начат.

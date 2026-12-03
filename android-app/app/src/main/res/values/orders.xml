@@ -1,0 +1,25 @@
+<resources>
+    <string name="my_orders">Мои заказы</string>
+    <string name="account_section">Мой аккаунт</string>
+    <string name="order_menu_hint">История и статус покупок</string>
+    <string name="local_order_history">История демонстрационных заказов</string>
+    <string name="orders_empty">У вас пока нет заказов</string>
+    <string name="orders_loading">Загрузка истории…</string>
+    <string name="in_transit">В пути</string>
+    <string name="delivered">Доставлены</string>
+    <string name="cancelled">Отменены</string>
+    <string name="no_delivery_status">У демонстрационных заказов нет статуса доставки</string>
+    <string name="demo_badge">Демозаказ</string>
+    <string name="date_missing">Дата не сохранена</string>
+    <string name="sum_missing">Сумма не сохранена</string>
+    <string name="qty_missing">Количество не сохранено</string>
+    <string name="order_items_missing">Состав не сохранён</string>
+    <string name="unknown_item">Товар вне каталога</string>
+    <string name="photo_placeholder">Фото</string>
+    <string name="order_details">Подробнее →</string>
+    <string name="order_collapse">Свернуть ↑</string>
+    <string name="order_help">Нажмите «Подробнее», чтобы увидеть состав заказа</string>
+    <string name="demo_not_sent">Не передан в магазин. Оплата не производилась.</string>
+    <string name="payment_choice_label">Выбранный способ оплаты: %1$s</string>
+    <string name="order_qty">%1$d шт.</string>
+</resources>

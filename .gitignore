@@ -23,3 +23,57 @@ local.properties
 
 # Logs
 *.log
+backend/.tryon/
+
+# Private local settings and signing material
+.envrc
+*.env
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pkcs8
+*.key
+*.pem
+keystore.properties
+signing.properties
+secrets.properties
+/opencode.json
+
+# Tool caches and temporary output
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.kotlin/
+captures/
+*.hprof
+*.tmp
+*.swp
+*.bak
+
+# Runtime state, not Room schemas or synthetic ML inputs
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+.fitroom-ai/
+uploads/
+user-photos/
+tryon-results/
+chat-history/
+/backend/runtime/
+/backend/storage/
+/logs/
+
+# Local authoring originals; release drawables remain in android-app.
+/shared/catalog-photo-originals/
+
+# Operational records with workstation/network details (keep locally).
+/development_report.txt
+/stage_12_7_diagnostic.txt
+/github_security_audit_report.txt
+/github_publication_report.txt

@@ -1,0 +1,53 @@
+{"id":"c01","text":"У меня встреча с родителями партнёра — одень целиком, но без пафоса","intent":"CREATE_OUTFIT","tag":"negation"}
+{"id":"c02","text":"Наряд на защиту диплома нужен под ключ, всего 37 тысяч","intent":"CREATE_OUTFIT","tag":"long"}
+{"id":"c03","text":"Скомпонуй гардероб на один выход в театр","intent":"CREATE_OUTFIT","tag":"novel"}
+{"id":"c04","text":"Витрина у вас есть? интересуют именно жилеты, не луки","intent":"FIND_PRODUCT","tag":"negation"}
+{"id":"c05","text":"платок бы купить хлопковый тыщи за две","intent":"FIND_PRODUCT","tag":"colloquial"}
+{"id":"c06","text":"Найдии ветровку без капюшона","intent":"FIND_PRODUCT","tag":"typo"}
+{"id":"c07","text":"Низ оставляем, на место полосатой поставь однотонную футболку","intent":"REPLACE_ITEM","tag":"mixed"}
+{"id":"c08","text":"пиреставь ток ботинки остальное как было","intent":"REPLACE_ITEM","tag":"typo"}
+{"id":"c09","text":"Новый наряд не нужен: обменяем жилет на кардиган","intent":"REPLACE_ITEM","tag":"negation"}
+{"id":"c10","text":"Можем переиграть всё сочетание при тех же вводных?","intent":"ALTERNATIVE","tag":"novel"}
+{"id":"c11","text":"Не правь первый образ, покажи запасной целиком","intent":"ALTERNATIVE","tag":"negation"}
+{"id":"c12","text":"Альтернатву бы всему комплекту","intent":"ALTERNATIVE","tag":"typo"}
+{"id":"c13","text":"Кошелёк не выдержит эту подборку, пересобери поскромнее","intent":"MAKE_CHEAPER","tag":"negation"}
+{"id":"c14","text":"Лимит прежний, но попробуй уменьшить фактическую сумму","intent":"MAKE_CHEAPER","tag":"mixed"}
+{"id":"c15","text":"хочу дишевли чем получилось","intent":"MAKE_CHEAPER","tag":"typo"}
+{"id":"c16","text":"Уточнение: в чеке допустимы максимум сорок две тысячи","intent":"UPDATE_BUDGET","tag":"novel"}
+{"id":"c17","text":"Не снимать ограничение! просто заменить 22к на 27к","intent":"UPDATE_BUDGET","tag":"negation"}
+{"id":"c18","text":"падними лемит на две тыщи","intent":"UPDATE_BUDGET","tag":"typo"}
+{"id":"c19","text":"Не делай дешевле: разрешаю вообще не смотреть на ценник","intent":"REMOVE_BUDGET","tag":"negation"}
+{"id":"c20","text":"Вычеркни строку расходов из условий целиком","intent":"REMOVE_BUDGET","tag":"novel"}
+{"id":"c21","text":"Расходы на покупку теперь ничем не зажаты","intent":"REMOVE_BUDGET","tag":"novel"}
+{"id":"c22","text":"Впредь пропускай всё с пайетками, это не моё","intent":"UPDATE_PREFERENCES","tag":"negation"}
+{"id":"c23","text":"Добавь к моим вкусам любовь к вельвету","intent":"UPDATE_PREFERENCES","tag":"novel"}
+{"id":"c24","text":"зопомни я фанат широких штанов","intent":"UPDATE_PREFERENCES","tag":"typo"}
+{"id":"c25","text":"Какой довод оказался решающим в пользу именно этой пары?","intent":"EXPLAIN","tag":"novel"}
+{"id":"c26","text":"Не показывай новое, объясни вчерашнее сочетание","intent":"EXPLAIN","tag":"negation"}
+{"id":"c27","text":"за што ты добавил жилет в выданный лук","intent":"EXPLAIN","tag":"typo"}
+{"id":"c28","text":"На бирке выбранной парки какой утеплитель указан?","intent":"PRODUCT_INFO","tag":"novel"}
+{"id":"c29","text":"Я не ищу новую пару, скажи цену выделенной","intent":"PRODUCT_INFO","tag":"negation"}
+{"id":"c30","text":"в карточке этой юбки што по размерам","intent":"PRODUCT_INFO","tag":"typo"}
+{"id":"c31","text":"Две вещи уже свои, докупим к ним что-нибудь на плечи","intent":"COMPLETE_OUTFIT","tag":"novel"}
+{"id":"c32","text":"Не стилизуй на словах: к моему сарафану найди платок","intent":"COMPLETE_OUTFIT","tag":"negation"}
+{"id":"c33","text":"Докинь к выбранному лукту украшение","intent":"COMPLETE_OUTFIT","tag":"typo"}
+{"id":"c34","text":"Разгляди на загруженном кадре что надето поверх платья","intent":"PHOTO_ANALYSIS","tag":"novel"}
+{"id":"c35","text":"На словах не опишу — что ты различаешь на вложении?","intent":"PHOTO_ANALYSIS","tag":"negation"}
+{"id":"c36","text":"зацени фотку шмоток без покупок","intent":"PHOTO_ANALYSIS","tag":"colloquial"}
+{"id":"c37","text":"Без ссылок на товары: как подружить винтаж и спорт?","intent":"STYLE_ADVICE","tag":"negation"}
+{"id":"c38","text":"По этикету галстук должен доходить до пряжки?","intent":"STYLE_ADVICE","tag":"novel"}
+{"id":"c39","text":"каг насить бермуды осенью","intent":"STYLE_ADVICE","tag":"typo"}
+{"id":"c40","text":"Моё почтение, консультант!","intent":"GREETING","tag":"novel"}
+{"id":"c41","text":"Привееет, давно не виделись","intent":"GREETING","tag":"typo"}
+{"id":"c42","text":"Доброго вам вечера, я снова здесь","intent":"GREETING","tag":"long"}
+{"id":"c43","text":"Рассчитай проценты по ипотеке","intent":"OUT_OF_SCOPE","tag":"novel"}
+{"id":"c44","text":"Не про одежду: как перенести контакты на телефон?","intent":"OUT_OF_SCOPE","tag":"negation"}
+{"id":"c45","text":"Сколько варить перепелиное яйцо вкрутую","intent":"OUT_OF_SCOPE","tag":"novel"}
+{"id":"u1","text":"А теперь другой.","intent":null,"tag":"ambiguous"}
+{"id":"u2","text":"Нет, ту самую","intent":null,"tag":"ambiguous"}
+{"id":"u3","text":"Тогда третий","intent":null,"tag":"ambiguous"}
+{"id":"u4","text":"Можно как раньше?","intent":null,"tag":"ambiguous"}
+{"id":"u5","text":"Оставляем?","intent":null,"tag":"ambiguous"}
+{"id":"u6","text":"Да, но не так","intent":null,"tag":"ambiguous"}
+{"id":"u7","text":"На твоё усмотрение","intent":null,"tag":"ambiguous"}
+{"id":"u8","text":"А если наоборот?","intent":null,"tag":"ambiguous"}

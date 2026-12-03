@@ -1,0 +1,36 @@
+{
+  "seed": 13641,
+  "source_families": 780,
+  "excluded_families": 1,
+  "groups": 768,
+  "merged_near_pairs": 1,
+  "classes": {
+    "CREATE_OUTFIT": 312,
+    "FIND_PRODUCT": 312,
+    "PRODUCT_INFO": 312,
+    "REPLACE_ITEM": 312,
+    "MAKE_CHEAPER": 312,
+    "UPDATE_BUDGET": 312,
+    "REMOVE_BUDGET": 306,
+    "ALTERNATIVE": 312,
+    "UPDATE_PREFERENCES": 312,
+    "EXPLAIN": 312,
+    "COMPLETE_OUTFIT": 312,
+    "STYLE_ADVICE": 312,
+    "PHOTO_ANALYSIS": 312,
+    "GREETING": 312,
+    "OUT_OF_SCOPE": 312
+  },
+  "split": {
+    "train": 3234,
+    "validation": 720,
+    "test": 720
+  },
+  "hashes": {
+    "scenarios.txt": "41cc14c9a3355b06cd3812dc11c5179d8378c04f50cb6999c01e29f24db2ddfb",
+    "challenge.txt": "f4aaf2baf9400d334faa39bdb890b8452589931044b4b9a8a7dbb743bc4fa4eb",
+    "requests.csv": "af54f5c4ae9961ba26951f1316714daa755739a5d7be6d6b4fdd5827399671ea",
+    "split.json": "5768e66ab8fcf3d40a75162fda069970582748a2ded6e98d41a5c3850f7a31d0",
+    "challenge.jsonl": "cb0961fb8946bf0cd9f3e76ebcaebc4ce1892dce7f336e61850904c79998e684"
+  }
+}

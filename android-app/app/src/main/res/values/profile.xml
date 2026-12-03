@@ -1,0 +1,14 @@
+<resources>
+    <string name="profile_heading">Мой профиль</string>
+    <string name="profile_guest">Гость · Деморежим</string>
+    <string name="profile_stylist">AI-стилист</string>
+    <string name="stylist_hint">Подберите образ по фото и предпочтениям</string>
+    <string name="favorites_hint">Сохранённые товары</string>
+    <string name="profile_fittings">Мои примерки</string>
+    <string name="fittings_hint">История AI-примерок</string>
+    <string name="profile_contacts">Личные данные</string>
+    <string name="contacts_hint">Имя, почта и контакты</string>
+    <string name="profile_settings">Настройки</string>
+    <string name="settings_hint">Уведомления и приватность</string>
+    <string name="profile_unavailable">%1$s: пока недоступно в деморежиме</string>
+</resources>

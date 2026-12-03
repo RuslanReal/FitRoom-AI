@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "prototypes": [
+    {"id":"class:wardrobe","name":"Предмет гардероба"},
+    {"id":"class:clothing","name":"Одежда","parent":"class:wardrobe"},
+    {"id":"class:upper","name":"Верх комплекта","parent":"class:clothing","slots":{"outfit_role":"верх"}},
+    {"id":"class:tops","name":"Футболки и поло","parent":"class:upper"},
+    {"id":"class:shirts","name":"Рубашки","parent":"class:upper"},
+    {"id":"class:sweatshirts","name":"Худи и свитшоты","parent":"class:upper"},
+    {"id":"class:bottoms","name":"Поясная одежда","parent":"class:clothing","slots":{"outfit_role":"низ"}},
+    {"id":"class:outerwear","name":"Верхняя одежда","parent":"class:clothing","slots":{"outfit_role":"верхний слой"}},
+    {"id":"class:shoes","name":"Обувь","parent":"class:wardrobe","slots":{"outfit_role":"обувь","styling_note":"Сверить сезон обуви с остальным комплектом."}},
+    {"id":"class:accessories","name":"Аксессуары","parent":"class:wardrobe","slots":{"outfit_role":"дополнение"}},
+    {"id":"class:boots","name":"Ботинки","parent":"class:shoes","catalog_noun":"Ботинки"},
+    {"id":"class:jeans","name":"Джинсы","parent":"class:bottoms","catalog_noun":"Джинсы"},
+    {"id":"class:hoodies","name":"Худи","parent":"class:sweatshirts","catalog_noun":"Худи"},
+    {"id":"class:polo","name":"Поло","parent":"class:tops","catalog_noun":"Поло"}
+  ]
+}

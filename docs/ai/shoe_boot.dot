@@ -1,0 +1,28 @@
+digraph FitRoom {
+  "class:boots" [label="Ботинки (class)"];
+  "class:shoes" [label="Обувь (class)"];
+  "color:рыжий" [label="рыжий (color)"];
+  "gender:унисекс" [label="унисекс (gender)"];
+  "material:нубук" [label="нубук (material)"];
+  "note:Сверить сезон обуви с остальным комплектом." [label="Сверить сезон обуви с остальным комплектом. (note)"];
+  "occasion:прогулка" [label="прогулка (occasion)"];
+  "role:обувь" [label="обувь (role)"];
+  "season:зима" [label="зима (season)"];
+  "shoe_boot" [label="Ботинки Шнурованные (product)"];
+  "style:повседневный" [label="повседневный (style)"];
+  "class:boots" -> "role:обувь" [label="HAS_OUTFIT_ROLE"];
+  "class:boots" -> "note:Сверить сезон обуви с остальным комплектом." [label="HAS_STYLING_NOTE"];
+  "class:boots" -> "class:shoes" [label="IS_A"];
+  "class:shoes" -> "role:обувь" [label="HAS_OUTFIT_ROLE"];
+  "class:shoes" -> "note:Сверить сезон обуви с остальным комплектом." [label="HAS_STYLING_NOTE"];
+  "shoe_boot" -> "class:shoes" [label="HAS_CATEGORY"];
+  "shoe_boot" -> "color:рыжий" [label="HAS_COLOR"];
+  "shoe_boot" -> "gender:унисекс" [label="HAS_GENDER"];
+  "shoe_boot" -> "material:нубук" [label="HAS_MATERIAL"];
+  "shoe_boot" -> "role:обувь" [label="HAS_OUTFIT_ROLE"];
+  "shoe_boot" -> "style:повседневный" [label="HAS_STYLE"];
+  "shoe_boot" -> "note:Сверить сезон обуви с остальным комплектом." [label="HAS_STYLING_NOTE"];
+  "shoe_boot" -> "class:boots" [label="INSTANCE_OF"];
+  "shoe_boot" -> "occasion:прогулка" [label="SUITABLE_FOR_OCCASION"];
+  "shoe_boot" -> "season:зима" [label="SUITABLE_FOR_SEASON"];
+}

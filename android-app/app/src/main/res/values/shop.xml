@@ -1,0 +1,36 @@
+<resources>
+    <string name="create_account">Создать аккаунт</string>
+    <string name="join_fitroom">Присоединяйтесь к FitRoom AI</string>
+    <string name="name">Имя</string>
+    <string name="name_hint">Введите ваше имя</string>
+    <string name="email_hint">example@email.com</string>
+    <string name="password_hint">Не менее 8 символов</string>
+    <string name="confirmation">Подтверждение пароля</string>
+    <string name="repeat_password">Повторите пароль</string>
+    <string name="password_mismatch">Пароли не совпадают</string>
+    <string name="accept_terms">Я принимаю условия использования</string>
+    <string name="terms_required">Примите условия использования</string>
+    <string name="already_registered">Уже есть аккаунт?  Войти</string>
+    <string name="back">Назад</string>
+    <string name="style_tagline">Найди свой стиль</string>
+    <string name="search_clothing">Поиск товаров</string>
+    <string name="cat_all">Все</string>
+    <string name="cat_men">Мужское</string>
+    <string name="cat_women">Женское</string>
+    <string name="cat_shoes">Обувь</string>
+    <string name="recommended">Рекомендуем</string>
+    <string name="home">Главная</string>
+    <string name="favorites">Избранное</string>
+    <string name="basket">Корзина</string>
+    <string name="profile">Профиль</string>
+    <string name="no_products">Товары не найдены</string>
+    <string name="product">Товар</string>
+    <string name="choose_size">Выберите размер</string>
+    <string name="description">Описание</string>
+    <string name="no_description">Описание пока не добавлено</string>
+    <string name="no_sizes">Нет данных о размерах</string>
+    <string name="try_on">✦  Примерить с AI</string>
+    <string name="add_to_cart">В корзину</string>
+    <string name="feature_pending">%1$s: функция пока недоступна</string>
+    <string name="price_kzt">%1$s ₸</string>
+</resources>

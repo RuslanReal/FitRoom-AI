@@ -1,0 +1,169 @@
+{
+  "version": "ru-intent-1",
+  "dataset_version": "synthetic-ru-v1",
+  "versions": {
+    "python": "3.11.9",
+    "scikit-learn": "1.6.1",
+    "joblib": "1.4.2",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "threadpoolctl": "3.6.0"
+  },
+  "classes": [
+    "ALTERNATIVE",
+    "COMPLETE_OUTFIT",
+    "CREATE_OUTFIT",
+    "EXPLAIN",
+    "FIND_PRODUCT",
+    "GREETING",
+    "MAKE_CHEAPER",
+    "OUT_OF_SCOPE",
+    "PHOTO_ANALYSIS",
+    "PRODUCT_INFO",
+    "REMOVE_BUDGET",
+    "REPLACE_ITEM",
+    "STYLE_ADVICE",
+    "UPDATE_BUDGET",
+    "UPDATE_PREFERENCES"
+  ],
+  "dataset_sha256": "cb8c72552679a12d8eee0e4ef5e47b47cf4677fd0853572b195231c0da625a79",
+  "sha256": "6017bb8e38764b6acb85c1e6ecf14334a188f7b00007dc4ddcb4ac81e2612f2a",
+  "bytes": 523305,
+  "seed": 1364,
+  "split": {
+    "train": 1200,
+    "test": 240,
+    "validation": 240
+  },
+  "near_cross_family_pairs": 0,
+  "winner": {
+    "features": "char",
+    "algorithm": "lr",
+    "param": 4,
+    "macro_f1": 0.5747332801159046,
+    "min_f1": 0.15384615384615385,
+    "bytes": 523305,
+    "fit_seconds": 0.8714044999942416,
+    "batch_ms_each": 0.06838833335981083
+  },
+  "validation": [
+    {
+      "features": "word",
+      "algorithm": "dummy",
+      "param": 1,
+      "macro_f1": 0.008333333333333333,
+      "min_f1": 0.0,
+      "bytes": 30522,
+      "fit_seconds": 0.020539999997708946,
+      "batch_ms_each": 0.014008333346282598
+    },
+    {
+      "features": "word",
+      "algorithm": "nb",
+      "param": 0.2,
+      "macro_f1": 0.35980661819465004,
+      "min_f1": 0.0,
+      "bytes": 88354,
+      "fit_seconds": 0.02378290001070127,
+      "batch_ms_each": 0.021908333352863945
+    },
+    {
+      "features": "word",
+      "algorithm": "lr",
+      "param": 4,
+      "macro_f1": 0.4009789428392832,
+      "min_f1": 0.05555555555555555,
+      "bytes": 263355,
+      "fit_seconds": 0.1561606000032043,
+      "batch_ms_each": 0.012755000049461765
+    },
+    {
+      "features": "char",
+      "algorithm": "nb",
+      "param": 0.2,
+      "macro_f1": 0.5213370622107926,
+      "min_f1": 0.0,
+      "bytes": 275073,
+      "fit_seconds": 0.10228750000533182,
+      "batch_ms_each": 0.0731195833698924
+    },
+    {
+      "features": "char",
+      "algorithm": "lr",
+      "param": 4,
+      "macro_f1": 0.5747332801159046,
+      "min_f1": 0.15384615384615385,
+      "bytes": 523305,
+      "fit_seconds": 0.8714044999942416,
+      "batch_ms_each": 0.06838833335981083
+    },
+    {
+      "features": "both",
+      "algorithm": "nb",
+      "param": 0.2,
+      "macro_f1": 0.49072147278096934,
+      "min_f1": 0.0,
+      "bytes": 361991,
+      "fit_seconds": 0.09063679999962915,
+      "batch_ms_each": 0.057366249954308536
+    },
+    {
+      "features": "both",
+      "algorithm": "lr",
+      "param": 4,
+      "macro_f1": 0.5688253701822589,
+      "min_f1": 0.19047619047619047,
+      "bytes": 786307,
+      "fit_seconds": 0.7710943999991287,
+      "batch_ms_each": 0.057191666686170116
+    },
+    {
+      "features": "both",
+      "algorithm": "nb",
+      "param": 1,
+      "macro_f1": 0.5067234129394901,
+      "min_f1": 0.0,
+      "bytes": 361698,
+      "fit_seconds": 0.08411840000189841,
+      "batch_ms_each": 0.057237916674542554
+    },
+    {
+      "features": "both",
+      "algorithm": "lr",
+      "param": 12,
+      "macro_f1": 0.5737816844060781,
+      "min_f1": 0.19047619047619047,
+      "bytes": 786045,
+      "fit_seconds": 0.7372050999983912,
+      "batch_ms_each": 0.0766312499763444
+    }
+  ],
+  "validation_selection": {
+    "accepted": 64,
+    "coverage": 0.26666666666666666,
+    "accuracy": 0.75
+  },
+  "threshold": 0.45,
+  "margin": 0.04,
+  "training_seconds": 3.5803834999969695,
+  "evaluation": {
+    "test": {
+      "accuracy": 0.5416666666666666,
+      "macro_f1": 0.5268303542814012,
+      "selection": {
+        "accepted": 59,
+        "coverage": 0.24583333333333332,
+        "accuracy": 0.8983050847457628
+      }
+    },
+    "challenge": {
+      "accuracy": 0.6666666666666666,
+      "macro_f1": 0.6488888888888888,
+      "selection": {
+        "accepted": 11,
+        "coverage": 0.24444444444444444,
+        "accuracy": 0.9090909090909091
+      }
+    }
+  }
+}

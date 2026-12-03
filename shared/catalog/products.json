@@ -1,0 +1,1545 @@
+{
+  "schemaVersion": 1,
+  "products": [
+    {
+      "id": "hoodie",
+      "name": "Худи Oversize",
+      "description": "Удобное худи свободного кроя из мягкого хлопка. Подходит для повседневных образов и легко сочетается с другой одеждой.",
+      "category": "sweatshirts",
+      "price": 18990,
+      "currency": "KZT",
+      "gender": "унисекс",
+      "colors": [
+        "не указан"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "хлопок",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "весна",
+        "осень"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "hoodie",
+      "initialSize": "M"
+    },
+    {
+      "id": "shirt",
+      "name": "Классическая рубашка",
+      "description": "Классическая рубашка.",
+      "category": "shirts",
+      "price": 12990,
+      "currency": "KZT",
+      "gender": "мужской",
+      "colors": [
+        "не указан"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "material": "не указан",
+      "styles": [
+        "деловой"
+      ],
+      "seasons": [
+        "весна",
+        "осень"
+      ],
+      "purpose": [
+        "офис"
+      ],
+      "image": "shirt"
+    },
+    {
+      "id": "trousers",
+      "name": "Брюки",
+      "description": "Брюки.",
+      "category": "bottoms",
+      "price": 15990,
+      "currency": "KZT",
+      "gender": "женский",
+      "colors": [
+        "не указан"
+      ],
+      "sizeMode": "unknown",
+      "sizes": [],
+      "material": "не указан",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "весна",
+        "осень"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "trousers"
+    },
+    {
+      "id": "sneakers",
+      "name": "Кроссовки",
+      "description": "Кроссовки.",
+      "category": "shoes",
+      "price": 24990,
+      "currency": "KZT",
+      "gender": "не указан",
+      "colors": [
+        "не указан"
+      ],
+      "sizeMode": "unknown",
+      "sizes": [],
+      "material": "не указан",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "весна",
+        "осень"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "sneakers"
+    },
+    {
+      "id": "tee_white",
+      "name": "Футболка Прямая",
+      "description": "Футболка Прямая: хлопок, цвет — белый.",
+      "category": "tops",
+      "price": 3490,
+      "currency": "KZT",
+      "gender": "унисекс",
+      "colors": [
+        "белый"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "хлопок",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "лето"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_tee_white"
+    },
+    {
+      "id": "tee_black",
+      "name": "Футболка Плотная",
+      "description": "Футболка Плотная: плотный хлопок, цвет — чёрный.",
+      "category": "tops",
+      "price": 5490,
+      "currency": "KZT",
+      "gender": "унисекс",
+      "colors": [
+        "чёрный"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "плотный хлопок",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "лето"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_tee_black"
+    },
+    {
+      "id": "tee_sand",
+      "name": "Футболка Песок",
+      "description": "Футболка Песок: хлопок, цвет — бежевый.",
+      "category": "tops",
+      "price": 3990,
+      "currency": "KZT",
+      "gender": "мужской",
+      "colors": [
+        "бежевый"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "хлопок",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "лето"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_tee_sand"
+    },
+    {
+      "id": "tee_stripe",
+      "name": "Футболка в полоску",
+      "description": "Футболка в полоску: джерси, цвет — сине-белый.",
+      "category": "tops",
+      "price": 5990,
+      "currency": "KZT",
+      "gender": "унисекс",
+      "colors": [
+        "сине-белый"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "джерси",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "лето"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_tee_stripe"
+    },
+    {
+      "id": "tee_raglan",
+      "name": "Футболка Реглан",
+      "description": "Футболка Реглан: хлопок, цвет — серый.",
+      "category": "tops",
+      "price": 6490,
+      "currency": "KZT",
+      "gender": "унисекс",
+      "colors": [
+        "серый"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "хлопок",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "лето"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_tee_raglan"
+    },
+    {
+      "id": "polo_navy",
+      "name": "Поло Пике",
+      "description": "Поло Пике: хлопок пике, цвет — тёмно-синий.",
+      "category": "tops",
+      "price": 7490,
+      "currency": "KZT",
+      "gender": "мужской",
+      "colors": [
+        "тёмно-синий"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "хлопок пике",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "лето"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_polo_navy"
+    },
+    {
+      "id": "polo_knit",
+      "name": "Поло Трикотажное",
+      "description": "Поло Трикотажное: вискоза, цвет — кремовый.",
+      "category": "tops",
+      "price": 11490,
+      "currency": "KZT",
+      "gender": "унисекс",
+      "colors": [
+        "кремовый"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "вискоза",
+      "styles": [
+        "деловой"
+      ],
+      "seasons": [
+        "лето"
+      ],
+      "purpose": [
+        "офис"
+      ],
+      "image": "product_polo_knit"
+    },
+    {
+      "id": "polo_sport",
+      "name": "Поло Спортивное",
+      "description": "Поло Спортивное: полиэстер, цвет — зелёный.",
+      "category": "tops",
+      "price": 6990,
+      "currency": "KZT",
+      "gender": "унисекс",
+      "colors": [
+        "зелёный"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "полиэстер",
+      "styles": [
+        "спортивный"
+      ],
+      "seasons": [
+        "лето"
+      ],
+      "purpose": [
+        "активный отдых"
+      ],
+      "image": "product_polo_sport"
+    },
+    {
+      "id": "shirt_linen",
+      "name": "Рубашка Льняная",
+      "description": "Рубашка Льняная: лён, цвет — песочный.",
+      "category": "shirts",
+      "price": 14990,
+      "currency": "KZT",
+      "gender": "мужской",
+      "colors": [
+        "песочный"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "лён",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "лето"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_shirt_linen"
+    },
+    {
+      "id": "shirt_check",
+      "name": "Рубашка в клетку",
+      "description": "Рубашка в клетку: фланель, цвет — бордовый.",
+      "category": "shirts",
+      "price": 9990,
+      "currency": "KZT",
+      "gender": "унисекс",
+      "colors": [
+        "бордовый"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "фланель",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "весна",
+        "осень"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_shirt_check"
+    },
+    {
+      "id": "shirt_oxford",
+      "name": "Рубашка Оксфорд",
+      "description": "Рубашка Оксфорд: хлопок, цвет — голубой.",
+      "category": "shirts",
+      "price": 11990,
+      "currency": "KZT",
+      "gender": "унисекс",
+      "colors": [
+        "голубой"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "хлопок",
+      "styles": [
+        "деловой"
+      ],
+      "seasons": [
+        "весна",
+        "осень"
+      ],
+      "purpose": [
+        "офис"
+      ],
+      "image": "product_shirt_oxford"
+    },
+    {
+      "id": "shirt_short",
+      "name": "Рубашка с коротким рукавом",
+      "description": "Рубашка с коротким рукавом: вискоза, цвет — ванильный.",
+      "category": "shirts",
+      "price": 6990,
+      "currency": "KZT",
+      "gender": "мужской",
+      "colors": [
+        "ванильный"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "вискоза",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "лето"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_shirt_short"
+    },
+    {
+      "id": "shirt_denim",
+      "name": "Рубашка Джинсовая",
+      "description": "Рубашка Джинсовая: деним, цвет — синий.",
+      "category": "shirts",
+      "price": 13990,
+      "currency": "KZT",
+      "gender": "унисекс",
+      "colors": [
+        "синий"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "деним",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "весна",
+        "осень"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_shirt_denim"
+    },
+    {
+      "id": "hood_zip",
+      "name": "Худи на молнии",
+      "description": "Худи на молнии: футер, цвет — графитовый.",
+      "category": "sweatshirts",
+      "price": 13990,
+      "currency": "KZT",
+      "gender": "унисекс",
+      "colors": [
+        "графитовый"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "футер",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "весна",
+        "осень"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_hood_zip"
+    },
+    {
+      "id": "hood_fleece",
+      "name": "Худи с начёсом",
+      "description": "Худи с начёсом: футер с начёсом, цвет — оливковый.",
+      "category": "sweatshirts",
+      "price": 16990,
+      "currency": "KZT",
+      "gender": "мужской",
+      "colors": [
+        "оливковый"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "футер с начёсом",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "весна",
+        "осень"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_hood_fleece"
+    },
+    {
+      "id": "sweat_basic",
+      "name": "Свитшот Базовый",
+      "description": "Свитшот Базовый: футер, цвет — серый.",
+      "category": "sweatshirts",
+      "price": 7990,
+      "currency": "KZT",
+      "gender": "унисекс",
+      "colors": [
+        "серый"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "футер",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "весна",
+        "осень"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_sweat_basic"
+    },
+    {
+      "id": "sweat_college",
+      "name": "Свитшот Колледж",
+      "description": "Свитшот Колледж: хлопок, цвет — бордовый.",
+      "category": "sweatshirts",
+      "price": 10490,
+      "currency": "KZT",
+      "gender": "унисекс",
+      "colors": [
+        "бордовый"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "хлопок",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "весна",
+        "осень"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_sweat_college"
+    },
+    {
+      "id": "sweat_half",
+      "name": "Свитшот с полумолнией",
+      "description": "Свитшот с полумолнией: флис, цвет — синий.",
+      "category": "sweatshirts",
+      "price": 14990,
+      "currency": "KZT",
+      "gender": "мужской",
+      "colors": [
+        "синий"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "флис",
+      "styles": [
+        "спортивный"
+      ],
+      "seasons": [
+        "весна",
+        "осень"
+      ],
+      "purpose": [
+        "активный отдых"
+      ],
+      "image": "product_sweat_half"
+    },
+    {
+      "id": "pants_chino",
+      "name": "Брюки Чинос",
+      "description": "Брюки Чинос: твил, цвет — бежевый.",
+      "category": "bottoms",
+      "price": 8990,
+      "currency": "KZT",
+      "gender": "унисекс",
+      "colors": [
+        "бежевый"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "твил",
+      "styles": [
+        "деловой"
+      ],
+      "seasons": [
+        "весна",
+        "осень"
+      ],
+      "purpose": [
+        "офис"
+      ],
+      "image": "product_pants_chino"
+    },
+    {
+      "id": "pants_cargo",
+      "name": "Брюки Карго",
+      "description": "Брюки Карго: рипстоп, цвет — хаки.",
+      "category": "bottoms",
+      "price": 13990,
+      "currency": "KZT",
+      "gender": "унисекс",
+      "colors": [
+        "хаки"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "рипстоп",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "весна",
+        "осень"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_pants_cargo"
+    },
+    {
+      "id": "pants_jog",
+      "name": "Джоггеры",
+      "description": "Джоггеры: футер, цвет — графитовый.",
+      "category": "bottoms",
+      "price": 6990,
+      "currency": "KZT",
+      "gender": "мужской",
+      "colors": [
+        "графитовый"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "футер",
+      "styles": [
+        "спортивный"
+      ],
+      "seasons": [
+        "весна",
+        "осень"
+      ],
+      "purpose": [
+        "активный отдых"
+      ],
+      "image": "product_pants_jog"
+    },
+    {
+      "id": "jeans_blue",
+      "name": "Джинсы Прямые",
+      "description": "Джинсы Прямые: деним, цвет — синий.",
+      "category": "bottoms",
+      "price": 11990,
+      "currency": "KZT",
+      "gender": "унисекс",
+      "colors": [
+        "синий"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "material": "деним",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "весна",
+        "осень"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_jeans_blue"
+    },
+    {
+      "id": "jeans_dark",
+      "name": "Джинсы Зауженные",
+      "description": "Джинсы Зауженные: стрейч-деним, цвет — чёрный.",
+      "category": "bottoms",
+      "price": 14990,
+      "currency": "KZT",
+      "gender": "унисекс",
+      "colors": [
+        "чёрный"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "material": "стрейч-деним",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "весна",
+        "осень"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_jeans_dark"
+    },
+    {
+      "id": "pants_linen",
+      "name": "Брюки Летние",
+      "description": "Брюки Летние: лён, цвет — песочный.",
+      "category": "bottoms",
+      "price": 12990,
+      "currency": "KZT",
+      "gender": "мужской",
+      "colors": [
+        "песочный"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "лён",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "лето"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_pants_linen"
+    },
+    {
+      "id": "pants_wool",
+      "name": "Брюки со стрелками",
+      "description": "Брюки со стрелками: полушерсть, цвет — серый.",
+      "category": "bottoms",
+      "price": 21990,
+      "currency": "KZT",
+      "gender": "унисекс",
+      "colors": [
+        "серый"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "полушерсть",
+      "styles": [
+        "деловой"
+      ],
+      "seasons": [
+        "весна",
+        "осень"
+      ],
+      "purpose": [
+        "офис"
+      ],
+      "image": "product_pants_wool"
+    },
+    {
+      "id": "coat_wool",
+      "name": "Пальто Прямое",
+      "description": "Пальто Прямое: полушерсть, цвет — графитовый.",
+      "category": "outerwear",
+      "price": 44990,
+      "currency": "KZT",
+      "gender": "унисекс",
+      "colors": [
+        "графитовый"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "полушерсть",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "весна",
+        "осень"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_coat_wool"
+    },
+    {
+      "id": "jacket_wind",
+      "name": "Ветровка Лёгкая",
+      "description": "Ветровка Лёгкая: нейлон, цвет — голубой.",
+      "category": "outerwear",
+      "price": 10990,
+      "currency": "KZT",
+      "gender": "мужской",
+      "colors": [
+        "голубой"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "нейлон",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "весна",
+        "осень"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_jacket_wind"
+    },
+    {
+      "id": "jacket_denim",
+      "name": "Куртка Джинсовая",
+      "description": "Куртка Джинсовая: деним, цвет — синий.",
+      "category": "outerwear",
+      "price": 18990,
+      "currency": "KZT",
+      "gender": "унисекс",
+      "colors": [
+        "синий"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "деним",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "весна",
+        "осень"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_jacket_denim"
+    },
+    {
+      "id": "jacket_bomber",
+      "name": "Бомбер",
+      "description": "Бомбер: нейлон, цвет — оливковый.",
+      "category": "outerwear",
+      "price": 22490,
+      "currency": "KZT",
+      "gender": "унисекс",
+      "colors": [
+        "оливковый"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "нейлон",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "весна",
+        "осень"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_jacket_bomber"
+    },
+    {
+      "id": "jacket_puff",
+      "name": "Куртка Стёганая",
+      "description": "Куртка Стёганая: полиэстер, цвет — чёрный.",
+      "category": "outerwear",
+      "price": 34990,
+      "currency": "KZT",
+      "gender": "мужской",
+      "colors": [
+        "чёрный"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "полиэстер",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "зима"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_jacket_puff"
+    },
+    {
+      "id": "jacket_parka",
+      "name": "Парка с капюшоном",
+      "description": "Парка с капюшоном: смесовая ткань, цвет — хаки.",
+      "category": "outerwear",
+      "price": 39990,
+      "currency": "KZT",
+      "gender": "унисекс",
+      "colors": [
+        "хаки"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "смесовая ткань",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "зима"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_jacket_parka"
+    },
+    {
+      "id": "shoe_canvas",
+      "name": "Кеды Холщовые",
+      "description": "Кеды Холщовые: канвас, цвет — молочный.",
+      "category": "shoes",
+      "price": 7990,
+      "currency": "KZT",
+      "gender": "унисекс",
+      "colors": [
+        "молочный"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "material": "канвас",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "весна",
+        "осень"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_shoe_canvas"
+    },
+    {
+      "id": "shoe_court",
+      "name": "Кеды Низкие",
+      "description": "Кеды Низкие: экокожа, цвет — белый.",
+      "category": "shoes",
+      "price": 11990,
+      "currency": "KZT",
+      "gender": "мужской",
+      "colors": [
+        "белый"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "material": "экокожа",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "весна",
+        "осень"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_shoe_court"
+    },
+    {
+      "id": "shoe_run",
+      "name": "Кроссовки Сетчатые",
+      "description": "Кроссовки Сетчатые: текстильная сетка, цвет — серый.",
+      "category": "shoes",
+      "price": 14990,
+      "currency": "KZT",
+      "gender": "унисекс",
+      "colors": [
+        "серый"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "material": "текстильная сетка",
+      "styles": [
+        "спортивный"
+      ],
+      "seasons": [
+        "весна",
+        "осень"
+      ],
+      "purpose": [
+        "активный отдых"
+      ],
+      "image": "product_shoe_run"
+    },
+    {
+      "id": "shoe_loaf",
+      "name": "Лоферы",
+      "description": "Лоферы: экозамша, цвет — коричневый.",
+      "category": "shoes",
+      "price": 19990,
+      "currency": "KZT",
+      "gender": "унисекс",
+      "colors": [
+        "коричневый"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "material": "экозамша",
+      "styles": [
+        "деловой"
+      ],
+      "seasons": [
+        "весна",
+        "осень"
+      ],
+      "purpose": [
+        "офис"
+      ],
+      "image": "product_shoe_loaf"
+    },
+    {
+      "id": "shoe_derby",
+      "name": "Дерби",
+      "description": "Дерби: экокожа, цвет — чёрный.",
+      "category": "shoes",
+      "price": 23990,
+      "currency": "KZT",
+      "gender": "мужской",
+      "colors": [
+        "чёрный"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "material": "экокожа",
+      "styles": [
+        "деловой"
+      ],
+      "seasons": [
+        "весна",
+        "осень"
+      ],
+      "purpose": [
+        "офис"
+      ],
+      "image": "product_shoe_derby"
+    },
+    {
+      "id": "shoe_boot",
+      "name": "Ботинки Шнурованные",
+      "description": "Ботинки Шнурованные: нубук, цвет — рыжий.",
+      "category": "shoes",
+      "price": 27990,
+      "currency": "KZT",
+      "gender": "унисекс",
+      "colors": [
+        "рыжий"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "material": "нубук",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "зима"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_shoe_boot"
+    },
+    {
+      "id": "shoe_sandal",
+      "name": "Сандалии с ремешками",
+      "description": "Сандалии с ремешками: текстиль, цвет — чёрный.",
+      "category": "shoes",
+      "price": 9990,
+      "currency": "KZT",
+      "gender": "унисекс",
+      "colors": [
+        "чёрный"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "material": "текстиль",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "лето"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_shoe_sandal"
+    },
+    {
+      "id": "acc_cap",
+      "name": "Кепка Шестиклинка",
+      "description": "Кепка Шестиклинка: хлопок, цвет — тёмно-синий.",
+      "category": "accessories",
+      "price": 3990,
+      "currency": "KZT",
+      "gender": "мужской",
+      "colors": [
+        "тёмно-синий"
+      ],
+      "sizeMode": "none",
+      "sizes": [],
+      "material": "хлопок",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "весна",
+        "осень"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_acc_cap"
+    },
+    {
+      "id": "acc_hat",
+      "name": "Шапка в рубчик",
+      "description": "Шапка в рубчик: шерстяная смесь, цвет — серый.",
+      "category": "accessories",
+      "price": 3490,
+      "currency": "KZT",
+      "gender": "унисекс",
+      "colors": [
+        "серый"
+      ],
+      "sizeMode": "none",
+      "sizes": [],
+      "material": "шерстяная смесь",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "зима"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_acc_hat"
+    },
+    {
+      "id": "acc_scarf",
+      "name": "Шарф Длинный",
+      "description": "Шарф Длинный: полушерсть, цвет — бордовый.",
+      "category": "accessories",
+      "price": 5990,
+      "currency": "KZT",
+      "gender": "унисекс",
+      "colors": [
+        "бордовый"
+      ],
+      "sizeMode": "none",
+      "sizes": [],
+      "material": "полушерсть",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "зима"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_acc_scarf"
+    },
+    {
+      "id": "acc_belt",
+      "name": "Ремень Плетёный",
+      "description": "Ремень Плетёный: текстиль, цвет — коричневый.",
+      "category": "accessories",
+      "price": 4490,
+      "currency": "KZT",
+      "gender": "мужской",
+      "colors": [
+        "коричневый"
+      ],
+      "sizeMode": "select",
+      "sizes": [
+        "90",
+        "100",
+        "110"
+      ],
+      "material": "текстиль",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "весна",
+        "осень"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_acc_belt"
+    },
+    {
+      "id": "acc_tote",
+      "name": "Сумка Шопер",
+      "description": "Сумка Шопер: канвас, цвет — натуральный.",
+      "category": "accessories",
+      "price": 2990,
+      "currency": "KZT",
+      "gender": "унисекс",
+      "colors": [
+        "натуральный"
+      ],
+      "sizeMode": "none",
+      "sizes": [],
+      "material": "канвас",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "весна",
+        "осень"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_acc_tote"
+    },
+    {
+      "id": "acc_pack",
+      "name": "Рюкзак Городской",
+      "description": "Рюкзак Городской: полиэстер, цвет — чёрный.",
+      "category": "accessories",
+      "price": 9990,
+      "currency": "KZT",
+      "gender": "унисекс",
+      "colors": [
+        "чёрный"
+      ],
+      "sizeMode": "none",
+      "sizes": [],
+      "material": "полиэстер",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "весна",
+        "осень"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_acc_pack"
+    },
+    {
+      "id": "acc_cross",
+      "name": "Сумка через плечо",
+      "description": "Сумка через плечо: нейлон, цвет — оливковый.",
+      "category": "accessories",
+      "price": 7990,
+      "currency": "KZT",
+      "gender": "мужской",
+      "colors": [
+        "оливковый"
+      ],
+      "sizeMode": "none",
+      "sizes": [],
+      "material": "нейлон",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "весна",
+        "осень"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_acc_cross"
+    },
+    {
+      "id": "acc_bucket",
+      "name": "Панама",
+      "description": "Панама: твил, цвет — песочный.",
+      "category": "accessories",
+      "price": 4990,
+      "currency": "KZT",
+      "gender": "унисекс",
+      "colors": [
+        "песочный"
+      ],
+      "sizeMode": "none",
+      "sizes": [],
+      "material": "твил",
+      "styles": [
+        "повседневный"
+      ],
+      "seasons": [
+        "лето"
+      ],
+      "purpose": [
+        "прогулка"
+      ],
+      "image": "product_acc_bucket"
+    }
+  ]
+}

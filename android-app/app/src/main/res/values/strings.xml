@@ -1,0 +1,13 @@
+<resources>
+    <string name="continue_demo">Продолжить в деморежиме</string>
+    <string name="app_name">FitRoom AI</string>
+    <string name="login_subtitle">Войдите, чтобы примерять одежду и подбирать образы</string>
+    <string name="email">Электронная почта</string>
+    <string name="password">Пароль</string>
+    <string name="sign_in">Войти</string>
+    <string name="register">Зарегистрироваться</string>
+    <string name="invalid_email">Введите корректный адрес почты</string>
+    <string name="empty_password">Введите пароль</string>
+    <string name="login_pending">Вход пока недоступен</string>
+    <string name="registration_pending">Регистрация пока недоступна</string>
+</resources>

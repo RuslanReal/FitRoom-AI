@@ -1,0 +1,2152 @@
+{
+  "classes": [
+    "ALTERNATIVE",
+    "COMPLETE_OUTFIT",
+    "CREATE_OUTFIT",
+    "EXPLAIN",
+    "FIND_PRODUCT",
+    "GREETING",
+    "MAKE_CHEAPER",
+    "OUT_OF_SCOPE",
+    "PHOTO_ANALYSIS",
+    "PRODUCT_INFO",
+    "REMOVE_BUDGET",
+    "REPLACE_ITEM",
+    "STYLE_ADVICE",
+    "UPDATE_BUDGET",
+    "UPDATE_PREFERENCES"
+  ],
+  "test": {
+    "n": 240,
+    "accuracy": 0.5416666666666666,
+    "report": {
+      "ALTERNATIVE": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1-score": 0.8571428571428571,
+        "support": 16.0
+      },
+      "COMPLETE_OUTFIT": {
+        "precision": 0.5333333333333333,
+        "recall": 0.5,
+        "f1-score": 0.5161290322580645,
+        "support": 16.0
+      },
+      "CREATE_OUTFIT": {
+        "precision": 1.0,
+        "recall": 0.1875,
+        "f1-score": 0.3157894736842105,
+        "support": 16.0
+      },
+      "EXPLAIN": {
+        "precision": 0.5714285714285714,
+        "recall": 0.75,
+        "f1-score": 0.6486486486486487,
+        "support": 16.0
+      },
+      "FIND_PRODUCT": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 16.0
+      },
+      "GREETING": {
+        "precision": 1.0,
+        "recall": 0.9375,
+        "f1-score": 0.967741935483871,
+        "support": 16.0
+      },
+      "MAKE_CHEAPER": {
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1-score": 0.5,
+        "support": 16.0
+      },
+      "OUT_OF_SCOPE": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 16.0
+      },
+      "PHOTO_ANALYSIS": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 16.0
+      },
+      "PRODUCT_INFO": {
+        "precision": 0.35294117647058826,
+        "recall": 0.75,
+        "f1-score": 0.48,
+        "support": 16.0
+      },
+      "REMOVE_BUDGET": {
+        "precision": 0.6363636363636364,
+        "recall": 0.4375,
+        "f1-score": 0.5185185185185185,
+        "support": 16.0
+      },
+      "REPLACE_ITEM": {
+        "precision": 0.6666666666666666,
+        "recall": 0.25,
+        "f1-score": 0.36363636363636365,
+        "support": 16.0
+      },
+      "STYLE_ADVICE": {
+        "precision": 0.47058823529411764,
+        "recall": 0.5,
+        "f1-score": 0.48484848484848486,
+        "support": 16.0
+      },
+      "UPDATE_BUDGET": {
+        "precision": 0.5,
+        "recall": 0.75,
+        "f1-score": 0.6,
+        "support": 16.0
+      },
+      "UPDATE_PREFERENCES": {
+        "precision": 0.5416666666666666,
+        "recall": 0.8125,
+        "f1-score": 0.65,
+        "support": 16.0
+      },
+      "accuracy": 0.5416666666666666,
+      "macro avg": {
+        "precision": 0.5848658857482386,
+        "recall": 0.5416666666666666,
+        "f1-score": 0.5268303542814012,
+        "support": 240.0
+      },
+      "weighted avg": {
+        "precision": 0.5848658857482386,
+        "recall": 0.5416666666666666,
+        "f1-score": 0.5268303542814012,
+        "support": 240.0
+      }
+    },
+    "selection": {
+      "accepted": 59,
+      "coverage": 0.24583333333333332,
+      "accuracy": 0.8983050847457628
+    },
+    "matrix": [
+      [
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        8,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        3,
+        5,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        12,
+        0,
+        0,
+        0,
+        1,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        14,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        1,
+        0,
+        0,
+        4,
+        0,
+        2,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        3,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        12,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        5,
+        1
+      ],
+      [
+        0,
+        7,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        12,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        13
+      ]
+    ],
+    "errors": [
+      {
+        "text": "Хочу образ на лето тысяч за тридцать",
+        "actual": "CREATE_OUTFIT",
+        "predicted": "UPDATE_BUDGET",
+        "confidence": 0.4511238352032132,
+        "fallback": false
+      },
+      {
+        "text": "Хочу образ на лето тысяч за ртидцать",
+        "actual": "CREATE_OUTFIT",
+        "predicted": "UPDATE_BUDGET",
+        "confidence": 0.35640058333916014,
+        "fallback": true
+      },
+      {
+        "text": "Пишу на ходу: хочу образ на лето тысяч за тридцать",
+        "actual": "CREATE_OUTFIT",
+        "predicted": "UPDATE_BUDGET",
+        "confidence": 0.4183399451942759,
+        "fallback": true
+      },
+      {
+        "text": "Хочу образ на лето тысяч за тридцать; надеюсь, понятно",
+        "actual": "CREATE_OUTFIT",
+        "predicted": "UPDATE_BUDGET",
+        "confidence": 0.3697575579022455,
+        "fallback": true
+      },
+      {
+        "text": "Одень меня к лету за 30к — это всё",
+        "actual": "CREATE_OUTFIT",
+        "predicted": "UPDATE_BUDGET",
+        "confidence": 0.14799993651717835,
+        "fallback": true
+      },
+      {
+        "text": "Составь капсулу для поездки",
+        "actual": "CREATE_OUTFIT",
+        "predicted": "STYLE_ADVICE",
+        "confidence": 0.20286897218107264,
+        "fallback": true
+      },
+      {
+        "text": "Составь капуслу для поездки",
+        "actual": "CREATE_OUTFIT",
+        "predicted": "PRODUCT_INFO",
+        "confidence": 0.18414644916162232,
+        "fallback": true
+      },
+      {
+        "text": "От меня такое: составь капсулу для поездки",
+        "actual": "CREATE_OUTFIT",
+        "predicted": "STYLE_ADVICE",
+        "confidence": 0.1854339328968148,
+        "fallback": true
+      },
+      {
+        "text": "Составь капсулу для поездки пожалуйста",
+        "actual": "CREATE_OUTFIT",
+        "predicted": "STYLE_ADVICE",
+        "confidence": 0.18728464818283633,
+        "fallback": true
+      },
+      {
+        "text": "Набор в отпуск составишь",
+        "actual": "CREATE_OUTFIT",
+        "predicted": "PRODUCT_INFO",
+        "confidence": 0.14812579115854066,
+        "fallback": true
+      },
+      {
+        "text": "Наобр в отпуск составишь",
+        "actual": "CREATE_OUTFIT",
+        "predicted": "PRODUCT_INFO",
+        "confidence": 0.20443435228152515,
+        "fallback": true
+      },
+      {
+        "text": "Ну вот, набор в отпуск составишь",
+        "actual": "CREATE_OUTFIT",
+        "predicted": "PRODUCT_INFO",
+        "confidence": 0.13457881763813417,
+        "fallback": true
+      },
+      {
+        "text": "Набор в отпуск составишь — это всё",
+        "actual": "CREATE_OUTFIT",
+        "predicted": "PRODUCT_INFO",
+        "confidence": 0.14878478176638132,
+        "fallback": true
+      },
+      {
+        "text": "Есть ли в продаже высокие ботинки",
+        "actual": "FIND_PRODUCT",
+        "predicted": "PRODUCT_INFO",
+        "confidence": 0.17595102587344463,
+        "fallback": true
+      },
+      {
+        "text": "Есть ли в продаже ывсокие ботинки",
+        "actual": "FIND_PRODUCT",
+        "predicted": "PRODUCT_INFO",
+        "confidence": 0.17614800578170356,
+        "fallback": true
+      },
+      {
+        "text": "Пишу на ходу: есть ли в продаже высокие ботинки",
+        "actual": "FIND_PRODUCT",
+        "predicted": "PRODUCT_INFO",
+        "confidence": 0.13455290422285116,
+        "fallback": true
+      },
+      {
+        "text": "Есть ли в продаже высокие ботинки; надеюсь, понятно",
+        "actual": "FIND_PRODUCT",
+        "predicted": "PRODUCT_INFO",
+        "confidence": 0.17010790137582013,
+        "fallback": true
+      },
+      {
+        "text": "Покажи какие ботинки есть",
+        "actual": "FIND_PRODUCT",
+        "predicted": "PRODUCT_INFO",
+        "confidence": 0.33030596037110227,
+        "fallback": true
+      },
+      {
+        "text": "Покажи какие ботикни есть",
+        "actual": "FIND_PRODUCT",
+        "predicted": "PRODUCT_INFO",
+        "confidence": 0.30958514981766444,
+        "fallback": true
+      },
+      {
+        "text": "Слушай, покажи какие ботинки есть",
+        "actual": "FIND_PRODUCT",
+        "predicted": "PRODUCT_INFO",
+        "confidence": 0.28811241136163734,
+        "fallback": true
+      },
+      {
+        "text": "Покажи какие ботинки есть пожалуйста",
+        "actual": "FIND_PRODUCT",
+        "predicted": "PRODUCT_INFO",
+        "confidence": 0.31635920396883477,
+        "fallback": true
+      },
+      {
+        "text": "Хочу каталог свитеров",
+        "actual": "FIND_PRODUCT",
+        "predicted": "PRODUCT_INFO",
+        "confidence": 0.25739812442043664,
+        "fallback": true
+      },
+      {
+        "text": "Хочу ктаалог свитеров",
+        "actual": "FIND_PRODUCT",
+        "predicted": "REPLACE_ITEM",
+        "confidence": 0.23622794567473437,
+        "fallback": true
+      },
+      {
+        "text": "В общем, хочу каталог свитеров",
+        "actual": "FIND_PRODUCT",
+        "predicted": "PRODUCT_INFO",
+        "confidence": 0.23230357084800737,
+        "fallback": true
+      },
+      {
+        "text": "Хочу каталог свитеров — это всё",
+        "actual": "FIND_PRODUCT",
+        "predicted": "PRODUCT_INFO",
+        "confidence": 0.24789448830528696,
+        "fallback": true
+      },
+      {
+        "text": "Найди модели свитеров на осень",
+        "actual": "FIND_PRODUCT",
+        "predicted": "PRODUCT_INFO",
+        "confidence": 0.16987037062506588,
+        "fallback": true
+      },
+      {
+        "text": "Найди модели свитеорв на осень",
+        "actual": "FIND_PRODUCT",
+        "predicted": "OUT_OF_SCOPE",
+        "confidence": 0.17104796820550067,
+        "fallback": true
+      },
+      {
+        "text": "От меня такое: найди модели свитеров на осень",
+        "actual": "FIND_PRODUCT",
+        "predicted": "PRODUCT_INFO",
+        "confidence": 0.17077923797126657,
+        "fallback": true
+      },
+      {
+        "text": "Найди модели свитеров на осень пожалуйста",
+        "actual": "FIND_PRODUCT",
+        "predicted": "PRODUCT_INFO",
+        "confidence": 0.18287055770814997,
+        "fallback": true
+      },
+      {
+        "text": "Обнови только нижнюю часть",
+        "actual": "REPLACE_ITEM",
+        "predicted": "FIND_PRODUCT",
+        "confidence": 0.14484938151681465,
+        "fallback": true
+      },
+      {
+        "text": "Обнови только инжнюю часть",
+        "actual": "REPLACE_ITEM",
+        "predicted": "FIND_PRODUCT",
+        "confidence": 0.1380768482066747,
+        "fallback": true
+      },
+      {
+        "text": "Слушай, обнови только нижнюю часть",
+        "actual": "REPLACE_ITEM",
+        "predicted": "FIND_PRODUCT",
+        "confidence": 0.16050393338982555,
+        "fallback": true
+      },
+      {
+        "text": "Обнови только нижнюю часть пожалуйста",
+        "actual": "REPLACE_ITEM",
+        "predicted": "FIND_PRODUCT",
+        "confidence": 0.15309019802095955,
+        "fallback": true
+      },
+      {
+        "text": "Низ замнеить остальное зафиксируй",
+        "actual": "REPLACE_ITEM",
+        "predicted": "UPDATE_BUDGET",
+        "confidence": 0.3206239537788991,
+        "fallback": true
+      },
+      {
+        "text": "Сохрани остальное а головной убор смени",
+        "actual": "REPLACE_ITEM",
+        "predicted": "COMPLETE_OUTFIT",
+        "confidence": 0.21806683681040892,
+        "fallback": true
+      },
+      {
+        "text": "Сохрани сотальное а головной убор смени",
+        "actual": "REPLACE_ITEM",
+        "predicted": "COMPLETE_OUTFIT",
+        "confidence": 0.19414547107773905,
+        "fallback": true
+      },
+      {
+        "text": "Если коротко: сохрани остальное а головной убор смени",
+        "actual": "REPLACE_ITEM",
+        "predicted": "COMPLETE_OUTFIT",
+        "confidence": 0.2393661460359933,
+        "fallback": true
+      },
+      {
+        "text": "Сохрани остальное а головной убор смени если можно",
+        "actual": "REPLACE_ITEM",
+        "predicted": "COMPLETE_OUTFIT",
+        "confidence": 0.1990569729401655,
+        "fallback": true
+      },
+      {
+        "text": "Поменяй в выбранном комплекте кепку",
+        "actual": "REPLACE_ITEM",
+        "predicted": "COMPLETE_OUTFIT",
+        "confidence": 0.2793392174354188,
+        "fallback": true
+      },
+      {
+        "text": "Пишу на ходу: поменяй в выбранном комплекте кепку",
+        "actual": "REPLACE_ITEM",
+        "predicted": "COMPLETE_OUTFIT",
+        "confidence": 0.2551744800530624,
+        "fallback": true
+      },
+      {
+        "text": "Поменяй в выбранном комплекте кепку если можно",
+        "actual": "REPLACE_ITEM",
+        "predicted": "COMPLETE_OUTFIT",
+        "confidence": 0.2579813701196832,
+        "fallback": true
+      },
+      {
+        "text": "Хочу вторую версию комплекта",
+        "actual": "ALTERNATIVE",
+        "predicted": "MAKE_CHEAPER",
+        "confidence": 0.2916513520950589,
+        "fallback": true
+      },
+      {
+        "text": "Хочу творую версию комплекта",
+        "actual": "ALTERNATIVE",
+        "predicted": "MAKE_CHEAPER",
+        "confidence": 0.29776771067053603,
+        "fallback": true
+      },
+      {
+        "text": "В общем, хочу вторую версию комплекта",
+        "actual": "ALTERNATIVE",
+        "predicted": "MAKE_CHEAPER",
+        "confidence": 0.29872031690481804,
+        "fallback": true
+      },
+      {
+        "text": "Хочу вторую версию комплекта; надеюсь, понятно",
+        "actual": "ALTERNATIVE",
+        "predicted": "MAKE_CHEAPER",
+        "confidence": 0.2540215882680651,
+        "fallback": true
+      },
+      {
+        "text": "Сократи итог чека",
+        "actual": "MAKE_CHEAPER",
+        "predicted": "STYLE_ADVICE",
+        "confidence": 0.09629169452163293,
+        "fallback": true
+      },
+      {
+        "text": "Сократи итог чеак",
+        "actual": "MAKE_CHEAPER",
+        "predicted": "STYLE_ADVICE",
+        "confidence": 0.1353881320652769,
+        "fallback": true
+      },
+      {
+        "text": "В общем, сократи итог чека",
+        "actual": "MAKE_CHEAPER",
+        "predicted": "OUT_OF_SCOPE",
+        "confidence": 0.09642920797858932,
+        "fallback": true
+      },
+      {
+        "text": "Сократи итог чека — это всё",
+        "actual": "MAKE_CHEAPER",
+        "predicted": "UPDATE_BUDGET",
+        "confidence": 0.12346239987270784,
+        "fallback": true
+      },
+      {
+        "text": "Итоговую сумму можно поменьше",
+        "actual": "MAKE_CHEAPER",
+        "predicted": "REMOVE_BUDGET",
+        "confidence": 0.26547242858221204,
+        "fallback": true
+      },
+      {
+        "text": "Итоговую сумму можно помнеьше",
+        "actual": "MAKE_CHEAPER",
+        "predicted": "REMOVE_BUDGET",
+        "confidence": 0.38420545454902616,
+        "fallback": true
+      },
+      {
+        "text": "Пишу на ходу: итоговую сумму можно поменьше",
+        "actual": "MAKE_CHEAPER",
+        "predicted": "REMOVE_BUDGET",
+        "confidence": 0.21432736119168025,
+        "fallback": true
+      },
+      {
+        "text": "Итоговую сумму можно поменьше — вот мой запрос",
+        "actual": "MAKE_CHEAPER",
+        "predicted": "REMOVE_BUDGET",
+        "confidence": 0.23006178839007416,
+        "fallback": true
+      },
+      {
+        "text": "Измени мой предел на 45к",
+        "actual": "UPDATE_BUDGET",
+        "predicted": "UPDATE_PREFERENCES",
+        "confidence": 0.17755683499096483,
+        "fallback": true
+      },
+      {
+        "text": "Измени мой пердел на 45к",
+        "actual": "UPDATE_BUDGET",
+        "predicted": "REPLACE_ITEM",
+        "confidence": 0.15699119948195717,
+        "fallback": true
+      },
+      {
+        "text": "Если коротко: измени мой предел на 45к",
+        "actual": "UPDATE_BUDGET",
+        "predicted": "UPDATE_PREFERENCES",
+        "confidence": 0.197833299525657,
+        "fallback": true
+      },
+      {
+        "text": "Измени мой предел на 45к — вот мой запрос",
+        "actual": "UPDATE_BUDGET",
+        "predicted": "UPDATE_PREFERENCES",
+        "confidence": 0.17422938797564563,
+        "fallback": true
+      },
+      {
+        "text": "Можно за любые деньги",
+        "actual": "REMOVE_BUDGET",
+        "predicted": "MAKE_CHEAPER",
+        "confidence": 0.3027585768642225,
+        "fallback": true
+      },
+      {
+        "text": "Можно за любые деьнги",
+        "actual": "REMOVE_BUDGET",
+        "predicted": "UPDATE_PREFERENCES",
+        "confidence": 0.19969903969143005,
+        "fallback": true
+      },
+      {
+        "text": "Слушай, можно за любые деньги",
+        "actual": "REMOVE_BUDGET",
+        "predicted": "MAKE_CHEAPER",
+        "confidence": 0.2664146478791998,
+        "fallback": true
+      },
+      {
+        "text": "Можно за любые деньги — это всё",
+        "actual": "REMOVE_BUDGET",
+        "predicted": "MAKE_CHEAPER",
+        "confidence": 0.301256741562889,
+        "fallback": true
+      },
+      {
+        "text": "Пишу на ходу: теперь любая цена подходит",
+        "actual": "REMOVE_BUDGET",
+        "predicted": "UPDATE_BUDGET",
+        "confidence": 0.12333874481097062,
+        "fallback": true
+      },
+      {
+        "text": "Лимита по деньгам больше нет",
+        "actual": "REMOVE_BUDGET",
+        "predicted": "UPDATE_BUDGET",
+        "confidence": 0.4494357173385238,
+        "fallback": true
+      },
+      {
+        "text": "Лмиита по деньгам больше нет",
+        "actual": "REMOVE_BUDGET",
+        "predicted": "UPDATE_BUDGET",
+        "confidence": 0.23019289074284327,
+        "fallback": true
+      },
+      {
+        "text": "Ну вот, лимита по деньгам больше нет",
+        "actual": "REMOVE_BUDGET",
+        "predicted": "UPDATE_BUDGET",
+        "confidence": 0.44405005005995457,
+        "fallback": true
+      },
+      {
+        "text": "Лимита по деньгам больше нет — это всё",
+        "actual": "REMOVE_BUDGET",
+        "predicted": "UPDATE_BUDGET",
+        "confidence": 0.5238703223776059,
+        "fallback": false
+      },
+      {
+        "text": "Запиши что толстовки не юлблю",
+        "actual": "UPDATE_PREFERENCES",
+        "predicted": "FIND_PRODUCT",
+        "confidence": 0.3847459872844338,
+        "fallback": true
+      },
+      {
+        "text": "Пишу на ходу: запиши что толстовки не люблю",
+        "actual": "UPDATE_PREFERENCES",
+        "predicted": "FIND_PRODUCT",
+        "confidence": 0.3095996309020173,
+        "fallback": true
+      },
+      {
+        "text": "Запиши что толстовки не люблю; надеюсь, понятно",
+        "actual": "UPDATE_PREFERENCES",
+        "predicted": "FIND_PRODUCT",
+        "confidence": 0.27622892491939105,
+        "fallback": true
+      },
+      {
+        "text": "Расскажи логику своего подбора",
+        "actual": "EXPLAIN",
+        "predicted": "PRODUCT_INFO",
+        "confidence": 0.20311817281517833,
+        "fallback": true
+      },
+      {
+        "text": "Расскажи логику своего подобра",
+        "actual": "EXPLAIN",
+        "predicted": "PRODUCT_INFO",
+        "confidence": 0.22126230452574755,
+        "fallback": true
+      },
+      {
+        "text": "В общем, расскажи логику своего подбора",
+        "actual": "EXPLAIN",
+        "predicted": "PRODUCT_INFO",
+        "confidence": 0.19117398446928055,
+        "fallback": true
+      },
+      {
+        "text": "Расскажи логику своего подбора — вот мой запрос",
+        "actual": "EXPLAIN",
+        "predicted": "OUT_OF_SCOPE",
+        "confidence": 0.15440631881891756,
+        "fallback": true
+      },
+      {
+        "text": "Можешь прочитать описание джинсов",
+        "actual": "PRODUCT_INFO",
+        "predicted": "OUT_OF_SCOPE",
+        "confidence": 0.16267515816984535,
+        "fallback": true
+      },
+      {
+        "text": "Можешь прочитать описанеи джинсов",
+        "actual": "PRODUCT_INFO",
+        "predicted": "UPDATE_PREFERENCES",
+        "confidence": 0.15770904424411508,
+        "fallback": true
+      },
+      {
+        "text": "Если коротко: можешь прочитать описание джинсов",
+        "actual": "PRODUCT_INFO",
+        "predicted": "UPDATE_PREFERENCES",
+        "confidence": 0.17832945545952347,
+        "fallback": true
+      },
+      {
+        "text": "Можешь прочитать описание джинсов если можно",
+        "actual": "PRODUCT_INFO",
+        "predicted": "UPDATE_PREFERENCES",
+        "confidence": 0.17703253156687057,
+        "fallback": true
+      },
+      {
+        "text": "Нужны кеды под имеющуюся куртку",
+        "actual": "COMPLETE_OUTFIT",
+        "predicted": "FIND_PRODUCT",
+        "confidence": 0.23947191653825428,
+        "fallback": true
+      },
+      {
+        "text": "Нужны кеды опд имеющуюся куртку",
+        "actual": "COMPLETE_OUTFIT",
+        "predicted": "FIND_PRODUCT",
+        "confidence": 0.2625198492078987,
+        "fallback": true
+      },
+      {
+        "text": "Пишу на ходу: нужны кеды под имеющуюся куртку",
+        "actual": "COMPLETE_OUTFIT",
+        "predicted": "FIND_PRODUCT",
+        "confidence": 0.2438847436396914,
+        "fallback": true
+      },
+      {
+        "text": "Нужны кеды под имеющуюся куртку; надеюсь, понятно",
+        "actual": "COMPLETE_OUTFIT",
+        "predicted": "FIND_PRODUCT",
+        "confidence": 0.20186558886310182,
+        "fallback": true
+      },
+      {
+        "text": "Включи сумку в текущий комплект",
+        "actual": "COMPLETE_OUTFIT",
+        "predicted": "FIND_PRODUCT",
+        "confidence": 0.3415876956542362,
+        "fallback": true
+      },
+      {
+        "text": "Включи сумку в теукщий комплект",
+        "actual": "COMPLETE_OUTFIT",
+        "predicted": "FIND_PRODUCT",
+        "confidence": 0.3259911813472843,
+        "fallback": true
+      },
+      {
+        "text": "В общем, включи сумку в текущий комплект",
+        "actual": "COMPLETE_OUTFIT",
+        "predicted": "FIND_PRODUCT",
+        "confidence": 0.26467412837035903,
+        "fallback": true
+      },
+      {
+        "text": "Включи сумку в текущий комплект — это всё",
+        "actual": "COMPLETE_OUTFIT",
+        "predicted": "FIND_PRODUCT",
+        "confidence": 0.29814751694267355,
+        "fallback": true
+      },
+      {
+        "text": "Объясни принципы повседневного делового стиля",
+        "actual": "STYLE_ADVICE",
+        "predicted": "EXPLAIN",
+        "confidence": 0.26304362055339076,
+        "fallback": true
+      },
+      {
+        "text": "Объясни принципы повсендевного делового стиля",
+        "actual": "STYLE_ADVICE",
+        "predicted": "EXPLAIN",
+        "confidence": 0.3296234930680657,
+        "fallback": true
+      },
+      {
+        "text": "Ну вот, объясни принципы повседневного делового стиля",
+        "actual": "STYLE_ADVICE",
+        "predicted": "EXPLAIN",
+        "confidence": 0.2611770129407413,
+        "fallback": true
+      },
+      {
+        "text": "Объясни принципы повседневного делового стиля — это всё",
+        "actual": "STYLE_ADVICE",
+        "predicted": "EXPLAIN",
+        "confidence": 0.25401088627595075,
+        "fallback": true
+      },
+      {
+        "text": "Стоит ли смешивать принты",
+        "actual": "STYLE_ADVICE",
+        "predicted": "OUT_OF_SCOPE",
+        "confidence": 0.2620682085298562,
+        "fallback": true
+      },
+      {
+        "text": "Стоит ли семшивать принты",
+        "actual": "STYLE_ADVICE",
+        "predicted": "OUT_OF_SCOPE",
+        "confidence": 0.2943907920647537,
+        "fallback": true
+      },
+      {
+        "text": "От меня такое: стоит ли смешивать принты",
+        "actual": "STYLE_ADVICE",
+        "predicted": "OUT_OF_SCOPE",
+        "confidence": 0.18964272078700267,
+        "fallback": true
+      },
+      {
+        "text": "Стоит ли смешивать принты — вот мой запрос",
+        "actual": "STYLE_ADVICE",
+        "predicted": "OUT_OF_SCOPE",
+        "confidence": 0.20876602045552572,
+        "fallback": true
+      },
+      {
+        "text": "Хай ты тту",
+        "actual": "GREETING",
+        "predicted": "EXPLAIN",
+        "confidence": 0.15811464083928192,
+        "fallback": true
+      },
+      {
+        "text": "Как починить кран",
+        "actual": "OUT_OF_SCOPE",
+        "predicted": "STYLE_ADVICE",
+        "confidence": 0.3398206382645443,
+        "fallback": true
+      },
+      {
+        "text": "Как поичнить кран",
+        "actual": "OUT_OF_SCOPE",
+        "predicted": "STYLE_ADVICE",
+        "confidence": 0.37275581094785026,
+        "fallback": true
+      },
+      {
+        "text": "Пишу на ходу: как починить кран",
+        "actual": "OUT_OF_SCOPE",
+        "predicted": "STYLE_ADVICE",
+        "confidence": 0.2538704013260268,
+        "fallback": true
+      },
+      {
+        "text": "Как починить кран если можно",
+        "actual": "OUT_OF_SCOPE",
+        "predicted": "STYLE_ADVICE",
+        "confidence": 0.2595755270387174,
+        "fallback": true
+      },
+      {
+        "text": "Почему подтекает труба",
+        "actual": "OUT_OF_SCOPE",
+        "predicted": "EXPLAIN",
+        "confidence": 0.8178715512884234,
+        "fallback": false
+      },
+      {
+        "text": "Почему подтекате труба",
+        "actual": "OUT_OF_SCOPE",
+        "predicted": "EXPLAIN",
+        "confidence": 0.839589414694557,
+        "fallback": false
+      },
+      {
+        "text": "Пишу на ходу: почему подтекает труба",
+        "actual": "OUT_OF_SCOPE",
+        "predicted": "EXPLAIN",
+        "confidence": 0.7288610173803387,
+        "fallback": false
+      },
+      {
+        "text": "Почему подтекает труба вот что хотел сказать",
+        "actual": "OUT_OF_SCOPE",
+        "predicted": "EXPLAIN",
+        "confidence": 0.5312497052800349,
+        "fallback": false
+      },
+      {
+        "text": "Переведи письмо на английский",
+        "actual": "OUT_OF_SCOPE",
+        "predicted": "FIND_PRODUCT",
+        "confidence": 0.16768398067710696,
+        "fallback": true
+      },
+      {
+        "text": "Перевеид письмо на английский",
+        "actual": "OUT_OF_SCOPE",
+        "predicted": "MAKE_CHEAPER",
+        "confidence": 0.09914047103973764,
+        "fallback": true
+      },
+      {
+        "text": "Пишу на ходу: переведи письмо на английский",
+        "actual": "OUT_OF_SCOPE",
+        "predicted": "FIND_PRODUCT",
+        "confidence": 0.17517039537339263,
+        "fallback": true
+      },
+      {
+        "text": "Переведи письмо на английский пожалуйста",
+        "actual": "OUT_OF_SCOPE",
+        "predicted": "FIND_PRODUCT",
+        "confidence": 0.1715673452953184,
+        "fallback": true
+      },
+      {
+        "text": "Напиши сочинение про осень",
+        "actual": "OUT_OF_SCOPE",
+        "predicted": "UPDATE_PREFERENCES",
+        "confidence": 0.1754001805591755,
+        "fallback": true
+      },
+      {
+        "text": "Напиши соичнение про осень",
+        "actual": "OUT_OF_SCOPE",
+        "predicted": "UPDATE_PREFERENCES",
+        "confidence": 0.18132820596238786,
+        "fallback": true
+      },
+      {
+        "text": "От меня такое: напиши сочинение про осень",
+        "actual": "OUT_OF_SCOPE",
+        "predicted": "UPDATE_PREFERENCES",
+        "confidence": 0.19974651337572244,
+        "fallback": true
+      },
+      {
+        "text": "Напиши сочинение про осень если можно",
+        "actual": "OUT_OF_SCOPE",
+        "predicted": "UPDATE_PREFERENCES",
+        "confidence": 0.1970849822453174,
+        "fallback": true
+      }
+    ],
+    "slices": {
+      "typo": {
+        "n": 60,
+        "accuracy": 0.5333333333333333
+      },
+      "negation": {
+        "n": 40,
+        "accuracy": 0.825
+      },
+      "out_of_scope": {
+        "n": 16,
+        "accuracy": 0.0
+      }
+    }
+  },
+  "challenge": {
+    "n": 45,
+    "accuracy": 0.6666666666666666,
+    "report": {
+      "ALTERNATIVE": {
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1-score": 0.8571428571428571,
+        "support": 3.0
+      },
+      "COMPLETE_OUTFIT": {
+        "precision": 0.6,
+        "recall": 1.0,
+        "f1-score": 0.75,
+        "support": 3.0
+      },
+      "CREATE_OUTFIT": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6666666666666666,
+        "support": 3.0
+      },
+      "EXPLAIN": {
+        "precision": 1.0,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.5,
+        "support": 3.0
+      },
+      "FIND_PRODUCT": {
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.8,
+        "support": 3.0
+      },
+      "GREETING": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 3.0
+      },
+      "MAKE_CHEAPER": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6666666666666666,
+        "support": 3.0
+      },
+      "OUT_OF_SCOPE": {
+        "precision": 0.3333333333333333,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.3333333333333333,
+        "support": 3.0
+      },
+      "PHOTO_ANALYSIS": {
+        "precision": 0.5,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.5714285714285714,
+        "support": 3.0
+      },
+      "PRODUCT_INFO": {
+        "precision": 0.6,
+        "recall": 1.0,
+        "f1-score": 0.75,
+        "support": 3.0
+      },
+      "REMOVE_BUDGET": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 3.0
+      },
+      "REPLACE_ITEM": {
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.8,
+        "support": 3.0
+      },
+      "STYLE_ADVICE": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6666666666666666,
+        "support": 3.0
+      },
+      "UPDATE_BUDGET": {
+        "precision": 0.5,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.5714285714285714,
+        "support": 3.0
+      },
+      "UPDATE_PREFERENCES": {
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.8,
+        "support": 3.0
+      },
+      "accuracy": 0.6666666666666666,
+      "macro avg": {
+        "precision": 0.6855555555555556,
+        "recall": 0.6666666666666665,
+        "f1-score": 0.6488888888888888,
+        "support": 45.0
+      },
+      "weighted avg": {
+        "precision": 0.6855555555555556,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.648888888888889,
+        "support": 45.0
+      }
+    },
+    "selection": {
+      "accepted": 11,
+      "coverage": 0.24444444444444444,
+      "accuracy": 0.9090909090909091
+    },
+    "matrix": [
+      [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
+    ],
+    "errors": [
+      {
+        "text": "Скомпонуй гардероб на один выход в театр",
+        "actual": "CREATE_OUTFIT",
+        "predicted": "PHOTO_ANALYSIS",
+        "confidence": 0.15356158033883963,
+        "fallback": true
+      },
+      {
+        "text": "Найдии ветровку без капюшона",
+        "actual": "FIND_PRODUCT",
+        "predicted": "OUT_OF_SCOPE",
+        "confidence": 0.1684034669871382,
+        "fallback": true
+      },
+      {
+        "text": "Новый наряд не нужен: обменяем жилет на кардиган",
+        "actual": "REPLACE_ITEM",
+        "predicted": "CREATE_OUTFIT",
+        "confidence": 0.19893889952426297,
+        "fallback": true
+      },
+      {
+        "text": "Лимит прежний, но попробуй уменьшить фактическую сумму",
+        "actual": "MAKE_CHEAPER",
+        "predicted": "UPDATE_BUDGET",
+        "confidence": 0.4306572677923251,
+        "fallback": true
+      },
+      {
+        "text": "Не снимать ограничение! просто заменить 22к на 27к",
+        "actual": "UPDATE_BUDGET",
+        "predicted": "REMOVE_BUDGET",
+        "confidence": 0.3623308169526716,
+        "fallback": true
+      },
+      {
+        "text": "Не делай дешевле: разрешаю вообще не смотреть на ценник",
+        "actual": "REMOVE_BUDGET",
+        "predicted": "MAKE_CHEAPER",
+        "confidence": 0.6213400217710268,
+        "fallback": false
+      },
+      {
+        "text": "Вычеркни строку расходов из условий целиком",
+        "actual": "REMOVE_BUDGET",
+        "predicted": "ALTERNATIVE",
+        "confidence": 0.13331391723128688,
+        "fallback": true
+      },
+      {
+        "text": "Расходы на покупку теперь ничем не зажаты",
+        "actual": "REMOVE_BUDGET",
+        "predicted": "UPDATE_BUDGET",
+        "confidence": 0.17225686430167278,
+        "fallback": true
+      },
+      {
+        "text": "Добавь к моим вкусам любовь к вельвету",
+        "actual": "UPDATE_PREFERENCES",
+        "predicted": "COMPLETE_OUTFIT",
+        "confidence": 0.3366631481782557,
+        "fallback": true
+      },
+      {
+        "text": "Какой довод оказался решающим в пользу именно этой пары?",
+        "actual": "EXPLAIN",
+        "predicted": "PRODUCT_INFO",
+        "confidence": 0.24512173770453224,
+        "fallback": true
+      },
+      {
+        "text": "за што ты добавил жилет в выданный лук",
+        "actual": "EXPLAIN",
+        "predicted": "COMPLETE_OUTFIT",
+        "confidence": 0.1717267671059605,
+        "fallback": true
+      },
+      {
+        "text": "зацени фотку шмоток без покупок",
+        "actual": "PHOTO_ANALYSIS",
+        "predicted": "STYLE_ADVICE",
+        "confidence": 0.25658827438698073,
+        "fallback": true
+      },
+      {
+        "text": "По этикету галстук должен доходить до пряжки?",
+        "actual": "STYLE_ADVICE",
+        "predicted": "OUT_OF_SCOPE",
+        "confidence": 0.11437831868971989,
+        "fallback": true
+      },
+      {
+        "text": "Рассчитай проценты по ипотеке",
+        "actual": "OUT_OF_SCOPE",
+        "predicted": "PRODUCT_INFO",
+        "confidence": 0.24258632928859733,
+        "fallback": true
+      },
+      {
+        "text": "Не про одежду: как перенести контакты на телефон?",
+        "actual": "OUT_OF_SCOPE",
+        "predicted": "PHOTO_ANALYSIS",
+        "confidence": 0.14649465090583777,
+        "fallback": true
+      }
+    ],
+    "slices": {
+      "typo": {
+        "n": 11,
+        "accuracy": 0.8181818181818182
+      },
+      "negation": {
+        "n": 18,
+        "accuracy": 0.6111111111111112
+      },
+      "out_of_scope": {
+        "n": 3,
+        "accuracy": 0.3333333333333333
+      }
+    }
+  },
+  "ambiguous": [
+    {
+      "text": "А теперь другой.",
+      "predicted": "ALTERNATIVE",
+      "confidence": 0.5526395014543726,
+      "top": [
+        {
+          "intent": "ALTERNATIVE",
+          "score": 0.5526395014543726
+        },
+        {
+          "intent": "MAKE_CHEAPER",
+          "score": 0.061191876425943835
+        },
+        {
+          "intent": "UPDATE_BUDGET",
+          "score": 0.05873270085236268
+        }
+      ],
+      "fallback": true,
+      "reason": "needs_context",
+      "model_version": "ru-intent-1"
+    },
+    {
+      "text": "Нет, ту самую",
+      "predicted": "OUT_OF_SCOPE",
+      "confidence": 0.15050990448326187,
+      "top": [
+        {
+          "intent": "OUT_OF_SCOPE",
+          "score": 0.15050990448326187
+        },
+        {
+          "intent": "REMOVE_BUDGET",
+          "score": 0.12702608900436643
+        },
+        {
+          "intent": "GREETING",
+          "score": 0.1010918097147017
+        }
+      ],
+      "fallback": true,
+      "reason": "low_confidence",
+      "model_version": "ru-intent-1"
+    },
+    {
+      "text": "Тогда третий",
+      "predicted": "OUT_OF_SCOPE",
+      "confidence": 0.2210126769704472,
+      "top": [
+        {
+          "intent": "OUT_OF_SCOPE",
+          "score": 0.2210126769704472
+        },
+        {
+          "intent": "UPDATE_PREFERENCES",
+          "score": 0.09341860380512919
+        },
+        {
+          "intent": "FIND_PRODUCT",
+          "score": 0.09091298289919905
+        }
+      ],
+      "fallback": true,
+      "reason": "low_confidence",
+      "model_version": "ru-intent-1"
+    },
+    {
+      "text": "Можно как раньше?",
+      "predicted": "STYLE_ADVICE",
+      "confidence": 0.19429419945090548,
+      "top": [
+        {
+          "intent": "STYLE_ADVICE",
+          "score": 0.19429419945090548
+        },
+        {
+          "intent": "GREETING",
+          "score": 0.13307123089896683
+        },
+        {
+          "intent": "OUT_OF_SCOPE",
+          "score": 0.10317304988009542
+        }
+      ],
+      "fallback": true,
+      "reason": "low_confidence",
+      "model_version": "ru-intent-1"
+    },
+    {
+      "text": "Оставляем?",
+      "predicted": "COMPLETE_OUTFIT",
+      "confidence": 0.2829060624119262,
+      "top": [
+        {
+          "intent": "COMPLETE_OUTFIT",
+          "score": 0.2829060624119262
+        },
+        {
+          "intent": "REPLACE_ITEM",
+          "score": 0.14866152097930665
+        },
+        {
+          "intent": "OUT_OF_SCOPE",
+          "score": 0.09918065502614432
+        }
+      ],
+      "fallback": true,
+      "reason": "low_confidence",
+      "model_version": "ru-intent-1"
+    },
+    {
+      "text": "Да, но не так",
+      "predicted": "REMOVE_BUDGET",
+      "confidence": 0.15705035081153795,
+      "top": [
+        {
+          "intent": "REMOVE_BUDGET",
+          "score": 0.15705035081153795
+        },
+        {
+          "intent": "MAKE_CHEAPER",
+          "score": 0.11501526995397367
+        },
+        {
+          "intent": "UPDATE_PREFERENCES",
+          "score": 0.09215913955347131
+        }
+      ],
+      "fallback": true,
+      "reason": "low_confidence",
+      "model_version": "ru-intent-1"
+    },
+    {
+      "text": "На твоё усмотрение",
+      "predicted": "OUT_OF_SCOPE",
+      "confidence": 0.1883837805789397,
+      "top": [
+        {
+          "intent": "OUT_OF_SCOPE",
+          "score": 0.1883837805789397
+        },
+        {
+          "intent": "PHOTO_ANALYSIS",
+          "score": 0.13759856745102136
+        },
+        {
+          "intent": "CREATE_OUTFIT",
+          "score": 0.11587282695479455
+        }
+      ],
+      "fallback": true,
+      "reason": "needs_context",
+      "model_version": "ru-intent-1"
+    },
+    {
+      "text": "А если наоборот?",
+      "predicted": "OUT_OF_SCOPE",
+      "confidence": 0.10584223092090465,
+      "top": [
+        {
+          "intent": "OUT_OF_SCOPE",
+          "score": 0.10584223092090465
+        },
+        {
+          "intent": "UPDATE_PREFERENCES",
+          "score": 0.0907096644760171
+        },
+        {
+          "intent": "FIND_PRODUCT",
+          "score": 0.08358853242242856
+        }
+      ],
+      "fallback": true,
+      "reason": "low_confidence",
+      "model_version": "ru-intent-1"
+    }
+  ],
+  "distribution": {
+    "CREATE_OUTFIT": 112,
+    "FIND_PRODUCT": 112,
+    "REPLACE_ITEM": 112,
+    "ALTERNATIVE": 112,
+    "MAKE_CHEAPER": 112,
+    "UPDATE_BUDGET": 112,
+    "REMOVE_BUDGET": 112,
+    "UPDATE_PREFERENCES": 112,
+    "EXPLAIN": 112,
+    "PRODUCT_INFO": 112,
+    "COMPLETE_OUTFIT": 112,
+    "PHOTO_ANALYSIS": 112,
+    "STYLE_ADVICE": 112,
+    "GREETING": 112,
+    "OUT_OF_SCOPE": 112
+  },
+  "challenge_sha256": "b9ac777cc2f5429619561b820468882be4cdd0b74bdb10064924f228c05c1160",
+  "demo": [
+    {
+      "text": "Собери летний образ до 30000 тенге.",
+      "predicted": "CREATE_OUTFIT",
+      "confidence": 0.3934520486665206,
+      "top": [
+        {
+          "intent": "CREATE_OUTFIT",
+          "score": 0.3934520486665206
+        },
+        {
+          "intent": "UPDATE_BUDGET",
+          "score": 0.25757068612135364
+        },
+        {
+          "intent": "FIND_PRODUCT",
+          "score": 0.05268109799471278
+        }
+      ],
+      "fallback": true,
+      "reason": "low_confidence",
+      "model_version": "ru-intent-1"
+    },
+    {
+      "text": "Замени только обувь.",
+      "predicted": "REPLACE_ITEM",
+      "confidence": 0.9088026740476335,
+      "top": [
+        {
+          "intent": "REPLACE_ITEM",
+          "score": 0.9088026740476335
+        },
+        {
+          "intent": "REMOVE_BUDGET",
+          "score": 0.013242459178399606
+        },
+        {
+          "intent": "OUT_OF_SCOPE",
+          "score": 0.011658357719343513
+        }
+      ],
+      "fallback": false,
+      "reason": null,
+      "model_version": "ru-intent-1"
+    },
+    {
+      "text": "Покажи другой вариант.",
+      "predicted": "ALTERNATIVE",
+      "confidence": 0.920925884825571,
+      "top": [
+        {
+          "intent": "ALTERNATIVE",
+          "score": 0.920925884825571
+        },
+        {
+          "intent": "MAKE_CHEAPER",
+          "score": 0.028918077040280356
+        },
+        {
+          "intent": "FIND_PRODUCT",
+          "score": 0.013771330734078034
+        }
+      ],
+      "fallback": false,
+      "reason": null,
+      "model_version": "ru-intent-1"
+    },
+    {
+      "text": "Сделай дешевле.",
+      "predicted": "MAKE_CHEAPER",
+      "confidence": 0.9125981443756208,
+      "top": [
+        {
+          "intent": "MAKE_CHEAPER",
+          "score": 0.9125981443756208
+        },
+        {
+          "intent": "OUT_OF_SCOPE",
+          "score": 0.009373240153649301
+        },
+        {
+          "intent": "GREETING",
+          "score": 0.008072022441758898
+        }
+      ],
+      "fallback": false,
+      "reason": null,
+      "model_version": "ru-intent-1"
+    },
+    {
+      "text": "Теперь бюджет 45000.",
+      "predicted": "UPDATE_BUDGET",
+      "confidence": 0.6879773018729591,
+      "top": [
+        {
+          "intent": "UPDATE_BUDGET",
+          "score": 0.6879773018729591
+        },
+        {
+          "intent": "REMOVE_BUDGET",
+          "score": 0.1005250064215953
+        },
+        {
+          "intent": "CREATE_OUTFIT",
+          "score": 0.0310203103364493
+        }
+      ],
+      "fallback": false,
+      "reason": null,
+      "model_version": "ru-intent-1"
+    },
+    {
+      "text": "Бюджет больше не ограничен.",
+      "predicted": "REMOVE_BUDGET",
+      "confidence": 0.7189398073130285,
+      "top": [
+        {
+          "intent": "REMOVE_BUDGET",
+          "score": 0.7189398073130285
+        },
+        {
+          "intent": "UPDATE_BUDGET",
+          "score": 0.23063175002161268
+        },
+        {
+          "intent": "UPDATE_PREFERENCES",
+          "score": 0.010546817735554692
+        }
+      ],
+      "fallback": false,
+      "reason": null,
+      "model_version": "ru-intent-1"
+    },
+    {
+      "text": "Не предлагай мне худи.",
+      "predicted": "UPDATE_PREFERENCES",
+      "confidence": 0.3590083784728527,
+      "top": [
+        {
+          "intent": "UPDATE_PREFERENCES",
+          "score": 0.3590083784728527
+        },
+        {
+          "intent": "FIND_PRODUCT",
+          "score": 0.2655527934813743
+        },
+        {
+          "intent": "EXPLAIN",
+          "score": 0.04902891356795967
+        }
+      ],
+      "fallback": true,
+      "reason": "low_confidence",
+      "model_version": "ru-intent-1"
+    },
+    {
+      "text": "Почему ты выбрал эти брюки?",
+      "predicted": "EXPLAIN",
+      "confidence": 0.9362343775714295,
+      "top": [
+        {
+          "intent": "EXPLAIN",
+          "score": 0.9362343775714295
+        },
+        {
+          "intent": "COMPLETE_OUTFIT",
+          "score": 0.01361629958910321
+        },
+        {
+          "intent": "OUT_OF_SCOPE",
+          "score": 0.005483208087029795
+        }
+      ],
+      "fallback": false,
+      "reason": null,
+      "model_version": "ru-intent-1"
+    },
+    {
+      "text": "Что добавить к моей одежде?",
+      "predicted": "COMPLETE_OUTFIT",
+      "confidence": 0.49789050547675057,
+      "top": [
+        {
+          "intent": "COMPLETE_OUTFIT",
+          "score": 0.49789050547675057
+        },
+        {
+          "intent": "PHOTO_ANALYSIS",
+          "score": 0.08921267378753336
+        },
+        {
+          "intent": "STYLE_ADVICE",
+          "score": 0.07962208114869675
+        }
+      ],
+      "fallback": false,
+      "reason": null,
+      "model_version": "ru-intent-1"
+    },
+    {
+      "text": "С чем носить белую рубашку?",
+      "predicted": "STYLE_ADVICE",
+      "confidence": 0.8988157089585561,
+      "top": [
+        {
+          "intent": "STYLE_ADVICE",
+          "score": 0.8988157089585561
+        },
+        {
+          "intent": "REPLACE_ITEM",
+          "score": 0.03968167836552623
+        },
+        {
+          "intent": "COMPLETE_OUTFIT",
+          "score": 0.009228133631645808
+        }
+      ],
+      "fallback": false,
+      "reason": null,
+      "model_version": "ru-intent-1"
+    },
+    {
+      "text": "замини абувь",
+      "predicted": "REPLACE_ITEM",
+      "confidence": 0.19769994079843164,
+      "top": [
+        {
+          "intent": "REPLACE_ITEM",
+          "score": 0.19769994079843164
+        },
+        {
+          "intent": "CREATE_OUTFIT",
+          "score": 0.11880783096827029
+        },
+        {
+          "intent": "REMOVE_BUDGET",
+          "score": 0.07716496048214669
+        }
+      ],
+      "fallback": true,
+      "reason": "low_confidence",
+      "model_version": "ru-intent-1"
+    },
+    {
+      "text": "Какая сегодня погода?",
+      "predicted": "OUT_OF_SCOPE",
+      "confidence": 0.8444161424946495,
+      "top": [
+        {
+          "intent": "OUT_OF_SCOPE",
+          "score": 0.8444161424946495
+        },
+        {
+          "intent": "PRODUCT_INFO",
+          "score": 0.03411195580561851
+        },
+        {
+          "intent": "PHOTO_ANALYSIS",
+          "score": 0.013983337654937634
+        }
+      ],
+      "fallback": false,
+      "reason": null,
+      "model_version": "ru-intent-1"
+    },
+    {
+      "text": "А теперь другой.",
+      "predicted": "ALTERNATIVE",
+      "confidence": 0.5526395014543726,
+      "top": [
+        {
+          "intent": "ALTERNATIVE",
+          "score": 0.5526395014543726
+        },
+        {
+          "intent": "MAKE_CHEAPER",
+          "score": 0.061191876425943835
+        },
+        {
+          "intent": "UPDATE_BUDGET",
+          "score": 0.05873270085236268
+        }
+      ],
+      "fallback": true,
+      "reason": "needs_context",
+      "model_version": "ru-intent-1"
+    }
+  ]
+}
