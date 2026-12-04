@@ -1,0 +1,30 @@
+{
+  "version": "13.6.5-1",
+  "architecture": [
+    32,
+    16
+  ],
+  "epoch": 60,
+  "validation_mae": 0.02869484660422559,
+  "seed": 1365,
+  "epochs_per_arch": 60,
+  "batch_size": 64,
+  "alpha": 0.001,
+  "learning_rate": 0.001,
+  "threads": 1,
+  "python": "3.11.9",
+  "sklearn": "1.6.1",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "parameters": 2689,
+  "counts": {
+    "challenge": 24,
+    "cold": 46,
+    "test": 138,
+    "validation": 92,
+    "train": 4525
+  },
+  "catalog_sha256": "4bb34269f782be451b0f4f1617ecad070a351a4d17d950ea838e1a97d318589f",
+  "network_sha256": "688fde00215b253de85edc149e898705953f417e85b0215a3248b053cfe571e6",
+  "experiment_seconds": 3.7611636000001454
+}
