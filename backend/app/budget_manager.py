@@ -3,8 +3,10 @@ import re
 from dataclasses import dataclass
 from difflib import SequenceMatcher
 
-RESET_BUDGET = (r"без бюджета|без лимита|сними бюджет|отмен[аи] бюджета?|"
-                r"бюджет не (?:ограничен|важен)|без ограничений по цене|цена не важна")
+RESET_BUDGET = (r"(?:теперь )?без (?:бюджета|лимита)|(?:сними|убери|отмени) (?:общий )?(?:бюджет|лимит)\b|отмена бюджета|"
+                r"(?:убери|сними|отмени) ограничени[ея] по (?:бюджету|цене)|"
+                r"бюджет (?:больше )?не (?:ограничен|важен)|без ограничени[яй] по цене|"
+                r"больше не ограничивай стоимость|цена (?:не важна|не имеет значения)")
 CARRY = r"(?:тем же|таким же|прежним|предыдущим) бюджетом"
 CHEAPER = r"(?:сделай|можно|хочу|вариант|образ|комплект)\s+(?:по)?дешевле"
 NUMBER = r"-?\d+(?:[ \u00a0\u202f]\d{3})*"
@@ -15,7 +17,44 @@ CATEGORIES = {"обув":"shoes","кед":"shoes","кроссов":"shoes","бо
               "аксессуар":"accessories","верх":"tops","низ":"bottoms","брюк":"bottoms",
               "джинс":"bottoms","рубаш":"shirts","футбол":"tops","худи":"sweatshirts","свитшот":"sweatshirts"}
 CATEGORY = "(?:" + "|".join(CATEGORIES) + r")\w*"
-BOUND = r"(?:до|максимум|не больше|не более|не дороже)"
+BOUND = r"(?:до|максимум|не больше|не более|не дороже|дешевле|в пределах)"
+PRICE_INTERVAL = re.compile(
+    rf"\b(?:от\s+(?P<low>{AMOUNT})\s+до\s+(?P<high>{AMOUNT})|"
+    rf"(?P<op>{BOUND}|не меньше|не дешевле|дороже)\s+(?P<amount>{AMOUNT}))")
+
+
+def price_interval(text):
+    """One integer-KZT interval and the unconsumed description; None means no bound."""
+    matches = list(PRICE_INTERVAL.finditer(text))
+    if not matches:
+        return None
+    if len(matches)!=1:
+        raise BudgetQuestion("Уточните один диапазон цен в тенге.")
+    m = matches[0]
+    if re.match(r"\s*\d|[.,]\d|\s*(?:млн|рубл|доллар|евро)",text[m.end():]):
+        raise BudgetQuestion("Укажите цену в целых тенге.")
+    low,high = 0,None
+    if m["low"]:
+        shared = not re.search(UNIT,m["low"]) and re.search(UNIT,m["high"]) and money_value(m["low"])<1000
+        low,high = money_value(m["low"],shared),money_value(m["high"])
+        if low>high:
+            raise BudgetQuestion("Минимальная цена выше максимальной. Какой диапазон оставить?")
+    else:
+        amount = money_value(m["amount"])
+        if m["op"] in ("не меньше","не дешевле","дороже"):
+            low = amount + (m["op"]=="дороже")
+        else:
+            high = amount - (m["op"]=="дешевле")
+    prefix = re.sub(r"\bстрого\s*$","",text[:m.start()])
+    return low,high,(prefix+" "+text[m.end():]).strip()
+
+
+def item_price_query(text):
+    """A search reads a price interval; it must not edit the task's total budget."""
+    return (not re.search(r"\b(?:образ|комплект|замени|поменяй)\w*",text)
+            and not re.match(r"на\s+",text) and
+            (re.search(r"\b(?:найди|покажи|ищу|хочу|нужн\w*|есть ли|сравни|что есть|какие есть)\b",text)
+             or re.match(CATEGORY,text)) and PRICE_INTERVAL.search(text))
 EDIT = re.compile(
     rf"(?P<reset>{RESET_BUDGET})|"
     rf"(?P<category>на\s+(?P<name>{CATEGORY})\s*[:—]?\s*(?:{BOUND}\s*)?(?P<cap>{AMOUNT}))|"
@@ -70,6 +109,7 @@ class BudgetEdit:
     minimum: int | None = None
     relative: bool = False
     direction: int = 0
+    scope: str = "total"
 
 
 def money_value(text, shared_unit=False):
@@ -92,6 +132,9 @@ def contextual_message(text, question):
 def parse(text):
     """Consume only money clauses; category caps must not become requested garments."""
     text = normalize_command(text)
+    if item_price_query(text):
+        price_interval(text)  # Reject malformed or contradictory bounds.
+        return {},text
     edits = {}
     spans = []
     for match in EDIT.finditer(text):
@@ -108,10 +151,14 @@ def parse(text):
                 and not re.search(r"тыс|тенге|₸|[кk]",match["maximum"])):
             continue
         if match["reset"]:
-            edit = BudgetEdit("reset")
+            if re.match(r"\s+на\s+",suffix):
+                raise BudgetQuestion("Уточните общий лимит или конкретную категорию для изменения.")
+            scope = ("unspecified" if match[0]=="отмени лимит" else
+                     "contextual" if re.fullmatch(r"(?:бюджет|цена) не важ(?:ен|на)",match[0]) else "total")
+            edit = BudgetEdit("reset",scope=scope)
         elif match["category"]:
             category = next(value for stem,value in CATEGORIES.items() if match["name"].startswith(stem))
-            edit = BudgetEdit(category, money_value(match["cap"]))
+            edit = BudgetEdit(category, money_value(match["cap"])-int("дешевле" in match[0]))
         elif match["range"]:
             shared = (not re.search(UNIT, match["low"]) and bool(re.search(UNIT, match["high"]))
                       and money_value(match["low"]) < 1000)
@@ -122,7 +169,7 @@ def parse(text):
             direction = -1 if match["direction"] in ("уменьши","снизь","сократи") else 1
             edit = BudgetEdit("total", value * direction if relative else value, relative=relative, direction=direction)
         else:
-            edit = BudgetEdit("total", money_value(match["maximum"]))
+            edit = BudgetEdit("total", money_value(match["maximum"])-int("дешевле" in match[0]))
         if edit.target in edits or ("reset" in edits or edit.target == "reset" and edits):
             raise BudgetQuestion("Какие денежные ограничения оставить? Укажите одно значение для каждого лимита.")
         edits[edit.target] = edit
@@ -141,11 +188,22 @@ def parse(text):
     return edits, clean.strip()
 
 
-def apply(context, edits):
+def apply(context, edits, products):
     for edit in edits.values():
         if edit.target == "reset":
+            if edit.scope=="unspecified" and context.category_limits:
+                raise BudgetQuestion("Какой лимит снять: общий или для конкретной категории?")
+            if edit.scope=="contextual" and context.pending:
+                # A blocked pinned item identifies the price restriction the reply refers to.
+                blocked = {k for k,cap in context.category_limits.items() for i in context.pinned_ids
+                           if products[i].price>cap and (products[i].category==k or
+                           k=="tops" and products[i].category in ("shirts","sweatshirts"))}
+                if len(blocked)>1:
+                    raise BudgetQuestion("Какой из лимитов на закреплённые вещи снять?")
+                if blocked:
+                    del context.category_limits[blocked.pop()]
+                    continue
             context.budget = context.budget_min = None
-            context.category_limits = {}
         elif edit.target == "total":
             if edit.relative:
                 if context.budget is None:

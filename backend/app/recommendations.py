@@ -3,6 +3,7 @@ import re
 from itertools import combinations
 from math import prod
 from . import budget_manager, task_manager
+from . import catalog_language
 
 from .catalog import compact_catalog
 from .composer import general_prose, styling, wearing_tip, NEUTRALS, photo_pairing, seasonal_clash
@@ -45,6 +46,27 @@ def eligible(p, c):
             and ("season" not in c.strict or c.season in p.seasons)
             and ("style" not in c.strict or c.style in p.styles)
             and ("colors" not in c.strict or bool(set(c.colors) & set(p.colors))))
+
+
+def price_search(text,c):
+    """Render a bounded product list only from catalog rows, including after cloud interpretation."""
+    low,high,query = budget_manager.price_interval(text)
+    query = re.sub(r"^(?:покажи|найди|ищу|есть ли|нужн[аыо]?|хочу|какие есть)\b\s*","",query).strip(" .,")
+    words = query.split(maxsplit=1)
+    color = catalog_language.word_color(words[0]) if len(words)==2 else None
+    category = catalog_language.CATEGORIES.get(words[1] if color else query)
+    if category:
+        ids = [p.id for p in PRODUCTS.values() if p.category==category and (not color or color in p.colors)]
+    else:
+        ids = catalog_language.candidates(query) if query else PRODUCTS
+    if ids is None:
+        return StylistReply(context=c,kind="clarification",reply="Какой товар или категорию искать в указанном диапазоне цен?")
+    items = sorted((PRODUCTS[i] for i in ids if eligible(PRODUCTS[i],c) and PRODUCTS[i].price>=low
+                    and (high is None or PRODUCTS[i].price<=high)),key=lambda p:(p.price,p.id))
+    if not items:
+        return StylistReply(context=c,kind="no_match",reply="В каталоге нет совпадений в указанном диапазоне цен.")
+    return StylistReply(context=c,reply="\n".join(f"• {p.name} — {money(p.price)}" for p in items[:8])
+                        +f"\nСовпадений: {len(items)}. Наличие на складе неизвестно.")
 
 
 def groups(t, c):
@@ -154,7 +176,8 @@ def best_combination(pools, c, avoid=(), preferred_style=None, seeds=()):
         key = set(ids)
         overlap = max((len(key.intersection(old)) for old in avoid),default=0)
         repeats = sum(len(key.intersection(old)) for old in (c.dialogue_recent or avoid))
-        return (sum(scene[i] for i in ids), sum(points[i] for i in ids),
+        office_clashes = sum("спортивный" in PRODUCTS[i].styles for i in ids) if c.occasion=="офис" else 0
+        return (sum(scene[i] for i in ids), -office_clashes, sum(points[i] for i in ids),
                 compatible, quality - 3*overlap, -repeats, -total)
 
     minimum = [0] * (len(pools) + 1)
@@ -327,6 +350,8 @@ def respond(message, previous, proposal, mode="ordinary", relation=None, layout=
     cheaper = operation == "cheaper" or bool(pending_message and re.search(budget_manager.CHEAPER,norm(pending_message)))
     if operation:
         intent = "create" if cheaper else operation
+        if set(edits)=={"reset"} and previous.last and not previous.pending:
+            intent = "resume"
         if cheaper and not c.last:
             return clarification(c,"С каким ранее подобранным комплектом сравнить стоимость?")
     t = clothing
@@ -612,6 +637,8 @@ def respond(message, previous, proposal, mode="ordinary", relation=None, layout=
         if matches:
             explanation = f"Теперь в комплекте есть вещи в стиле «{c.style}»: " + ", ".join(f"«{name}»" for name in matches) + ". " + explanation
     parts = [intro, explanation]
+    if "reset" in edits and c.budget is None:
+        parts.insert(0,"Общее ограничение по бюджету снято.")
     if intent=="create" and not photo_purchase and not cheaper:
         parts.append(office_upgrade(slots,c,c.last))
     if unchanged:

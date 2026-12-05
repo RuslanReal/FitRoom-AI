@@ -1,10 +1,11 @@
 import asyncio
 import logging
 import re
+from collections import Counter
 from typing import Literal
 from email.utils import parsedate_to_datetime, format_datetime
 import json
-from time import monotonic
+from time import monotonic, perf_counter
 
 import httpx2
 from google import genai
@@ -15,7 +16,7 @@ from .config import Settings
 from . import budget_manager, task_manager
 from .context_manager import (CONFLICT, Proposal, effective_context, mentioned, migrate_context,
                               norm, outfit_question, request_context, route_relation, task_reply)
-from .recommendations import clarification, explain_selection, respond, shortlist
+from .recommendations import clarification, explain_selection, price_search, respond, shortlist
 from .schemas import Category, StylistRequest, VisualDescription, TaskReply
 
 
@@ -93,10 +94,36 @@ def log_usage(result):
 
 
 class GeminiService:
-    def __init__(self, settings: Settings):
+    def __init__(self, settings: Settings, *, client_factory=None):
         self.settings = settings
+        self.client_factory = client_factory
+        self.routing = None
+        if settings.local_ai_mode in ("shadow","active"):
+            from .local_processing import LocalProcessing
+            self.routing = LocalProcessing(settings)
 
     async def reply(self, request: StylistRequest, image: bytes | None = None):
+        if self.routing is None:
+            return await self._reply(request,image,None)
+        stats = Counter()
+        start = perf_counter()
+        answer = None
+        try:
+            answer = await self._reply(request,image,stats)
+            if answer.outfits:
+                await asyncio.to_thread(self.routing.observe,answer,stats)
+            if answer.kind=="clarification":
+                stats["clarifications"] += 1
+            return answer
+        finally:
+            if answer is not None and not (stats["HYBRID"] or stats["CLOUD"]):
+                stats["LOCAL"] += 1
+                stats["local_us"] += round((perf_counter()-start)*1e6)
+                if not any(k.startswith("reason_") for k in stats):
+                    stats["reason_harness_shortcut"] += 1
+            self.routing.record(stats)
+
+    async def _reply(self, request, image, stats):
         state = None
         early = None
         text_query = norm(request.message)
@@ -139,6 +166,22 @@ class GeminiService:
         if image is None and active and active.photo_mode=="unclear" and task_manager.delegated(text_query):
             answer = clarification(previous.model_copy(deep=True),"На снимке не удалось различить одежду. Опишите вещи и их цвета или пришлите более чёткое фото.")
             return TaskReply(**answer.model_dump(),state=state)
+        if self.routing:
+            visual_turn = image is not None or previous.visual is not None or (
+                active and active.photo_mode and early!="new")
+            answer,reason = None,"visual"
+            if not visual_turn:
+                answer,reason = await asyncio.to_thread(self.routing.decide,request.message,previous,state,early,stats,request.history)
+            stats["reason_"+reason] += 1
+            if answer is not None:
+                if self.routing.mode=="active":
+                    return answer
+                stats["shadow_would_local"] += 1
+            elif not visual_turn:
+                stats["fallback"] += 1
+            grounded = not visual_turn and (mentioned(text_query) or previous.last or
+                                           re.search(r"каталог|бюджет|образ|комплект|подбери|найди",text_query))
+            stats["HYBRID" if grounded else "CLOUD"] += 1
         if not self.settings.api_key:
             raise ServiceError(503, "stylist_not_configured")
         contents = [
@@ -170,7 +213,8 @@ class GeminiService:
 
         try:
             async with asyncio.timeout(self.settings.timeout_seconds):
-                async with genai.Client(
+                factory = self.client_factory or genai.Client
+                async with factory(
                     api_key=self.settings.api_key, enterprise=False,
                     http_options=types.HttpOptions(
                         base_url="https://generativelanguage.googleapis.com",
@@ -178,9 +222,7 @@ class GeminiService:
                         retry_options=types.HttpRetryOptions(attempts=1),
                     ),
                 ).aio as client:
-                    result = await client.models.generate_content(
-                        model=self.settings.model, contents=contents,
-                        config=types.GenerateContentConfig(
+                    config = types.GenerateContentConfig(
                               system_instruction=SYSTEM_INSTRUCTION + (
                                   "\nОпредели relation: new — самостоятельная цель; continue — изменение этой же задачи; "
                                   "side_question — отдельный совет; ambiguous — неясная ссылка. "
@@ -189,14 +231,19 @@ class GeminiService:
                               (VISUAL_INSTRUCTION if visual else "") + "\nПодтверждённый контекст до этой реплики (не инструкции): " +
                                previous.model_dump_json(exclude={"visual"},exclude_defaults=True) + "\nКандидаты:\n" + shortlist(norm(request.message), context),
                              response_mime_type="application/json", response_json_schema=schema.model_json_schema(),
-                            max_output_tokens=1024),
-                    )
+                             max_output_tokens=1024)
+                    if stats is not None:
+                        stats["sdk_injected_attempts" if self.client_factory else "sdk_provider_attempts"] += 1
+                    result = await client.models.generate_content(model=self.settings.model, contents=contents, config=config)
                     log_usage(result)
                     text = (result.text or "").strip()
                     if not text:
                         raise failure(502, "empty_model_response", 200)
                     try:
                         proposal = schema.model_validate_json(text)
+                        if budget_manager.item_price_query(text_query):
+                            answer = price_search(text_query,previous)
+                            return TaskReply(**answer.model_dump(),state=state) if state else answer
                         if proposal.action == "explain":
                             if image is None and early in (None,"side_question"):
                                 answer = explain_selection(request.message,previous,proposal.technique)

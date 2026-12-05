@@ -29,6 +29,8 @@ class Settings:
     lan_host: str = ""
     lan_client: str = ""
     tryon: TryOnConfig = field(default_factory=TryOnConfig)
+    local_ai_mode: str = "off"
+    compatibility_shadow: bool = True
 
     @classmethod
     def load(cls):
@@ -59,7 +61,12 @@ class Settings:
                 raise ValueError("invalid TRYON_BUDGET_USD")
         except InvalidOperation:
             raise ValueError("invalid TRYON_BUDGET_USD") from None
+        mode = (env.get("FITROOM_LOCAL_AI_MODE") or "off").lower()
+        mlp = (env.get("FITROOM_COMPATIBILITY_SHADOW") or "true").lower()
+        if mode not in ("legacy","off","shadow","active") or mlp not in ("true","false"):
+            raise ValueError("invalid local AI configuration")
         return cls(
+            local_ai_mode=mode, compatibility_shadow=mlp=="true",
             tryon=TryOnConfig(enabled=flag == "true", daily=number("TRYON_DAILY_LIMIT",10,10),
                               total=number("TRYON_TOTAL_LIMIT",50,50), budget_micro=int(budget*1_000_000),
                               concurrent=number("TRYON_MAX_CONCURRENT",1,1), timeout=number("TRYON_TIMEOUT_SECONDS",180,180)),

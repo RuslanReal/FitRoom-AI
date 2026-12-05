@@ -170,7 +170,7 @@ def interpret(previous, message):
     if "сброс" in t and ("все" in t or "ограничения" in t):
         c = Context()
     edits, t = budget_manager.parse(t)
-    budget_manager.apply(c, edits)
+    budget_manager.apply(c, edits, PRODUCTS)
     apply_preferences(c,t)
     t = PREFERENCE.sub("",t)
     for prefix, value in (("мужск", "мужской"), ("женск", "женский"), ("унисекс", "унисекс")):
@@ -331,6 +331,12 @@ def migrate_context(c):
 def task_reply(answer, state, relation, message, action, layout, photo_ref=None):
     state = state.model_copy(deep=True)
     c = answer.context
+    if (relation=="continue" and state.task and not state.task.pending
+            and re.fullmatch(RESET_BUDGET,norm(message)) and c.last==state.task.last_verified_ids):
+        state.task.constraints.budget = c.budget
+        state.task.constraints.budget_min = c.budget_min
+        state.task.constraints.category_limits = c.category_limits.copy()
+        return TaskReply(**answer.model_dump(),state=state)
     if relation in ("ambiguous", "side_question"):
         answer.context = effective_context(state)
         if relation == "ambiguous":
