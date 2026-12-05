@@ -1,0 +1,27 @@
+{
+  "challenge": {
+    "COMPATIBLE": 12,
+    "PARTIALLY_COMPATIBLE": 7,
+    "INCOMPATIBLE": 5
+  },
+  "cold": {
+    "PARTIALLY_COMPATIBLE": 23,
+    "INCOMPATIBLE": 18,
+    "COMPATIBLE": 5
+  },
+  "test": {
+    "INCOMPATIBLE": 96,
+    "PARTIALLY_COMPATIBLE": 38,
+    "COMPATIBLE": 4
+  },
+  "train": {
+    "PARTIALLY_COMPATIBLE": 1557,
+    "COMPATIBLE": 203,
+    "INCOMPATIBLE": 2765
+  },
+  "validation": {
+    "PARTIALLY_COMPATIBLE": 44,
+    "INCOMPATIBLE": 40,
+    "COMPATIBLE": 8
+  }
+}

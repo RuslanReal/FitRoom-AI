@@ -1,0 +1,395 @@
+{
+  "version": "compat-class-1",
+  "classes": [
+    "INCOMPATIBLE",
+    "PARTIALLY_COMPATIBLE",
+    "COMPATIBLE"
+  ],
+  "thresholds": [
+    0.4,
+    0.7
+  ],
+  "features": [
+    "accessories:business",
+    "accessories:occasion",
+    "accessories:season",
+    "bottoms:business",
+    "bottoms:occasion",
+    "bottoms:season",
+    "category:accessories",
+    "category:bottoms",
+    "category:outerwear",
+    "category:shirts",
+    "category:shoes",
+    "category:sweatshirts",
+    "category:tops",
+    "context:purpose:активный отдых",
+    "context:purpose:офис",
+    "context:purpose:прогулка",
+    "context:seasons:весна",
+    "context:seasons:зима",
+    "context:seasons:лето",
+    "context:seasons:осень",
+    "distinct:colors",
+    "distinct:material",
+    "distinct:purpose",
+    "distinct:seasons",
+    "distinct:styles",
+    "item_count",
+    "missing:colors",
+    "missing:material",
+    "missing:purpose",
+    "missing:seasons",
+    "missing:styles",
+    "neutral_share",
+    "observed_pairs:colors",
+    "observed_pairs:material",
+    "observed_pairs:purpose",
+    "observed_pairs:seasons",
+    "observed_pairs:styles",
+    "outerwear:business",
+    "outerwear:occasion",
+    "outerwear:season",
+    "pair_overlap:colors",
+    "pair_overlap:material",
+    "pair_overlap:purpose",
+    "pair_overlap:seasons",
+    "pair_overlap:styles",
+    "purpose:активный отдых",
+    "purpose:офис",
+    "purpose:прогулка",
+    "role:accessories",
+    "role:bottoms",
+    "role:outerwear",
+    "role:shoes",
+    "role:upper",
+    "seasons:весна",
+    "seasons:зима",
+    "seasons:лето",
+    "seasons:осень",
+    "shoes:business",
+    "shoes:occasion",
+    "shoes:season",
+    "styles:деловой",
+    "styles:повседневный",
+    "styles:спортивный",
+    "upper:business",
+    "upper:occasion",
+    "upper:season"
+  ],
+  "sklearn": "1.6.1",
+  "numpy": "2.2.6",
+  "joblib": "1.4.2",
+  "python": "3.11.9",
+  "sha256": "c4e98e81c9c5e3400c24e2caf836652101b20b510aaf5eeb96e051f38b843c2f",
+  "bytes": 40738,
+  "catalog_sha256": "4bb34269f782be451b0f4f1617ecad070a351a4d17d950ea838e1a97d318589f",
+  "dataset_sha256": "b515243a9a9adf7b940314b578babc7a40797f027d9ac89e7dd5e56f4c399e3b",
+  "seed": 13671,
+  "epochs": 80,
+  "parameters": 1123,
+  "selected": {
+    "architecture": [
+      16
+    ],
+    "epoch": 36,
+    "val_macro_f1": 1.0,
+    "val_min_f1": 1.0,
+    "seconds": 0.9235732000088319
+  },
+  "settings": {
+    "activation": "relu",
+    "alpha": 0.001,
+    "batch_size": 64,
+    "beta_1": 0.9,
+    "beta_2": 0.999,
+    "early_stopping": false,
+    "epsilon": 1e-08,
+    "hidden_layer_sizes": [
+      16
+    ],
+    "learning_rate": "constant",
+    "learning_rate_init": 0.001,
+    "max_fun": 15000,
+    "max_iter": 200,
+    "momentum": 0.9,
+    "n_iter_no_change": 10,
+    "nesterovs_momentum": true,
+    "power_t": 0.5,
+    "random_state": 13671,
+    "shuffle": true,
+    "solver": "adam",
+    "tol": 0.0001,
+    "validation_fraction": 0.1,
+    "verbose": false,
+    "warm_start": false
+  },
+  "threads": 1,
+  "training_seconds": 5.069471199996769,
+  "architectures": [
+    {
+      "architecture": [
+        16
+      ],
+      "epoch": 36,
+      "val_macro_f1": 1.0,
+      "val_min_f1": 1.0,
+      "seconds": 0.9235732000088319
+    },
+    {
+      "architecture": [
+        32,
+        16
+      ],
+      "epoch": 24,
+      "val_macro_f1": 1.0,
+      "val_min_f1": 1.0,
+      "seconds": 1.2987240999937057
+    },
+    {
+      "architecture": [
+        64,
+        32
+      ],
+      "epoch": 11,
+      "val_macro_f1": 0.976560739238224,
+      "val_min_f1": 0.9411764705882353,
+      "seconds": 1.7191174000035971
+    }
+  ],
+  "baseline_validation": {
+    "LogisticRegression": [
+      {
+        "params": {
+          "C": 0.1,
+          "class_weight": null,
+          "dual": false,
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "l1_ratio": null,
+          "max_iter": 2000,
+          "multi_class": "deprecated",
+          "n_jobs": null,
+          "penalty": "l2",
+          "random_state": null,
+          "solver": "lbfgs",
+          "tol": 0.0001,
+          "verbose": 0,
+          "warm_start": false
+        },
+        "val_macro_f1": 0.9920352723652397
+      },
+      {
+        "params": {
+          "C": 0.1,
+          "class_weight": "balanced",
+          "dual": false,
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "l1_ratio": null,
+          "max_iter": 2000,
+          "multi_class": "deprecated",
+          "n_jobs": null,
+          "penalty": "l2",
+          "random_state": null,
+          "solver": "lbfgs",
+          "tol": 0.0001,
+          "verbose": 0,
+          "warm_start": false
+        },
+        "val_macro_f1": 0.9472493008066993
+      },
+      {
+        "params": {
+          "C": 1,
+          "class_weight": null,
+          "dual": false,
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "l1_ratio": null,
+          "max_iter": 2000,
+          "multi_class": "deprecated",
+          "n_jobs": null,
+          "penalty": "l2",
+          "random_state": null,
+          "solver": "lbfgs",
+          "tol": 0.0001,
+          "verbose": 0,
+          "warm_start": false
+        },
+        "val_macro_f1": 1.0
+      },
+      {
+        "params": {
+          "C": 1,
+          "class_weight": "balanced",
+          "dual": false,
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "l1_ratio": null,
+          "max_iter": 2000,
+          "multi_class": "deprecated",
+          "n_jobs": null,
+          "penalty": "l2",
+          "random_state": null,
+          "solver": "lbfgs",
+          "tol": 0.0001,
+          "verbose": 0,
+          "warm_start": false
+        },
+        "val_macro_f1": 1.0
+      },
+      {
+        "params": {
+          "C": 10,
+          "class_weight": null,
+          "dual": false,
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "l1_ratio": null,
+          "max_iter": 2000,
+          "multi_class": "deprecated",
+          "n_jobs": null,
+          "penalty": "l2",
+          "random_state": null,
+          "solver": "lbfgs",
+          "tol": 0.0001,
+          "verbose": 0,
+          "warm_start": false
+        },
+        "val_macro_f1": 1.0
+      },
+      {
+        "params": {
+          "C": 10,
+          "class_weight": "balanced",
+          "dual": false,
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "l1_ratio": null,
+          "max_iter": 2000,
+          "multi_class": "deprecated",
+          "n_jobs": null,
+          "penalty": "l2",
+          "random_state": null,
+          "solver": "lbfgs",
+          "tol": 0.0001,
+          "verbose": 0,
+          "warm_start": false
+        },
+        "val_macro_f1": 1.0
+      }
+    ],
+    "DecisionTree": [
+      {
+        "params": {
+          "ccp_alpha": 0.0,
+          "class_weight": null,
+          "criterion": "gini",
+          "max_depth": 4,
+          "max_features": null,
+          "max_leaf_nodes": null,
+          "min_impurity_decrease": 0.0,
+          "min_samples_leaf": 1,
+          "min_samples_split": 2,
+          "min_weight_fraction_leaf": 0.0,
+          "monotonic_cst": null,
+          "random_state": 13671,
+          "splitter": "best"
+        },
+        "val_macro_f1": 0.7868674535341201
+      },
+      {
+        "params": {
+          "ccp_alpha": 0.0,
+          "class_weight": null,
+          "criterion": "gini",
+          "max_depth": 4,
+          "max_features": null,
+          "max_leaf_nodes": null,
+          "min_impurity_decrease": 0.0,
+          "min_samples_leaf": 5,
+          "min_samples_split": 2,
+          "min_weight_fraction_leaf": 0.0,
+          "monotonic_cst": null,
+          "random_state": 13671,
+          "splitter": "best"
+        },
+        "val_macro_f1": 0.7868674535341201
+      },
+      {
+        "params": {
+          "ccp_alpha": 0.0,
+          "class_weight": null,
+          "criterion": "gini",
+          "max_depth": 8,
+          "max_features": null,
+          "max_leaf_nodes": null,
+          "min_impurity_decrease": 0.0,
+          "min_samples_leaf": 1,
+          "min_samples_split": 2,
+          "min_weight_fraction_leaf": 0.0,
+          "monotonic_cst": null,
+          "random_state": 13671,
+          "splitter": "best"
+        },
+        "val_macro_f1": 0.8690476190476191
+      },
+      {
+        "params": {
+          "ccp_alpha": 0.0,
+          "class_weight": null,
+          "criterion": "gini",
+          "max_depth": 8,
+          "max_features": null,
+          "max_leaf_nodes": null,
+          "min_impurity_decrease": 0.0,
+          "min_samples_leaf": 5,
+          "min_samples_split": 2,
+          "min_weight_fraction_leaf": 0.0,
+          "monotonic_cst": null,
+          "random_state": 13671,
+          "splitter": "best"
+        },
+        "val_macro_f1": 0.9025571941765929
+      },
+      {
+        "params": {
+          "ccp_alpha": 0.0,
+          "class_weight": null,
+          "criterion": "gini",
+          "max_depth": null,
+          "max_features": null,
+          "max_leaf_nodes": null,
+          "min_impurity_decrease": 0.0,
+          "min_samples_leaf": 1,
+          "min_samples_split": 2,
+          "min_weight_fraction_leaf": 0.0,
+          "monotonic_cst": null,
+          "random_state": 13671,
+          "splitter": "best"
+        },
+        "val_macro_f1": 0.9296822177146721
+      },
+      {
+        "params": {
+          "ccp_alpha": 0.0,
+          "class_weight": null,
+          "criterion": "gini",
+          "max_depth": null,
+          "max_features": null,
+          "max_leaf_nodes": null,
+          "min_impurity_decrease": 0.0,
+          "min_samples_leaf": 5,
+          "min_samples_split": 2,
+          "min_weight_fraction_leaf": 0.0,
+          "monotonic_cst": null,
+          "random_state": 13671,
+          "splitter": "best"
+        },
+        "val_macro_f1": 0.934699376063528
+      }
+    ]
+  },
+  "selection": "Highest validation macro F1 epoch, then worst class F1, then earliest. Smallest architecture within 0.01 of peak."
+}

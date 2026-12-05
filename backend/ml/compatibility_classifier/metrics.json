@@ -1,0 +1,778 @@
+{
+  "challenge": {
+    "MLP": {
+      "accuracy": 0.4166666666666667,
+      "balanced_accuracy": 0.4150793650793651,
+      "macro": {
+        "precision": 0.5074786324786325,
+        "recall": 0.4150793650793651,
+        "f1-score": 0.43333333333333335,
+        "support": 24.0
+      },
+      "weighted_f1": 0.44166666666666665,
+      "per_class": {
+        "INCOMPATIBLE": {
+          "precision": 0.6666666666666666,
+          "recall": 0.4,
+          "f1-score": 0.5,
+          "support": 5.0
+        },
+        "PARTIALLY_COMPATIBLE": {
+          "precision": 0.23076923076923078,
+          "recall": 0.42857142857142855,
+          "f1-score": 0.3,
+          "support": 7.0
+        },
+        "COMPATIBLE": {
+          "precision": 0.625,
+          "recall": 0.4166666666666667,
+          "f1-score": 0.5,
+          "support": 12.0
+        }
+      },
+      "matrix": [
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          0,
+          7,
+          5
+        ]
+      ]
+    },
+    "Dummy": {
+      "accuracy": 0.20833333333333334,
+      "balanced_accuracy": 0.3333333333333333,
+      "macro": {
+        "precision": 0.06944444444444445,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.1149425287356322,
+        "support": 24.0
+      },
+      "weighted_f1": 0.07183908045977012,
+      "per_class": {
+        "INCOMPATIBLE": {
+          "precision": 0.20833333333333334,
+          "recall": 1.0,
+          "f1-score": 0.3448275862068966,
+          "support": 5.0
+        },
+        "PARTIALLY_COMPATIBLE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 7.0
+        },
+        "COMPATIBLE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 12.0
+        }
+      },
+      "matrix": [
+        [
+          5,
+          0,
+          0
+        ],
+        [
+          7,
+          0,
+          0
+        ],
+        [
+          12,
+          0,
+          0
+        ]
+      ]
+    },
+    "LogisticRegression": {
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5103174603174604,
+      "macro": {
+        "precision": 0.6825396825396824,
+        "recall": 0.5103174603174604,
+        "f1-score": 0.5174299384825701,
+        "support": 24.0
+      },
+      "weighted_f1": 0.5147812713602188,
+      "per_class": {
+        "INCOMPATIBLE": {
+          "precision": 1.0,
+          "recall": 0.4,
+          "f1-score": 0.5714285714285714,
+          "support": 5.0
+        },
+        "PARTIALLY_COMPATIBLE": {
+          "precision": 0.3333333333333333,
+          "recall": 0.7142857142857143,
+          "f1-score": 0.45454545454545453,
+          "support": 7.0
+        },
+        "COMPATIBLE": {
+          "precision": 0.7142857142857143,
+          "recall": 0.4166666666666667,
+          "f1-score": 0.5263157894736842,
+          "support": 12.0
+        }
+      },
+      "matrix": [
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          0,
+          5,
+          2
+        ],
+        [
+          0,
+          7,
+          5
+        ]
+      ]
+    },
+    "DecisionTree": {
+      "accuracy": 0.4166666666666667,
+      "balanced_accuracy": 0.45476190476190476,
+      "macro": {
+        "precision": 0.6313725490196078,
+        "recall": 0.45476190476190476,
+        "f1-score": 0.4470121381886088,
+        "support": 24.0
+      },
+      "weighted_f1": 0.41704598506069096,
+      "per_class": {
+        "INCOMPATIBLE": {
+          "precision": 1.0,
+          "recall": 0.4,
+          "f1-score": 0.5714285714285714,
+          "support": 5.0
+        },
+        "PARTIALLY_COMPATIBLE": {
+          "precision": 0.29411764705882354,
+          "recall": 0.7142857142857143,
+          "f1-score": 0.4166666666666667,
+          "support": 7.0
+        },
+        "COMPATIBLE": {
+          "precision": 0.6,
+          "recall": 0.25,
+          "f1-score": 0.35294117647058826,
+          "support": 12.0
+        }
+      },
+      "matrix": [
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          0,
+          5,
+          2
+        ],
+        [
+          0,
+          9,
+          3
+        ]
+      ]
+    }
+  },
+  "cold": {
+    "MLP": {
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "macro": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 46.0
+      },
+      "weighted_f1": 1.0,
+      "per_class": {
+        "INCOMPATIBLE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 18.0
+        },
+        "PARTIALLY_COMPATIBLE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 23.0
+        },
+        "COMPATIBLE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 5.0
+        }
+      },
+      "matrix": [
+        [
+          18,
+          0,
+          0
+        ],
+        [
+          0,
+          23,
+          0
+        ],
+        [
+          0,
+          0,
+          5
+        ]
+      ]
+    },
+    "Dummy": {
+      "accuracy": 0.391304347826087,
+      "balanced_accuracy": 0.3333333333333333,
+      "macro": {
+        "precision": 0.13043478260869565,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.1875,
+        "support": 46.0
+      },
+      "weighted_f1": 0.22010869565217392,
+      "per_class": {
+        "INCOMPATIBLE": {
+          "precision": 0.391304347826087,
+          "recall": 1.0,
+          "f1-score": 0.5625,
+          "support": 18.0
+        },
+        "PARTIALLY_COMPATIBLE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 23.0
+        },
+        "COMPATIBLE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 5.0
+        }
+      },
+      "matrix": [
+        [
+          18,
+          0,
+          0
+        ],
+        [
+          23,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0
+        ]
+      ]
+    },
+    "LogisticRegression": {
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "macro": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 46.0
+      },
+      "weighted_f1": 1.0,
+      "per_class": {
+        "INCOMPATIBLE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 18.0
+        },
+        "PARTIALLY_COMPATIBLE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 23.0
+        },
+        "COMPATIBLE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 5.0
+        }
+      },
+      "matrix": [
+        [
+          18,
+          0,
+          0
+        ],
+        [
+          0,
+          23,
+          0
+        ],
+        [
+          0,
+          0,
+          5
+        ]
+      ]
+    },
+    "DecisionTree": {
+      "accuracy": 0.9130434782608695,
+      "balanced_accuracy": 0.7855072463768117,
+      "macro": {
+        "precision": 0.9424561403508772,
+        "recall": 0.7855072463768117,
+        "f1-score": 0.8203560703560703,
+        "support": 46.0
+      },
+      "weighted_f1": 0.9011736892171673,
+      "per_class": {
+        "INCOMPATIBLE": {
+          "precision": 0.9473684210526315,
+          "recall": 1.0,
+          "f1-score": 0.972972972972973,
+          "support": 18.0
+        },
+        "PARTIALLY_COMPATIBLE": {
+          "precision": 0.88,
+          "recall": 0.9565217391304348,
+          "f1-score": 0.9166666666666666,
+          "support": 23.0
+        },
+        "COMPATIBLE": {
+          "precision": 1.0,
+          "recall": 0.4,
+          "f1-score": 0.5714285714285714,
+          "support": 5.0
+        }
+      },
+      "matrix": [
+        [
+          18,
+          0,
+          0
+        ],
+        [
+          1,
+          22,
+          0
+        ],
+        [
+          0,
+          3,
+          2
+        ]
+      ]
+    }
+  },
+  "test": {
+    "MLP": {
+      "accuracy": 0.9855072463768116,
+      "balanced_accuracy": 0.9131944444444445,
+      "macro": {
+        "precision": 0.9833333333333334,
+        "recall": 0.9131944444444445,
+        "f1-score": 0.9420887431358635,
+        "support": 138.0
+      },
+      "weighted_f1": 0.9851564829939516,
+      "per_class": {
+        "INCOMPATIBLE": {
+          "precision": 1.0,
+          "recall": 0.9895833333333334,
+          "f1-score": 0.9947643979057592,
+          "support": 96.0
+        },
+        "PARTIALLY_COMPATIBLE": {
+          "precision": 0.95,
+          "recall": 1.0,
+          "f1-score": 0.9743589743589743,
+          "support": 38.0
+        },
+        "COMPATIBLE": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1-score": 0.8571428571428571,
+          "support": 4.0
+        }
+      },
+      "matrix": [
+        [
+          95,
+          1,
+          0
+        ],
+        [
+          0,
+          38,
+          0
+        ],
+        [
+          0,
+          1,
+          3
+        ]
+      ]
+    },
+    "Dummy": {
+      "accuracy": 0.6956521739130435,
+      "balanced_accuracy": 0.3333333333333333,
+      "macro": {
+        "precision": 0.2318840579710145,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.2735042735042735,
+        "support": 138.0
+      },
+      "weighted_f1": 0.5707915273132664,
+      "per_class": {
+        "INCOMPATIBLE": {
+          "precision": 0.6956521739130435,
+          "recall": 1.0,
+          "f1-score": 0.8205128205128205,
+          "support": 96.0
+        },
+        "PARTIALLY_COMPATIBLE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 38.0
+        },
+        "COMPATIBLE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 4.0
+        }
+      },
+      "matrix": [
+        [
+          96,
+          0,
+          0
+        ],
+        [
+          38,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ]
+      ]
+    },
+    "LogisticRegression": {
+      "accuracy": 0.9927536231884058,
+      "balanced_accuracy": 0.9166666666666666,
+      "macro": {
+        "precision": 0.9914529914529915,
+        "recall": 0.9166666666666666,
+        "f1-score": 0.948051948051948,
+        "support": 138.0
+      },
+      "weighted_f1": 0.9922830792396009,
+      "per_class": {
+        "INCOMPATIBLE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 96.0
+        },
+        "PARTIALLY_COMPATIBLE": {
+          "precision": 0.9743589743589743,
+          "recall": 1.0,
+          "f1-score": 0.987012987012987,
+          "support": 38.0
+        },
+        "COMPATIBLE": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1-score": 0.8571428571428571,
+          "support": 4.0
+        }
+      },
+      "matrix": [
+        [
+          96,
+          0,
+          0
+        ],
+        [
+          0,
+          38,
+          0
+        ],
+        [
+          0,
+          1,
+          3
+        ]
+      ]
+    },
+    "DecisionTree": {
+      "accuracy": 0.9492753623188406,
+      "balanced_accuracy": 0.810672514619883,
+      "macro": {
+        "precision": 0.9499041427023421,
+        "recall": 0.810672514619883,
+        "f1-score": 0.8512639623750734,
+        "support": 138.0
+      },
+      "weighted_f1": 0.9481379239833346,
+      "per_class": {
+        "INCOMPATIBLE": {
+          "precision": 0.989247311827957,
+          "recall": 0.9583333333333334,
+          "f1-score": 0.9735449735449735,
+          "support": 96.0
+        },
+        "PARTIALLY_COMPATIBLE": {
+          "precision": 0.8604651162790697,
+          "recall": 0.9736842105263158,
+          "f1-score": 0.9135802469135802,
+          "support": 38.0
+        },
+        "COMPATIBLE": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1-score": 0.6666666666666666,
+          "support": 4.0
+        }
+      },
+      "matrix": [
+        [
+          92,
+          4,
+          0
+        ],
+        [
+          1,
+          37,
+          0
+        ],
+        [
+          0,
+          2,
+          2
+        ]
+      ]
+    }
+  },
+  "validation": {
+    "MLP": {
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "macro": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 92.0
+      },
+      "weighted_f1": 1.0,
+      "per_class": {
+        "INCOMPATIBLE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "PARTIALLY_COMPATIBLE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 44.0
+        },
+        "COMPATIBLE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        }
+      },
+      "matrix": [
+        [
+          40,
+          0,
+          0
+        ],
+        [
+          0,
+          44,
+          0
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    "Dummy": {
+      "accuracy": 0.43478260869565216,
+      "balanced_accuracy": 0.3333333333333333,
+      "macro": {
+        "precision": 0.14492753623188406,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.20202020202020202,
+        "support": 92.0
+      },
+      "weighted_f1": 0.2635046113306983,
+      "per_class": {
+        "INCOMPATIBLE": {
+          "precision": 0.43478260869565216,
+          "recall": 1.0,
+          "f1-score": 0.6060606060606061,
+          "support": 40.0
+        },
+        "PARTIALLY_COMPATIBLE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 44.0
+        },
+        "COMPATIBLE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 8.0
+        }
+      },
+      "matrix": [
+        [
+          40,
+          0,
+          0
+        ],
+        [
+          44,
+          0,
+          0
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ]
+    },
+    "LogisticRegression": {
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "macro": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 92.0
+      },
+      "weighted_f1": 1.0,
+      "per_class": {
+        "INCOMPATIBLE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "PARTIALLY_COMPATIBLE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 44.0
+        },
+        "COMPATIBLE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        }
+      },
+      "matrix": [
+        [
+          40,
+          0,
+          0
+        ],
+        [
+          0,
+          44,
+          0
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    "DecisionTree": {
+      "accuracy": 0.9565217391304348,
+      "balanced_accuracy": 0.9356060606060606,
+      "macro": {
+        "precision": 0.9345238095238094,
+        "recall": 0.9356060606060606,
+        "f1-score": 0.934699376063528,
+        "support": 92.0
+      },
+      "weighted_f1": 0.9562812893042986,
+      "per_class": {
+        "INCOMPATIBLE": {
+          "precision": 0.9523809523809523,
+          "recall": 1.0,
+          "f1-score": 0.975609756097561,
+          "support": 40.0
+        },
+        "PARTIALLY_COMPATIBLE": {
+          "precision": 0.9761904761904762,
+          "recall": 0.9318181818181818,
+          "f1-score": 0.9534883720930233,
+          "support": 44.0
+        },
+        "COMPATIBLE": {
+          "precision": 0.875,
+          "recall": 0.875,
+          "f1-score": 0.875,
+          "support": 8.0
+        }
+      },
+      "matrix": [
+        [
+          40,
+          0,
+          0
+        ],
+        [
+          2,
+          41,
+          1
+        ],
+        [
+          0,
+          1,
+          7
+        ]
+      ]
+    }
+  }
+}
